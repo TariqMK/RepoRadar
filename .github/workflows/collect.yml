@@ -1,0 +1,62 @@
+# Collect stats: runs the RepoRadar collector once a day and commits the results to the `data` branch.
+# Requires the Actions secret REPORADAR_TOKEN (read-only fine-grained token). Pushes use GITHUB_TOKEN.
+name: Collect stats
+
+on:
+  schedule:
+    - cron: "17 6 * * *" # 06:17 UTC every day. GitHub can start scheduled runs late.
+  workflow_dispatch: # Manual run from the Actions tab
+
+permissions:
+  contents: write # Push to the data branch only
+
+concurrency:
+  group: collect-stats
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Check out main (collector code)
+        uses: actions/checkout@v5
+
+      - name: Check out data branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin data >/dev/null; then
+            git fetch --depth=1 origin data
+            git worktree add --detach data-branch FETCH_HEAD
+          else
+            echo "No data branch yet. Creating it (first run)."
+            git worktree add --orphan -b data data-branch
+          fi
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Run collector
+        env:
+          REPORADAR_TOKEN: ${{ secrets.REPORADAR_TOKEN }}
+        run: python collector/collect.py --data-dir data-branch/data
+
+      - name: Commit and push data
+        if: always() # Save the run log even when the collector reports an error
+        working-directory: data-branch
+        run: |
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git commit -q -m "Data: $(date -u +%Y-%m-%d) snapshot"
+          for i in 1 2 3; do
+            git push origin HEAD:refs/heads/data && exit 0
+            echo "Push failed. Rebasing on the remote data branch and retrying ($i)."
+            git pull --rebase origin data || true
+          done
+          exit 1

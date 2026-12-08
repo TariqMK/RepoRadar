@@ -1,0 +1,46 @@
+# Private
+Meta/
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Local collector output (the real data lives on the data branch)
+/data/
+/data-branch/
+*.json.tmp
+
+# OS
+.DS_Store
+
+# AI tools
+.claude/
+CLAUDE.md
+CLAUDE.local.md
+AGENTS.md
+.agents/
+.codex/
+.gemini/
+GEMINI.md
+.cursor/
+.cursorrules
+.cursorignore
+.windsurf/
+.windsurfrules
+.codeium/
+.continue/
+.aider*
+.clinerules
+.cline/
+.roo/
+.roomodes
+.kiro/
+.junie/
+.amazonq/
+.specstory/
+.github/copilot-instructions.md
+.github/instructions/
+.github/prompts/
+.mcp.json
