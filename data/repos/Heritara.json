@@ -1,0 +1,237 @@
+{
+ "clones": {
+  "2026-11-23": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-11-24": {
+   "count": 28,
+   "uniques": 16
+  },
+  "2026-11-25": {
+   "count": 22,
+   "uniques": 10
+  },
+  "2026-11-26": {
+   "count": 7,
+   "uniques": 5
+  },
+  "2026-11-27": {
+   "count": 7,
+   "uniques": 1
+  },
+  "2026-11-28": {
+   "count": 18,
+   "uniques": 12
+  },
+  "2026-11-29": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-11-30": {
+   "count": 4,
+   "uniques": 4
+  },
+  "2026-12-01": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-02": {
+   "count": 4,
+   "uniques": 4
+  },
+  "2026-12-03": {
+   "count": 2,
+   "uniques": 2
+  },
+  "2026-12-04": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-05": {
+   "count": 3,
+   "uniques": 3
+  },
+  "2026-12-06": {
+   "count": 0,
+   "uniques": 0
+  }
+ },
+ "downloads": {
+  "2026-12-08": {
+   "v1.0.0": {
+    "Heritara-v1.0.0-linux-x64.tar.gz": 2,
+    "Heritara-v1.0.0-macos-arm64.zip": 2,
+    "Heritara-v1.0.0-windows-x64.exe": 3
+   },
+   "v1.1.0": {
+    "Heritara-v1.1.0-linux-x64.tar.gz": 1,
+    "Heritara-v1.1.0-macos-arm64.zip": 2,
+    "Heritara-v1.1.0-windows-x64.exe": 3
+   },
+   "v1.1.1": {
+    "Heritara-v1.1.1-linux-x64.tar.gz": 1,
+    "Heritara-v1.1.1-macos-arm64.zip": 1,
+    "Heritara-v1.1.1-windows-x64.exe": 1
+   },
+   "v1.1.2": {
+    "Heritara-v1.1.2-linux-x64.tar.gz": 1,
+    "Heritara-v1.1.2-macos-arm64.zip": 1,
+    "Heritara-v1.1.2-windows-x64.exe": 3
+   },
+   "v1.2.0": {
+    "Heritara-v1.2.0-linux-x64.tar.gz": 1,
+    "Heritara-v1.2.0-macos-arm64.zip": 1,
+    "Heritara-v1.2.0-windows-x64.exe": 2
+   }
+  }
+ },
+ "first_seen": "2026-12-08",
+ "id": 1470466245,
+ "meta": {
+  "archived": false,
+  "created_at": "2026-11-24T16:45:27Z",
+  "description": "A private, offline family tree app that saves your research in open GEDCOM 7 files.",
+  "fork": false,
+  "homepage": "https://tariqmk.github.io/Heritara/",
+  "html_url": "https://github.com/TariqMK/Heritara",
+  "topics": [
+   "family-tree",
+   "gedcom",
+   "genealogy"
+  ]
+ },
+ "name": "Heritara",
+ "paths": {
+  "2026-12-08": [
+   {
+    "count": 3,
+    "path": "/TariqMK/Heritara",
+    "title": "Overview",
+    "uniques": 3
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/Heritara/releases/tag/v1.0.0",
+    "title": "/releases/tag/v1.0.0",
+    "uniques": 1
+   }
+  ]
+ },
+ "referrers": {
+  "2026-12-08": [
+   {
+    "count": 3,
+    "referrer": "github.com",
+    "uniques": 3
+   },
+   {
+    "count": 1,
+    "referrer": "tariqmk.github.io",
+    "uniques": 1
+   }
+  ]
+ },
+ "releases": {
+  "v1.0.0": {
+   "html_url": "https://github.com/TariqMK/Heritara/releases/tag/v1.0.0",
+   "name": "Heritara v1.0.0",
+   "prerelease": false,
+   "published_at": "2026-11-24T17:09:25Z"
+  },
+  "v1.1.0": {
+   "html_url": "https://github.com/TariqMK/Heritara/releases/tag/v1.1.0",
+   "name": "Heritara v1.1.0",
+   "prerelease": false,
+   "published_at": "2026-11-25T01:54:34Z"
+  },
+  "v1.1.1": {
+   "html_url": "https://github.com/TariqMK/Heritara/releases/tag/v1.1.1",
+   "name": "Heritara v1.1.1",
+   "prerelease": false,
+   "published_at": "2026-12-07T01:57:57Z"
+  },
+  "v1.1.2": {
+   "html_url": "https://github.com/TariqMK/Heritara/releases/tag/v1.1.2",
+   "name": "Heritara v1.1.2",
+   "prerelease": false,
+   "published_at": "2026-12-07T02:59:54Z"
+  },
+  "v1.2.0": {
+   "html_url": "https://github.com/TariqMK/Heritara/releases/tag/v1.2.0",
+   "name": "Heritara v1.2.0",
+   "prerelease": false,
+   "published_at": "2026-12-07T23:40:18Z"
+  }
+ },
+ "schema": 1,
+ "stats": {
+  "2026-12-08": {
+   "forks": 0,
+   "language": "Rust",
+   "open_issues": 0,
+   "pushed_at": "2026-12-07T23:40:14Z",
+   "size_kb": 6649,
+   "stars": 1,
+   "watchers": 0
+  }
+ },
+ "views": {
+  "2026-11-23": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-11-24": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-11-25": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-11-26": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-11-27": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-11-28": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-11-29": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-11-30": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-01": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-02": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-03": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-04": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-05": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-06": {
+   "count": 0,
+   "uniques": 0
+  }
+ }
+}

@@ -1,0 +1,280 @@
+{
+ "clones": {
+  "2026-11-23": {
+   "count": 36,
+   "uniques": 20
+  },
+  "2026-11-24": {
+   "count": 26,
+   "uniques": 17
+  },
+  "2026-11-25": {
+   "count": 12,
+   "uniques": 7
+  },
+  "2026-11-26": {
+   "count": 4,
+   "uniques": 3
+  },
+  "2026-11-27": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-11-28": {
+   "count": 14,
+   "uniques": 6
+  },
+  "2026-11-29": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-11-30": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-01": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-02": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-03": {
+   "count": 2,
+   "uniques": 2
+  },
+  "2026-12-04": {
+   "count": 2,
+   "uniques": 2
+  },
+  "2026-12-05": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-06": {
+   "count": 0,
+   "uniques": 0
+  }
+ },
+ "downloads": {
+  "2026-12-08": {
+   "v1.0.0": {
+    "Wayfarer-v1.0.0-linux-x64.tar.gz": 1,
+    "Wayfarer-v1.0.0-macos-arm64.zip": 2,
+    "Wayfarer-v1.0.0-windows-x64.exe": 3
+   },
+   "v1.1.0": {
+    "Wayfarer-v1.1.0-linux-x64.tar.gz": 7,
+    "Wayfarer-v1.1.0-macos-arm64.zip": 8,
+    "Wayfarer-v1.1.0-windows-x64.exe": 14
+   },
+   "v1.1.1": {
+    "Wayfarer-v1.1.1-linux-x64.tar.gz": 3,
+    "Wayfarer-v1.1.1-macos-arm64.zip": 16,
+    "Wayfarer-v1.1.1-windows-x64.exe": 7
+   },
+   "v1.1.2": {
+    "Wayfarer-v1.1.2-linux-x64.tar.gz": 3,
+    "Wayfarer-v1.1.2-macos-arm64.zip": 5,
+    "Wayfarer-v1.1.2-windows-x64.exe": 5
+   }
+  }
+ },
+ "first_seen": "2026-12-08",
+ "id": 1450813140,
+ "meta": {
+  "archived": false,
+  "created_at": "2026-11-09T01:22:03Z",
+  "description": "A private, offline desktop app that plans trip itineraries and exports them as printable posters.",
+  "fork": false,
+  "homepage": "https://tariqmk.github.io/Wayfarer/",
+  "html_url": "https://github.com/TariqMK/Wayfarer",
+  "topics": [
+   "itinerary",
+   "itinerary-planner",
+   "itinerary-planning",
+   "travel-planner"
+  ]
+ },
+ "name": "Wayfarer",
+ "paths": {
+  "2026-12-08": [
+   {
+    "count": 50,
+    "path": "/TariqMK/Wayfarer",
+    "title": "Overview",
+    "uniques": 35
+   },
+   {
+    "count": 4,
+    "path": "/TariqMK/Wayfarer/issues",
+    "title": "/issues",
+    "uniques": 4
+   },
+   {
+    "count": 4,
+    "path": "/TariqMK/Wayfarer/releases/tag/v1.1.1",
+    "title": "/releases/tag/v1.1.1",
+    "uniques": 4
+   },
+   {
+    "count": 3,
+    "path": "/TariqMK/Wayfarer/blob/main/Wayfarer.spec",
+    "title": "/blob/main/Wayfarer.spec",
+    "uniques": 1
+   },
+   {
+    "count": 2,
+    "path": "/TariqMK/Wayfarer/releases/tag/v1.1.2",
+    "title": "/releases/tag/v1.1.2",
+    "uniques": 2
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/Wayfarer/blame/main/Wayfarer.spec",
+    "title": "/blame/main/Wayfarer.spec",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/Wayfarer/blob/main/LICENSE",
+    "title": "/blob/main/LICENSE",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/Wayfarer/blob/main/assets/icon/wayfarer.png",
+    "title": "/blob/main/assets/icon/wayfarer.png",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/Wayfarer/blob/main/pyproject.toml",
+    "title": "/blob/main/pyproject.toml",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/Wayfarer/commit/d2ba7cb1140442e9d2b00e5fcdccbf54014b4524",
+    "title": "/commit/d2ba7cb1140442e9d2b00e5fcdccbf54014b4524",
+    "uniques": 1
+   }
+  ]
+ },
+ "referrers": {
+  "2026-12-08": [
+   {
+    "count": 37,
+    "referrer": "tariqmk.github.io",
+    "uniques": 35
+   },
+   {
+    "count": 2,
+    "referrer": "github.com",
+    "uniques": 2
+   },
+   {
+    "count": 1,
+    "referrer": "Bing",
+    "uniques": 1
+   }
+  ]
+ },
+ "releases": {
+  "v1.0.0": {
+   "html_url": "https://github.com/TariqMK/Wayfarer/releases/tag/v1.0.0",
+   "name": "Wayfarer v1.0.0",
+   "prerelease": false,
+   "published_at": "2026-11-09T01:25:40Z"
+  },
+  "v1.1.0": {
+   "html_url": "https://github.com/TariqMK/Wayfarer/releases/tag/v1.1.0",
+   "name": "Wayfarer v1.1.0",
+   "prerelease": false,
+   "published_at": "2026-11-09T20:10:19Z"
+  },
+  "v1.1.1": {
+   "html_url": "https://github.com/TariqMK/Wayfarer/releases/tag/v1.1.1",
+   "name": "Wayfarer v1.1.1",
+   "prerelease": false,
+   "published_at": "2026-11-23T22:31:43Z"
+  },
+  "v1.1.2": {
+   "html_url": "https://github.com/TariqMK/Wayfarer/releases/tag/v1.1.2",
+   "name": "Wayfarer v1.1.2",
+   "prerelease": false,
+   "published_at": "2026-11-28T01:07:43Z"
+  }
+ },
+ "schema": 1,
+ "stats": {
+  "2026-12-08": {
+   "forks": 1,
+   "language": "Python",
+   "open_issues": 0,
+   "pushed_at": "2026-11-28T01:07:38Z",
+   "size_kb": 2422,
+   "stars": 8,
+   "watchers": 0
+  }
+ },
+ "views": {
+  "2026-11-23": {
+   "count": 11,
+   "uniques": 9
+  },
+  "2026-11-24": {
+   "count": 15,
+   "uniques": 11
+  },
+  "2026-11-25": {
+   "count": 3,
+   "uniques": 3
+  },
+  "2026-11-26": {
+   "count": 10,
+   "uniques": 6
+  },
+  "2026-11-27": {
+   "count": 3,
+   "uniques": 3
+  },
+  "2026-11-28": {
+   "count": 9,
+   "uniques": 5
+  },
+  "2026-11-29": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-11-30": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-01": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-02": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-03": {
+   "count": 2,
+   "uniques": 2
+  },
+  "2026-12-04": {
+   "count": 13,
+   "uniques": 2
+  },
+  "2026-12-05": {
+   "count": 2,
+   "uniques": 1
+  },
+  "2026-12-06": {
+   "count": 4,
+   "uniques": 1
+  }
+ }
+}

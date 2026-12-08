@@ -1,0 +1,172 @@
+{
+ "clones": {
+  "2026-11-23": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-11-24": {
+   "count": 25,
+   "uniques": 14
+  },
+  "2026-11-25": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-11-26": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-11-27": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-11-28": {
+   "count": 2,
+   "uniques": 2
+  },
+  "2026-11-29": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-11-30": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-01": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-02": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-03": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-04": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-05": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-06": {
+   "count": 0,
+   "uniques": 0
+  }
+ },
+ "downloads": {},
+ "first_seen": "2026-12-08",
+ "id": 459283766,
+ "meta": {
+  "archived": false,
+  "created_at": "2022-02-14T18:43:11Z",
+  "description": "Config files for my GitHub profile.",
+  "fork": false,
+  "homepage": "https://github.com/TariqMK",
+  "html_url": "https://github.com/TariqMK/TariqMK",
+  "topics": [
+   "config",
+   "github-config"
+  ]
+ },
+ "name": "TariqMK",
+ "paths": {
+  "2026-12-08": [
+   {
+    "count": 1,
+    "path": "/TariqMK/TariqMK",
+    "title": "Overview",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/TariqMK/blob/main/README.md",
+    "title": "/blob/main/README.md",
+    "uniques": 1
+   }
+  ]
+ },
+ "referrers": {
+  "2026-12-08": [
+   {
+    "count": 1,
+    "referrer": "github.com",
+    "uniques": 1
+   }
+  ]
+ },
+ "releases": {},
+ "schema": 1,
+ "stats": {
+  "2026-12-08": {
+   "forks": 0,
+   "language": null,
+   "open_issues": 0,
+   "pushed_at": "2026-11-24T00:09:17Z",
+   "size_kb": 5,
+   "stars": 1,
+   "watchers": 1
+  }
+ },
+ "views": {
+  "2026-11-23": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-11-24": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-11-25": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-11-26": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-11-27": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-11-28": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-11-29": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-11-30": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-01": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-02": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-03": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-04": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-05": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-06": {
+   "count": 0,
+   "uniques": 0
+  }
+ }
+}

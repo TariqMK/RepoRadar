@@ -1,0 +1,432 @@
+{
+ "clones": {
+  "2026-11-23": {
+   "count": 3,
+   "uniques": 3
+  },
+  "2026-11-24": {
+   "count": 7,
+   "uniques": 6
+  },
+  "2026-11-25": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-11-26": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-11-27": {
+   "count": 34,
+   "uniques": 12
+  },
+  "2026-11-28": {
+   "count": 12,
+   "uniques": 7
+  },
+  "2026-11-29": {
+   "count": 13,
+   "uniques": 7
+  },
+  "2026-11-30": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-01": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-02": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-03": {
+   "count": 2,
+   "uniques": 2
+  },
+  "2026-12-04": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-05": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-06": {
+   "count": 4,
+   "uniques": 4
+  }
+ },
+ "downloads": {
+  "2026-12-08": {
+   "v1.0.0": {
+    "Kindle.Highlight.Processor.v1.0.0.exe": 4
+   },
+   "v1.2.0": {
+    "Klippings.v1.2.0.exe": 15
+   },
+   "v1.3.0": {
+    "Klippings-v1.3.0-linux-x64.tar.gz": 1,
+    "Klippings-v1.3.0-macos-arm64.zip": 1,
+    "Klippings-v1.3.0-windows-x64.exe": 1
+   },
+   "v2.0.0": {
+    "Klippings-v2.0.0-linux-x64.tar.gz": 1,
+    "Klippings-v2.0.0-macos-arm64.zip": 1,
+    "Klippings-v2.0.0-windows-x64.exe": 2
+   },
+   "v2.1.0": {
+    "Klippings-v2.1.0-linux-x64.tar.gz": 1,
+    "Klippings-v2.1.0-macos-arm64.zip": 1,
+    "Klippings-v2.1.0-windows-x64.exe": 2
+   },
+   "v2.2.0": {
+    "Klippings-v2.2.0-linux-x64.tar.gz": 1,
+    "Klippings-v2.2.0-macos-arm64.zip": 1,
+    "Klippings-v2.2.0-windows-x64.exe": 1
+   },
+   "v2.3.0": {
+    "Klippings-v2.3.0-linux-x64.tar.gz": 0,
+    "Klippings-v2.3.0-macos-arm64.zip": 1,
+    "Klippings-v2.3.0-windows-x64.exe": 2
+   },
+   "v2.3.1": {
+    "Klippings-v2.3.1-linux-x64.tar.gz": 1,
+    "Klippings-v2.3.1-macos-arm64.zip": 1,
+    "Klippings-v2.3.1-windows-x64.exe": 0
+   },
+   "v2.4.0": {
+    "Klippings-v2.4.0-linux-x64.tar.gz": 1,
+    "Klippings-v2.4.0-macos-arm64.zip": 1,
+    "Klippings-v2.4.0-windows-x64.exe": 2
+   },
+   "v2.4.1": {
+    "Klippings-v2.4.1-linux-x64.tar.gz": 1,
+    "Klippings-v2.4.1-macos-arm64.zip": 1,
+    "Klippings-v2.4.1-windows-x64.exe": 1
+   },
+   "v2.5.0": {
+    "Klippings-v2.5.0-linux-x64.tar.gz": 1,
+    "Klippings-v2.5.0-macos-arm64.zip": 1,
+    "Klippings-v2.5.0-windows-x64.exe": 2
+   },
+   "v2.5.1": {
+    "Klippings-v2.5.1-linux-x64.tar.gz": 1,
+    "Klippings-v2.5.1-macos-arm64.zip": 1,
+    "Klippings-v2.5.1-windows-x64.exe": 2
+   },
+   "v2.5.2": {
+    "Klippings-v2.5.2-linux-x64.tar.gz": 1,
+    "Klippings-v2.5.2-macos-arm64.zip": 1,
+    "Klippings-v2.5.2-windows-x64.exe": 2
+   },
+   "v2.5.3": {
+    "Klippings-v2.5.3-linux-x64.tar.gz": 1,
+    "Klippings-v2.5.3-macos-arm64.zip": 1,
+    "Klippings-v2.5.3-windows-x64.exe": 2
+   },
+   "v2.5.4": {
+    "Klippings-v2.5.4-linux-x64.tar.gz": 2,
+    "Klippings-v2.5.4-macos-arm64.zip": 1,
+    "Klippings-v2.5.4-windows-x64.exe": 4
+   },
+   "v2.5.5": {
+    "Klippings-v2.5.5-linux-x64.tar.gz": 3,
+    "Klippings-v2.5.5-macos-arm64.zip": 13,
+    "Klippings-v2.5.5-windows-x64.exe": 10
+   },
+   "v2.5.6": {
+    "Klippings-v2.5.6-linux-x64.tar.gz": 1,
+    "Klippings-v2.5.6-macos-arm64.zip": 2,
+    "Klippings-v2.5.6-windows-x64.exe": 1
+   },
+   "v2.5.7": {
+    "Klippings-v2.5.7-linux-x64.tar.gz": 1,
+    "Klippings-v2.5.7-macos-arm64.zip": 4,
+    "Klippings-v2.5.7-windows-x64.exe": 2
+   }
+  }
+ },
+ "first_seen": "2026-12-08",
+ "id": 1022393367,
+ "meta": {
+  "archived": false,
+  "created_at": "2025-07-19T01:40:32Z",
+  "description": "Extract Highlights from MyClippings.txt into files per book. Fast and clean.",
+  "fork": false,
+  "homepage": "https://tariqmk.github.io/Klippings/",
+  "html_url": "https://github.com/TariqMK/Klippings",
+  "topics": [
+   "highlights",
+   "highlights-export",
+   "kindle",
+   "kindle-clippings",
+   "kindle-highlights",
+   "myclippings"
+  ]
+ },
+ "name": "Klippings",
+ "paths": {
+  "2026-12-08": [
+   {
+    "count": 12,
+    "path": "/TariqMK/Klippings",
+    "title": "Overview",
+    "uniques": 11
+   },
+   {
+    "count": 2,
+    "path": "/TariqMK/Klippings/blob/main/README.md",
+    "title": "/blob/main/README.md",
+    "uniques": 2
+   },
+   {
+    "count": 2,
+    "path": "/TariqMK/Klippings/issues",
+    "title": "/issues",
+    "uniques": 2
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/Klippings/actions",
+    "title": "/actions",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/Klippings/blob/main/tests/test_app_log.py",
+    "title": "/blob/main/tests/test_app_log.py",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/Klippings/releases",
+    "title": "/releases",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/Klippings/security",
+    "title": "/security",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/Klippings/tree/main/.github",
+    "title": "/tree/main/.github",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/Klippings/tree/main/.github/scripts",
+    "title": "/tree/main/.github/scripts",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/Klippings/tree/main/.github/workflows",
+    "title": "/tree/main/.github/workflows",
+    "uniques": 1
+   }
+  ]
+ },
+ "referrers": {
+  "2026-12-08": [
+   {
+    "count": 8,
+    "referrer": "tariqmk.github.io",
+    "uniques": 8
+   },
+   {
+    "count": 1,
+    "referrer": "github.com",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "referrer": "reddit.com",
+    "uniques": 1
+   }
+  ]
+ },
+ "releases": {
+  "v1.0.0": {
+   "html_url": "https://github.com/TariqMK/Klippings/releases/tag/v1.0.0",
+   "name": "v1.0.0",
+   "prerelease": false,
+   "published_at": "2026-04-09T00:43:28Z"
+  },
+  "v1.2.0": {
+   "html_url": "https://github.com/TariqMK/Klippings/releases/tag/v1.2.0",
+   "name": "v1.2.0",
+   "prerelease": false,
+   "published_at": "2026-04-09T20:00:21Z"
+  },
+  "v1.3.0": {
+   "html_url": "https://github.com/TariqMK/Klippings/releases/tag/v1.3.0",
+   "name": "Klippings v1.3.0",
+   "prerelease": false,
+   "published_at": "2026-11-04T02:22:28Z"
+  },
+  "v2.0.0": {
+   "html_url": "https://github.com/TariqMK/Klippings/releases/tag/v2.0.0",
+   "name": "Klippings v2.0.0",
+   "prerelease": false,
+   "published_at": "2026-11-04T02:40:09Z"
+  },
+  "v2.1.0": {
+   "html_url": "https://github.com/TariqMK/Klippings/releases/tag/v2.1.0",
+   "name": "Klippings v2.1.0",
+   "prerelease": false,
+   "published_at": "2026-11-04T02:54:34Z"
+  },
+  "v2.2.0": {
+   "html_url": "https://github.com/TariqMK/Klippings/releases/tag/v2.2.0",
+   "name": "Klippings v2.2.0",
+   "prerelease": false,
+   "published_at": "2026-11-04T19:59:45Z"
+  },
+  "v2.3.0": {
+   "html_url": "https://github.com/TariqMK/Klippings/releases/tag/v2.3.0",
+   "name": "Klippings v2.3.0",
+   "prerelease": false,
+   "published_at": "2026-11-04T21:36:49Z"
+  },
+  "v2.3.1": {
+   "html_url": "https://github.com/TariqMK/Klippings/releases/tag/v2.3.1",
+   "name": "Klippings v2.3.1",
+   "prerelease": false,
+   "published_at": "2026-11-04T22:02:08Z"
+  },
+  "v2.4.0": {
+   "html_url": "https://github.com/TariqMK/Klippings/releases/tag/v2.4.0",
+   "name": "Klippings v2.4.0",
+   "prerelease": false,
+   "published_at": "2026-11-04T22:43:03Z"
+  },
+  "v2.4.1": {
+   "html_url": "https://github.com/TariqMK/Klippings/releases/tag/v2.4.1",
+   "name": "Klippings v2.4.1",
+   "prerelease": false,
+   "published_at": "2026-11-04T23:18:16Z"
+  },
+  "v2.5.0": {
+   "html_url": "https://github.com/TariqMK/Klippings/releases/tag/v2.5.0",
+   "name": "Klippings v2.5.0",
+   "prerelease": false,
+   "published_at": "2026-11-04T23:44:21Z"
+  },
+  "v2.5.1": {
+   "html_url": "https://github.com/TariqMK/Klippings/releases/tag/v2.5.1",
+   "name": "Klippings v2.5.1",
+   "prerelease": false,
+   "published_at": "2026-11-05T00:18:05Z"
+  },
+  "v2.5.2": {
+   "html_url": "https://github.com/TariqMK/Klippings/releases/tag/v2.5.2",
+   "name": "Klippings v2.5.2",
+   "prerelease": false,
+   "published_at": "2026-11-05T01:24:53Z"
+  },
+  "v2.5.3": {
+   "html_url": "https://github.com/TariqMK/Klippings/releases/tag/v2.5.3",
+   "name": "Klippings v2.5.3",
+   "prerelease": false,
+   "published_at": "2026-11-05T18:04:17Z"
+  },
+  "v2.5.4": {
+   "html_url": "https://github.com/TariqMK/Klippings/releases/tag/v2.5.4",
+   "name": "Klippings v2.5.4",
+   "prerelease": false,
+   "published_at": "2026-11-07T23:39:33Z"
+  },
+  "v2.5.5": {
+   "html_url": "https://github.com/TariqMK/Klippings/releases/tag/v2.5.5",
+   "name": "Klippings v2.5.5",
+   "prerelease": false,
+   "published_at": "2026-11-19T00:51:35Z"
+  },
+  "v2.5.6": {
+   "html_url": "https://github.com/TariqMK/Klippings/releases/tag/v2.5.6",
+   "name": "Klippings v2.5.6",
+   "prerelease": false,
+   "published_at": "2026-11-27T01:31:14Z"
+  },
+  "v2.5.7": {
+   "html_url": "https://github.com/TariqMK/Klippings/releases/tag/v2.5.7",
+   "name": "Klippings v2.5.7",
+   "prerelease": false,
+   "published_at": "2026-11-27T02:06:44Z"
+  }
+ },
+ "schema": 1,
+ "stats": {
+  "2026-12-08": {
+   "forks": 2,
+   "language": "Python",
+   "open_issues": 0,
+   "pushed_at": "2026-11-27T02:06:40Z",
+   "size_kb": 2853,
+   "stars": 7,
+   "watchers": 0
+  }
+ },
+ "views": {
+  "2026-11-23": {
+   "count": 7,
+   "uniques": 3
+  },
+  "2026-11-24": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-11-25": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-11-26": {
+   "count": 2,
+   "uniques": 2
+  },
+  "2026-11-27": {
+   "count": 12,
+   "uniques": 2
+  },
+  "2026-11-28": {
+   "count": 3,
+   "uniques": 3
+  },
+  "2026-11-29": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-11-30": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-01": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-02": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-03": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-04": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-05": {
+   "count": 2,
+   "uniques": 2
+  },
+  "2026-12-06": {
+   "count": 0,
+   "uniques": 0
+  }
+ }
+}

@@ -1,0 +1,225 @@
+{
+ "clones": {
+  "2026-11-23": {
+   "count": 35,
+   "uniques": 16
+  },
+  "2026-11-24": {
+   "count": 5,
+   "uniques": 3
+  },
+  "2026-11-25": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-11-26": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-11-27": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-11-28": {
+   "count": 15,
+   "uniques": 6
+  },
+  "2026-11-29": {
+   "count": 2,
+   "uniques": 2
+  },
+  "2026-11-30": {
+   "count": 15,
+   "uniques": 10
+  },
+  "2026-12-01": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-02": {
+   "count": 2,
+   "uniques": 2
+  },
+  "2026-12-03": {
+   "count": 3,
+   "uniques": 3
+  },
+  "2026-12-04": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-05": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-06": {
+   "count": 1,
+   "uniques": 1
+  }
+ },
+ "downloads": {
+  "2026-12-08": {
+   "v1.0.0": {
+    "Decklet-v1.0.0-linux-x64.tar.gz": 1,
+    "Decklet-v1.0.0-macos-arm64.zip": 1,
+    "Decklet-v1.0.0-windows-x64.exe": 3
+   },
+   "v1.0.1": {
+    "Decklet-v1.0.1-linux-x64.tar.gz": 1,
+    "Decklet-v1.0.1-macos-arm64.zip": 1,
+    "Decklet-v1.0.1-windows-x64.exe": 2
+   },
+   "v1.0.2": {
+    "Decklet-v1.0.2-linux-x64.tar.gz": 2,
+    "Decklet-v1.0.2-macos-arm64.zip": 2,
+    "Decklet-v1.0.2-windows-x64.exe": 4
+   },
+   "v1.0.3": {
+    "Decklet-v1.0.3-linux-x64.tar.gz": 1,
+    "Decklet-v1.0.3-macos-arm64.zip": 1,
+    "Decklet-v1.0.3-windows-x64.exe": 1
+   }
+  }
+ },
+ "first_seen": "2026-12-08",
+ "id": 1468040895,
+ "meta": {
+  "archived": false,
+  "created_at": "2026-11-22T22:19:58Z",
+  "description": "Keep photos of your business cards in a folder and turn them over in 3D. Works offline.",
+  "fork": false,
+  "homepage": "https://tariqmk.github.io/Decklet/",
+  "html_url": "https://github.com/TariqMK/Decklet",
+  "topics": [
+   "business-cards",
+   "contact-manager"
+  ]
+ },
+ "name": "Decklet",
+ "paths": {
+  "2026-12-08": [
+   {
+    "count": 3,
+    "path": "/TariqMK/Decklet",
+    "title": "Overview",
+    "uniques": 3
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/Decklet/releases/tag/v1.0.2",
+    "title": "/releases/tag/v1.0.2",
+    "uniques": 1
+   }
+  ]
+ },
+ "referrers": {
+  "2026-12-08": [
+   {
+    "count": 2,
+    "referrer": "github.com",
+    "uniques": 2
+   },
+   {
+    "count": 1,
+    "referrer": "tariqmk.github.io",
+    "uniques": 1
+   }
+  ]
+ },
+ "releases": {
+  "v1.0.0": {
+   "html_url": "https://github.com/TariqMK/Decklet/releases/tag/v1.0.0",
+   "name": "Decklet v1.0.0",
+   "prerelease": false,
+   "published_at": "2026-11-22T23:33:45Z"
+  },
+  "v1.0.1": {
+   "html_url": "https://github.com/TariqMK/Decklet/releases/tag/v1.0.1",
+   "name": "Decklet v1.0.1",
+   "prerelease": false,
+   "published_at": "2026-11-22T23:44:33Z"
+  },
+  "v1.0.2": {
+   "html_url": "https://github.com/TariqMK/Decklet/releases/tag/v1.0.2",
+   "name": "Decklet v1.0.2",
+   "prerelease": false,
+   "published_at": "2026-11-22T23:53:43Z"
+  },
+  "v1.0.3": {
+   "html_url": "https://github.com/TariqMK/Decklet/releases/tag/v1.0.3",
+   "name": "Decklet v1.0.3",
+   "prerelease": false,
+   "published_at": "2026-11-28T16:11:46Z"
+  }
+ },
+ "schema": 1,
+ "stats": {
+  "2026-12-08": {
+   "forks": 0,
+   "language": "Python",
+   "open_issues": 0,
+   "pushed_at": "2026-11-28T16:11:33Z",
+   "size_kb": 5232,
+   "stars": 0,
+   "watchers": 0
+  }
+ },
+ "views": {
+  "2026-11-23": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-11-24": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-11-25": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-11-26": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-11-27": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-11-28": {
+   "count": 2,
+   "uniques": 2
+  },
+  "2026-11-29": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-11-30": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-01": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-02": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-03": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-04": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-05": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-06": {
+   "count": 0,
+   "uniques": 0
+  }
+ }
+}

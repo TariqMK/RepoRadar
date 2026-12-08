@@ -1,0 +1,244 @@
+{
+ "clones": {
+  "2026-11-23": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-11-24": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-11-25": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-11-26": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-11-27": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-11-28": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-11-29": {
+   "count": 2,
+   "uniques": 2
+  },
+  "2026-11-30": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-01": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-02": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-03": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-04": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-05": {
+   "count": 2,
+   "uniques": 2
+  },
+  "2026-12-06": {
+   "count": 0,
+   "uniques": 0
+  }
+ },
+ "downloads": {
+  "2026-12-08": {
+   "v1.0.0": {
+    "Quran_Journal.zip": 64
+   }
+  }
+ },
+ "first_seen": "2026-12-08",
+ "id": 1189181896,
+ "meta": {
+  "archived": false,
+  "created_at": "2026-03-23T03:58:06Z",
+  "description": "Markdown-based Qur'an with English Translation. Obsidian ready.",
+  "fork": false,
+  "homepage": null,
+  "html_url": "https://github.com/TariqMK/Obsidian-Quran-Journal",
+  "topics": [
+   "islam",
+   "islamic",
+   "obsidian",
+   "quran"
+  ]
+ },
+ "name": "Obsidian-Quran-Journal",
+ "paths": {
+  "2026-12-08": [
+   {
+    "count": 17,
+    "path": "/TariqMK/Obsidian-Quran-Journal",
+    "title": "Overview",
+    "uniques": 13
+   },
+   {
+    "count": 6,
+    "path": "/TariqMK/Obsidian-Quran-Journal/tree/main/Markdown Files",
+    "title": "/tree/main/Markdown Files",
+    "uniques": 4
+   },
+   {
+    "count": 2,
+    "path": "/TariqMK/Obsidian-Quran-Journal/blob/main/Markdown Files/001 - Al-Faatiha.md",
+    "title": "/blob/main/Markdown Files/001 - Al-Faatiha.md",
+    "uniques": 2
+   },
+   {
+    "count": 2,
+    "path": "/TariqMK/Obsidian-Quran-Journal/blob/main/Markdown Files/114 - An-Naas.md",
+    "title": "/blob/main/Markdown Files/114 - An-Naas.md",
+    "uniques": 2
+   },
+   {
+    "count": 2,
+    "path": "/TariqMK/Obsidian-Quran-Journal/issues",
+    "title": "/issues",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/Obsidian-Quran-Journal/blob/main/Markdown Files/106 - Quraish.md",
+    "title": "/blob/main/Markdown Files/106 - Quraish.md",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/Obsidian-Quran-Journal/commits",
+    "title": "/commits",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/Obsidian-Quran-Journal/releases",
+    "title": "/releases",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/Obsidian-Quran-Journal/tree/main",
+    "title": "/tree/main",
+    "uniques": 1
+   }
+  ]
+ },
+ "referrers": {
+  "2026-12-08": [
+   {
+    "count": 10,
+    "referrer": "Google",
+    "uniques": 9
+   },
+   {
+    "count": 2,
+    "referrer": "reddit.com",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "referrer": "perplexity.ai",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "referrer": "search.brave.com",
+    "uniques": 1
+   }
+  ]
+ },
+ "releases": {
+  "v1.0.0": {
+   "html_url": "https://github.com/TariqMK/Obsidian-Quran-Journal/releases/tag/v1.0.0",
+   "name": "(v1.0.0)",
+   "prerelease": false,
+   "published_at": "2026-03-23T15:23:25Z"
+  }
+ },
+ "schema": 1,
+ "stats": {
+  "2026-12-08": {
+   "forks": 1,
+   "language": null,
+   "open_issues": 0,
+   "pushed_at": "2026-03-23T15:45:52Z",
+   "size_kb": 1111,
+   "stars": 6,
+   "watchers": 0
+  }
+ },
+ "views": {
+  "2026-11-23": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-11-24": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-11-25": {
+   "count": 11,
+   "uniques": 2
+  },
+  "2026-11-26": {
+   "count": 4,
+   "uniques": 1
+  },
+  "2026-11-27": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-11-28": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-11-29": {
+   "count": 6,
+   "uniques": 2
+  },
+  "2026-11-30": {
+   "count": 2,
+   "uniques": 1
+  },
+  "2026-12-01": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-02": {
+   "count": 2,
+   "uniques": 2
+  },
+  "2026-12-03": {
+   "count": 3,
+   "uniques": 2
+  },
+  "2026-12-04": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-05": {
+   "count": 4,
+   "uniques": 2
+  },
+  "2026-12-06": {
+   "count": 0,
+   "uniques": 0
+  }
+ }
+}
