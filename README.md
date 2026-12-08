@@ -141,7 +141,19 @@ After each **Collect stats** run, **Deploy dashboard** starts by itself and upda
 
 ### Daily runs
 
-The collector runs twice each day, at 06:17 UTC and at 18:17 UTC. The second run is a backup. GitHub can start scheduled runs many hours late, and sometimes skips them. Running it more than once on a day is safe: the newest numbers replace the older ones for that day.
+Everything runs on GitHub. Your computer does not need to be on.
+
+| When | What runs | What it does |
+|---|---|---|
+| 06:17 UTC each day | **Collect stats** | Saves the day's numbers to the `data` branch. Then checks for views spikes and opens an issue for each new one |
+| 18:17 UTC each day | **Collect stats** (backup) | The same steps again. It replaces that day's numbers with newer ones |
+| After each **Collect stats** run | **Deploy dashboard** | Publishes the dashboard with the new data and makes a new stats card |
+| When `site/` or `collector/card.py` changes on `main` | **Deploy dashboard** | Publishes the changed dashboard or card |
+| When you select **Run workflow** | Either workflow | Runs it now |
+
+UTC is the same as UK time in winter. In British Summer Time, the runs are at 07:17 and 19:17 UK time.
+
+GitHub can start scheduled runs many hours late, and sometimes skips them. The backup run makes sure each day gets saved. Running more than once on a day is safe: the newest numbers replace the older ones for that day.
 
 > [!IMPORTANT]
 > GitHub turns off scheduled runs in a public repo after 60 days with no activity. If this happens, open **Actions → Collect stats** and select **Enable workflow**.
@@ -163,15 +175,20 @@ To change the rule, edit the **CONFIG** section at the top of `collector/alerts.
 ### Add the stats card to your profile
 
 1. Open your profile repo (the repo with the same name as your user name).
-2. Add these lines to its `README.md`:
+2. Add these lines to its `README.md`. They show the card in the centre of the page:
 
-   ```markdown
-   [![RepoRadar stats](https://tariqmk.github.io/RepoRadar/card.svg)](https://tariqmk.github.io/RepoRadar/)
+   ```html
+   <p align="center">
+     <a href="https://tariqmk.github.io/RepoRadar/"><img src="https://tariqmk.github.io/RepoRadar/card.svg" alt="RepoRadar stats"></a>
+   </p>
    ```
 
 3. Commit the change.
 
-The card links to the dashboard. GitHub keeps a copy of the picture for a short time, so the card can show the new numbers some hours after the run.
+The card links to the dashboard. A new card is made after each **Collect stats** run. GitHub keeps its own copy of profile pictures for some hours, so your profile can show the new numbers late.
+
+> [!TIP]
+> For a card on the left, use one line of Markdown instead: `[![RepoRadar stats](https://tariqmk.github.io/RepoRadar/card.svg)](https://tariqmk.github.io/RepoRadar/)`
 
 ### Change what is collected
 
