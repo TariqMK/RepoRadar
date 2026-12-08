@@ -1,0 +1,57 @@
+# Deploy dashboard: combines site/ from main with data/ from the data branch and publishes it to GitHub Pages.
+# Runs after each Collect stats run, on pushes to site/ on main, and by hand. Needs Pages source set to "GitHub Actions".
+name: Deploy dashboard
+
+on:
+  workflow_run:
+    workflows: ["Collect stats"]
+    types: [completed]
+  push:
+    branches: [main]
+    paths: ["site/**", ".github/workflows/pages.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    # The collector commits data even when some repos fail, so deploy unless the run was cancelled.
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion != 'cancelled'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Check out main
+        uses: actions/checkout@v5
+
+      - name: Build site folder
+        run: |
+          mkdir _site
+          cp -R site/. _site/
+          if git ls-remote --exit-code --heads origin data >/dev/null; then
+            git fetch --depth=1 origin data
+            git archive FETCH_HEAD data/index.json data/repos | tar -x -C _site
+            echo "Data files: $(find _site/data -name '*.json' | wc -l)"
+          else
+            echo "::warning::No data branch yet. The dashboard will show 'No data yet'."
+          fi
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload site
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4

@@ -2,10 +2,7 @@
 
 RepoRadar keeps the full visitor, clone, star and download history of your public GitHub repos, past GitHub's 14-day limit. Free to run. No tracking.
 
-**Contents:** [What it does](#what-it-does) · [Privacy](#privacy) · [Set it up](#set-it-up) · [How to use](#how-to-use) · [For developers](#for-developers)
-
-> [!NOTE]
-> Phase 1 is complete: the daily collector. The dashboard comes in Phase 2.
+**Contents:** [What it does](#what-it-does) · [Privacy](#privacy) · [Open it](#open-it) · [Set it up](#set-it-up) · [How to use](#how-to-use) · [For developers](#for-developers)
 
 ## What it does
 
@@ -24,6 +21,19 @@ Each day, RepoRadar finds all your public repos and saves:
 
 New repos are added automatically. Forks, archived repos and private repos are skipped.
 
+### A dashboard for all your repos
+
+The dashboard shows the saved history on one page:
+
+- Totals for views, unique visitors, clones, stars and downloads, with the change against the previous period
+- A daily chart of views or clones. Point at a day to see its numbers
+- The most viewed repos, ranked
+- A table of all repos with a small chart of views per day. Select a column heading to sort by it
+- A date range of 7 days, 30 days, 90 days or all time
+- The date the history starts, marked **Logged since**
+
+It works on a phone, a tablet and a desktop screen.
+
 ### Free to run
 
 RepoRadar runs on GitHub Actions and GitHub Pages. You need no server and no paid account.
@@ -35,6 +45,14 @@ RepoRadar runs on GitHub Actions and GitHub Pages. You need no server and no pai
 - The token is read-only. It cannot change your repos.
 - The saved data is public. GitHub normally shows traffic numbers only to the repo owner. RepoRadar stores them in this repo, where anyone can see them.
 - No tracking, no analytics, no adverts.
+- The dashboard loads nothing from other sites. Its chart code and fonts are part of the page.
+- GitHub hosts the dashboard (GitHub Pages). GitHub's own privacy policy applies to visits.
+
+## Open it
+
+Open the dashboard at **https://tariqmk.github.io/RepoRadar/**.
+
+The dashboard updates after each daily run.
 
 ## Set it up
 
@@ -74,6 +92,13 @@ RepoRadar runs on GitHub Actions and GitHub Pages. You need no server and no pai
 1. Open `collector/collect.py`.
 2. In the **CONFIG** section, set `GITHUB_USER` to your GitHub user name.
 
+### 4. Turn on the dashboard
+
+1. Open **Settings → Pages** in the repo.
+2. Under **Build and deployment**, set **Source** to **GitHub Actions**.
+3. Open the **Actions** tab, select **Deploy dashboard**, then select **Run workflow**.
+4. When the run finishes, open the address shown on the **Settings → Pages** page.
+
 ## How to use
 
 ### Run it now
@@ -83,6 +108,8 @@ RepoRadar runs on GitHub Actions and GitHub Pages. You need no server and no pai
 3. Select **Run workflow**, then **Run workflow** again.
 4. Wait for the run to finish. A green tick shows that it worked.
 5. Open the `data` branch to see the saved files.
+
+After each **Collect stats** run, **Deploy dashboard** starts by itself and updates the dashboard.
 
 ### Daily runs
 
@@ -127,6 +154,29 @@ The collector needs Python 3.9 or later. It uses the standard library only.
 </details>
 
 <details>
+<summary><strong>Preview the dashboard</strong></summary>
+
+The dashboard is plain HTML, CSS and JavaScript in `site/`. It has no build step.
+
+1. Copy the data into the site folder. `site/data/` is git-ignored.
+
+   ```bash
+   git fetch origin data && git archive origin/data data/index.json data/repos | tar -x -C site
+   ```
+
+2. Start a local web server:
+
+   ```bash
+   python3 -m http.server 8000 --directory site
+   ```
+
+3. Open http://localhost:8000.
+
+Bundled files and their licences are listed in `site/THIRD-PARTY-LICENSES.txt`.
+
+</details>
+
+<details>
 <summary><strong>Run the tests</strong></summary>
 
 ```bash
@@ -143,14 +193,16 @@ flowchart LR
     A[Schedule 06:17 UTC<br>or manual run] --> B[collect.py]
     B -- read-only token --> C[(GitHub API)]
     B --> D[data branch<br>index.json, repos/*.json, logs/]
-    D -. Phase 2 .-> E[Pages workflow]
-    F[site/ on main] -. Phase 2 .-> E
-    E -.-> G[Dashboard on GitHub Pages]
+    D --> E[Deploy dashboard workflow]
+    F[site/ on main] --> E
+    E --> G[Dashboard on GitHub Pages]
 ```
 
 - The workflow checks out `main` for the code and the `data` branch for the history. It creates the `data` branch on the first run.
 - The collector pushes with the workflow's own `GITHUB_TOKEN`. The `REPORADAR_TOKEN` is used for reading only.
 - `main` gets no automatic commits.
+- **Deploy dashboard** copies `site/` from `main` and `data/index.json` plus `data/repos/` from the `data` branch, then publishes them. It starts when **Collect stats** finishes, when `site/` changes on `main`, or by hand.
+- The dashboard compares a period with the period of the same length before it. Today is still counting, so it is left out of that comparison.
 
 **Data files on the `data` branch**
 

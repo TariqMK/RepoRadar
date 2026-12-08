@@ -1,0 +1,20 @@
+Third-party files bundled with the RepoRadar dashboard
+=======================================================
+
+vendor/chart.umd.min.js
+  Chart.js v4.5.0. https://www.chartjs.org
+  Copyright (c) 2014-2025 Chart.js Contributors. MIT License.
+  https://github.com/chartjs/Chart.js/blob/master/LICENSE.md
+
+fonts/instrument-sans-latin-wght-normal.woff2
+  Instrument Sans (variable). Copyright 2022 The Instrument Sans Project Authors.
+  SIL Open Font License 1.1. https://github.com/Instrument/instrument-sans
+  Source file: @fontsource-variable/instrument-sans 5.2.5
+
+fonts/jetbrains-mono-latin-wght-normal.woff2
+  JetBrains Mono (variable). Copyright 2020 The JetBrains Mono Project Authors.
+  SIL Open Font License 1.1. https://github.com/JetBrains/JetBrainsMono
+  Source file: @fontsource-variable/jetbrains-mono 5.2.5
+
+SIL Open Font License 1.1: https://openfontlicense.org
+MIT License: https://opensource.org/license/mit
