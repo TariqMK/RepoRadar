@@ -1,5 +1,5 @@
-# Collect stats: runs the RepoRadar collector once a day and commits the results to the `data` branch.
-# Requires the Actions secret REPORADAR_TOKEN (read-only fine-grained token). Pushes use GITHUB_TOKEN.
+# Collect stats: runs the RepoRadar collector twice a day, opens an issue for each views spike, and commits the
+# results to the `data` branch. Requires the Actions secret REPORADAR_TOKEN (read-only). Pushes and issues use GITHUB_TOKEN.
 name: Collect stats
 
 on:
@@ -10,6 +10,7 @@ on:
 
 permissions:
   contents: write # Push to the data branch only
+  issues: write # Open spike alert issues in this repo
 
 concurrency:
   group: collect-stats
@@ -44,6 +45,11 @@ jobs:
         env:
           REPORADAR_TOKEN: ${{ secrets.REPORADAR_TOKEN }}
         run: python collector/collect.py --data-dir data-branch/data
+
+      - name: Check for views spikes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python collector/alerts.py --data-dir data-branch/data
 
       - name: Commit and push data
         if: always() # Save the run log even when the collector reports an error

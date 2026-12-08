@@ -52,6 +52,14 @@ Select **All repos** to go back. The address of the page includes the repo and t
 > [!NOTE]
 > GitHub counts your own page views, and most clones come from automated tools. Use **From other sites** to see visits from other people.
 
+### Alerts when views jump
+
+When a repo gets more than 3 times its usual daily views, RepoRadar opens an issue in this repo. GitHub then sends you a notification. The issue shows the views, the sites that sent the visitors, the most visited pages, and any release from that day.
+
+### A stats card for your profile
+
+RepoRadar makes a small card with your views, stars and downloads, and a line of daily views. Put it in your GitHub profile README. It updates after each daily run.
+
 ### Free to run
 
 RepoRadar runs on GitHub Actions and GitHub Pages. You need no server and no paid account.
@@ -65,6 +73,8 @@ RepoRadar runs on GitHub Actions and GitHub Pages. You need no server and no pai
 - No tracking, no analytics, no adverts.
 - The dashboard loads nothing from other sites. Its chart code and fonts are part of the page.
 - GitHub hosts the dashboard (GitHub Pages). GitHub's own privacy policy applies to visits.
+- Alert issues are public, like the rest of this repo. They show only numbers that the dashboard shows too.
+- The stats card is a picture of totals for your public repos only.
 
 ## Open it
 
@@ -135,6 +145,33 @@ The collector runs twice each day, at 06:17 UTC and at 18:17 UTC. The second run
 
 > [!IMPORTANT]
 > GitHub turns off scheduled runs in a public repo after 60 days with no activity. If this happens, open **Actions → Collect stats** and select **Enable workflow**.
+
+### Spike alerts
+
+Each run checks the last 3 complete days (UTC) of every repo. A day is a spike when both are true:
+
+- Its views are more than 3 times the average of the 14 days before it.
+- It has at least 10 views.
+
+For each spike, RepoRadar opens one issue with the label `spike`. It never opens a second issue for the same repo and day. Close the issue when you have read it.
+
+To change the rule, edit the **CONFIG** section at the top of `collector/alerts.py`.
+
+> [!NOTE]
+> GitHub can fill in a day's traffic some hours late. That is why each run checks 3 days, and why an alert can come 1 or 2 days after the spike.
+
+### Add the stats card to your profile
+
+1. Open your profile repo (the repo with the same name as your user name).
+2. Add these lines to its `README.md`:
+
+   ```markdown
+   [![RepoRadar stats](https://tariqmk.github.io/RepoRadar/card.svg)](https://tariqmk.github.io/RepoRadar/)
+   ```
+
+3. Commit the change.
+
+The card links to the dashboard. GitHub keeps a copy of the picture for a short time, so the card can show the new numbers some hours after the run.
 
 ### Change what is collected
 
@@ -211,7 +248,8 @@ flowchart LR
     A[Schedule 06:17 + 18:17 UTC<br>or manual run] --> B[collect.py]
     B -- read-only token --> C[(GitHub API)]
     B --> D[data branch<br>index.json, repos/*.json, logs/]
-    D --> E[Deploy dashboard workflow]
+    B --> H[alerts.py<br>opens spike issues]
+    D --> E[Deploy dashboard workflow<br>card.py makes card.svg]
     F[site/ on main] --> E
     E --> G[Dashboard on GitHub Pages]
 ```

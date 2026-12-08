@@ -1,4 +1,5 @@
-# Deploy dashboard: combines site/ from main with data/ from the data branch and publishes it to GitHub Pages.
+# Deploy dashboard: combines site/ from main with data/ from the data branch, makes the SVG stats card,
+# and publishes it all to GitHub Pages.
 # Runs after each Collect stats run, on pushes to site/ on main, and by hand. Needs Pages source set to "GitHub Actions".
 name: Deploy dashboard
 
@@ -8,7 +9,7 @@ on:
     types: [completed]
   push:
     branches: [main]
-    paths: ["site/**", ".github/workflows/pages.yml"]
+    paths: ["site/**", "collector/card.py", ".github/workflows/pages.yml"]
   workflow_dispatch:
 
 permissions:
@@ -40,6 +41,8 @@ jobs:
             git fetch --depth=1 origin data
             git archive FETCH_HEAD data/index.json data/repos | tar -x -C _site
             echo "Data files: $(find _site/data -name '*.json' | wc -l)"
+            python3 collector/card.py --data-dir _site/data --out _site/card.svg \
+              || echo "::warning::Could not make card.svg. The dashboard still deploys."
           else
             echo "::warning::No data branch yet. The dashboard will show 'No data yet'."
           fi
