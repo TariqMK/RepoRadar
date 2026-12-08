@@ -4,7 +4,8 @@ name: Collect stats
 
 on:
   schedule:
-    - cron: "17 6 * * *" # 06:17 UTC every day. GitHub can start scheduled runs late.
+    - cron: "17 6 * * *" # 06:17 UTC every day. GitHub can start scheduled runs late or skip them.
+    - cron: "17 18 * * *" # 18:17 UTC backup run. Safe: a second run on the same day only updates that day.
   workflow_dispatch: # Manual run from the Actions tab
 
 permissions:

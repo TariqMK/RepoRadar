@@ -131,7 +131,7 @@ After each **Collect stats** run, **Deploy dashboard** starts by itself and upda
 
 ### Daily runs
 
-The collector runs each day at 06:17 UTC. GitHub can start scheduled runs up to about 30 minutes late. Running it more than once on a day is safe: the newest numbers replace the older ones for that day.
+The collector runs twice each day, at 06:17 UTC and at 18:17 UTC. The second run is a backup. GitHub can start scheduled runs many hours late, and sometimes skips them. Running it more than once on a day is safe: the newest numbers replace the older ones for that day.
 
 > [!IMPORTANT]
 > GitHub turns off scheduled runs in a public repo after 60 days with no activity. If this happens, open **Actions → Collect stats** and select **Enable workflow**.
@@ -208,7 +208,7 @@ python3 -m unittest discover tests
 
 ```mermaid
 flowchart LR
-    A[Schedule 06:17 UTC<br>or manual run] --> B[collect.py]
+    A[Schedule 06:17 + 18:17 UTC<br>or manual run] --> B[collect.py]
     B -- read-only token --> C[(GitHub API)]
     B --> D[data branch<br>index.json, repos/*.json, logs/]
     D --> E[Deploy dashboard workflow]
