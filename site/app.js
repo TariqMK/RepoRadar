@@ -1,5 +1,5 @@
-// RepoRadar dashboard: loads data/index.json and each repo file, then draws totals, the traffic chart and the repo table.
-// Requires Chart.js (vendor/chart.umd.min.js). All dates are UTC.
+// RepoRadar dashboard: loads data/index.json and each repo file, then draws the overview or one repo's page.
+// Requires Chart.js (vendor/chart.umd.min.js). All dates are UTC. Address: #range=30d or #repo=Name&range=30d.
 
 (() => {
   "use strict";
@@ -11,6 +11,9 @@
     views: { label: "Views", uniques: "Daily visitors", rank: "Most viewed" },
     clones: { label: "Clones", uniques: "Daily cloners", rank: "Most cloned" },
   };
+  const OWN_REFERRERS = new Set(["github.com"]);
+  const RELEASES_SHOWN = 8;
+
   const css = getComputedStyle(document.documentElement);
   const C = {
     brass: css.getPropertyValue("--brass").trim(),
@@ -28,18 +31,21 @@
   const state = {
     range: "30d",
     metric: "views",
+    repo: null, // Name of the open repo, or null for the overview
     sort: { key: "views", dir: -1 },
+    showAllReleases: false,
     index: null,
     repos: [],
     earliest: null,
     latest: null,
     partialDay: null,
-    chart: null,
+    charts: {},
   };
 
   const $ = (sel) => document.querySelector(sel);
   const nf = new Intl.NumberFormat("en-GB");
   const fmt = (n) => (n == null ? "–" : nf.format(n));
+  const sum = (arr) => arr.reduce((a, b) => a + b, 0);
 
   // ---------- Dates (ISO yyyy-mm-dd, UTC) ----------
   const toMs = (iso) => Date.UTC(+iso.slice(0, 4), +iso.slice(5, 7) - 1, +iso.slice(8, 10));
@@ -51,12 +57,10 @@
     for (let d = a; d <= b; d = addDays(d, 1)) out.push(d);
     return out;
   };
-  const shortDate = (iso) =>
-    new Date(toMs(iso)).toLocaleDateString("en-GB", { day: "numeric", month: "short", timeZone: "UTC" });
-  const longDate = (iso) =>
-    new Date(toMs(iso)).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
-  const weekdayDate = (iso) =>
-    new Date(toMs(iso)).toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short", timeZone: "UTC" });
+  const dateFmt = (opts) => (iso) => new Date(toMs(iso)).toLocaleDateString("en-GB", { ...opts, timeZone: "UTC" });
+  const shortDate = dateFmt({ day: "numeric", month: "short" });
+  const longDate = dateFmt({ day: "numeric", month: "short", year: "numeric" });
+  const weekdayDate = dateFmt({ weekday: "short", day: "numeric", month: "short" });
 
   // ---------- Loading ----------
   async function getJSON(path, tries = 3) {
@@ -144,10 +148,7 @@
     // Compare like with like: today's unfinished day is left out, and the previous window is cut to the same length.
     const cmpEnd = state.partialDay === end && n > 1 ? addDays(end, -1) : end;
     const len = daysBetween(wantStart, cmpEnd);
-    const prev =
-      prevStart >= state.earliest
-        ? { start: prevStart, end: addDays(prevStart, len), cmpEnd }
-        : null;
+    const prev = prevStart >= state.earliest ? { start: prevStart, end: addDays(prevStart, len), cmpEnd } : null;
     return { start, end, days: n, prev, clamped: start !== wantStart };
   }
 
@@ -158,24 +159,28 @@
     return total;
   }
 
-  function snapshotAt(series, d) {
+  function latestKey(series, d) {
     let best = null;
     for (const k in series || {}) if (k <= d && (!best || k > best)) best = k;
-    return best ? series[best] : null;
+    return best;
   }
+  const snapshotAt = (series, d) => {
+    const k = latestKey(series, d);
+    return k ? series[k] : null;
+  };
 
   const starsAt = (repo, d) => {
     const s = snapshotAt(repo.stats, d);
     return s ? s.stars : null;
   };
 
+  const assetTotal = (assets) => sum(Object.values(assets || {}));
+
   function downloadsAt(repo, d) {
     if (!repo.stats || !snapshotAt(repo.stats, d)) return null; // Not tracked yet on that date
     const snap = snapshotAt(repo.downloads, d);
     if (!snap) return 0;
-    let total = 0;
-    for (const tag in snap) for (const asset in snap[tag]) total += snap[tag][asset];
-    return total;
+    return sum(Object.values(snap).map(assetTotal));
   }
 
   // Change within the period for a cumulative counter. Null when there is no baseline before the period.
@@ -187,7 +192,6 @@
   }
 
   function repoRow(repo, p) {
-    const days = eachDay(p.start, p.end);
     const v = repo.views || {};
     return {
       repo,
@@ -199,41 +203,137 @@
       starsGained: gained(starsAt, repo, p),
       downloads: downloadsAt(repo, p.end) ?? 0,
       downloadsGained: gained(downloadsAt, repo, p),
-      spark: days.map((d) => (v[d] ? v[d].count : 0)),
+      spark: eachDay(p.start, p.end).map((d) => (v[d] ? v[d].count : 0)),
     };
+  }
+
+  // Releases published inside the period, as chart markers.
+  function releaseMarkers(repo, days) {
+    const out = [];
+    for (const [tag, m] of Object.entries(repo.releases || {})) {
+      const day = (m.published_at || "").slice(0, 10);
+      const i = days.indexOf(day);
+      if (i >= 0) out.push({ index: i, tag, prerelease: m.prerelease });
+    }
+    return out.sort((a, b) => a.index - b.index);
+  }
+
+  // ---------- Routing ----------
+  function hashFor(repo, range) {
+    const q = new URLSearchParams();
+    if (repo) q.set("repo", repo);
+    q.set("range", range);
+    return "#" + q.toString();
+  }
+
+  function readHash() {
+    const h = location.hash.slice(1);
+    if (h in RANGES) {
+      state.range = h; // Old style address, for example #30d
+      state.repo = null;
+      return;
+    }
+    const q = new URLSearchParams(h);
+    const range = q.get("range");
+    if (range in RANGES) state.range = range;
+    state.repo = q.get("repo") || null;
   }
 
   // ---------- Rendering ----------
   function render() {
     const p = period();
-    const rows = state.repos.map((r) => repoRow(r, p));
-    renderHeader(p);
-    renderStats(p, rows);
-    renderChart(p);
-    renderRank(rows);
-    renderTable(rows);
+    const repo = state.repo ? state.repos.find((r) => r.name === state.repo) : null;
+    const inRepo = Boolean(state.repo);
+    $("#overview").hidden = inRepo;
+    $("#repo-view").hidden = !inRepo;
+    $("#back").hidden = !inRepo;
+    $("#back").href = hashFor(null, state.range);
+    renderFooter();
+    if (inRepo && !repo) {
+      renderMissing();
+    } else if (inRepo) {
+      renderRepo(repo, p);
+    } else {
+      renderOverview(p);
+    }
     syncControls();
   }
 
-  function renderHeader(p) {
-    const since = state.index.data_since;
-    $("#title").textContent = RANGE_NAMES[state.range];
-    const count = state.repos.length;
-    const span = `${shortDate(p.start)} – ${shortDate(p.end)}`;
-    let sub = `${count} public ${count === 1 ? "repo" : "repos"} by ${state.index.user} · ${span}`;
-    if (p.clamped) sub += ` · ${p.days > 0 ? daysBetween(p.start, p.end) + 1 : 0} days of history so far`;
-    $("#subtitle").textContent = sub;
-    const day = daysBetween(since, toIso(Date.now())) + 1;
-    const stamp = $("#stamp");
-    stamp.textContent = `Logged since ${longDate(since)} · day ${day}`;
-    stamp.title = "Daily snapshots start on this date. Traffic from the 14 days before it came from GitHub's own window.";
-    stamp.hidden = false;
-    document.title = `RepoRadar · ${RANGE_NAMES[state.range]}`;
+  function renderFooter() {
     $("#footer-note").textContent = `Collected each day from the GitHub API. Public repos only. Last update ${
       state.index.last_run ? state.index.last_run.replace("T", " ").slice(0, 16) + " UTC" : "unknown"
     }.`;
   }
 
+  function renderStamp() {
+    const since = state.index.data_since;
+    const day = daysBetween(since, toIso(Date.now())) + 1;
+    const stamp = $("#stamp");
+    stamp.textContent = `Logged since ${longDate(since)} · day ${day}`;
+    stamp.title = "Daily snapshots start on this date. Traffic from the 14 days before it came from GitHub's own window.";
+    stamp.hidden = false;
+  }
+
+  function spanText(p) {
+    let s = `${shortDate(p.start)} – ${shortDate(p.end)}`;
+    if (p.clamped) s += ` · ${daysBetween(p.start, p.end) + 1} days of history so far`;
+    return s;
+  }
+
+  function renderMissing() {
+    $("#title").textContent = "Repo not found";
+    $("#subtitle").textContent = `RepoRadar has no data for "${state.repo}". It may be private, archived or renamed.`;
+    $("#repo-view").hidden = true;
+    document.title = "RepoRadar";
+  }
+
+  // ----- Overview -----
+  function renderOverview(p) {
+    const rows = state.repos.map((r) => repoRow(r, p));
+    const count = state.repos.length;
+    $("#title").textContent = RANGE_NAMES[state.range];
+    $("#subtitle").textContent = `${count} public ${count === 1 ? "repo" : "repos"} by ${state.index.user} · ${spanText(p)}`;
+    renderStamp();
+    document.title = `RepoRadar · ${RANGE_NAMES[state.range]}`;
+    renderStats($("#stats"), p, rows, state.repos);
+    trafficChart({ key: "overview", canvas: "#chart", title: "#chart-title", legend: "#legend", repos: state.repos, p, markers: [] });
+    renderRank(rows);
+    renderTable(rows);
+  }
+
+  // ----- One repo -----
+  function renderRepo(repo, p) {
+    const meta = repo.meta || {};
+    const lang = snapshotAt(repo.stats, state.latest)?.language;
+    $("#title").textContent = repo.name;
+    const sub = [meta.description, lang].filter(Boolean).join(" · ");
+    $("#subtitle").innerHTML =
+      `${esc(sub || "No description")}<span class="sub-links">${esc(RANGE_NAMES[state.range])} · ${esc(spanText(p))} · ` +
+      `<a href="${esc(meta.html_url || "#")}">Open on GitHub</a>` +
+      (meta.homepage ? ` · <a href="${esc(meta.homepage)}">Website</a>` : "") +
+      `</span>`;
+    renderStamp();
+    document.title = `${repo.name} · RepoRadar`;
+
+    const rows = [repoRow(repo, p)];
+    renderStats($("#repo-stats"), p, rows, [repo]);
+    const days = eachDay(p.start, p.end);
+    trafficChart({
+      key: "repo",
+      canvas: "#repo-chart",
+      title: "#repo-chart-title",
+      legend: "#repo-legend",
+      repos: [repo],
+      p,
+      markers: releaseMarkers(repo, days),
+    });
+    renderReleases(repo, p);
+    renderReferrers(repo, p);
+    renderStars(repo, p);
+    renderPaths(repo, p);
+  }
+
+  // ---------- Stat cards ----------
   function changeText(cur, prevVal, p) {
     if (!p.prev) return `<span>No earlier data to compare</span>`;
     const label = `vs previous ${p.days} days`;
@@ -248,15 +348,15 @@
   function gainedText(rows, key, p) {
     const known = rows.filter((r) => r[key] != null);
     if (!known.length) return `<span>Tracked from ${longDate(state.index.data_since)}</span>`;
-    const g = known.reduce((s, r) => s + r[key], 0);
+    const g = sum(known.map((r) => r[key]));
     const cls = g > 0 ? "up" : g < 0 ? "down" : "flat";
     const sign = g > 0 ? "+" : g < 0 ? "−" : "";
     return `<b class="${cls}">${sign}${fmt(Math.abs(g))}</b> in ${RANGES[state.range] ? `${p.days} days` : "all time"}`;
   }
 
-  function renderStats(p, rows) {
-    const total = (k) => rows.reduce((s, r) => s + r[k], 0);
-    const sumAll = (metric, field, a, b) => state.repos.reduce((s, r) => s + sumTraffic(r, metric, field, a, b), 0);
+  function renderStats(el, p, rows, repos) {
+    const total = (k) => sum(rows.map((r) => r[k]));
+    const sumAll = (metric, field, a, b) => sum(repos.map((r) => sumTraffic(r, metric, field, a, b)));
     const compare = (metric, field) =>
       p.prev
         ? changeText(sumAll(metric, field, p.start, p.prev.cmpEnd), sumAll(metric, field, p.prev.start, p.prev.end), p)
@@ -268,9 +368,9 @@
       { label: "Clones", value: total("clones"), change: compare("clones", "count") },
       { label: "Stars", value: total("stars"), change: gainedText(rows, "starsGained", p) },
       { label: "Downloads", value: total("downloads"), change: gainedText(rows, "downloadsGained", p) },
-      referredCard(p),
+      referredCard(p, repos),
     ];
-    $("#stats").innerHTML = cards
+    el.innerHTML = cards
       .map(
         (c) => `<div class="stat${c.lead ? " lead" : ""}"${c.title ? ` title="${esc(c.title)}"` : ""}>
           <span class="stat-label">${c.label}</span>
@@ -283,18 +383,17 @@
 
   // Views that arrived from a link on another site. GitHub only gives a 14-day total (top 10 sites per repo),
   // so this card always covers the 14 days up to the end of the period, whatever range is selected.
-  function referredCard(p) {
-    const own = new Set(["github.com"]);
+  function referredCard(p, repos) {
     let referred = 0;
     let have = false;
-    for (const r of state.repos) {
+    for (const r of repos) {
       const list = snapshotAt(r.referrers, p.end);
       if (!list) continue;
       have = true;
-      for (const ref of list) if (!own.has(String(ref.referrer).toLowerCase())) referred += ref.count || 0;
+      for (const ref of list) if (!OWN_REFERRERS.has(String(ref.referrer).toLowerCase())) referred += ref.count || 0;
     }
     const from = addDays(p.end, -13);
-    const views14 = state.repos.reduce((s, r) => s + sumTraffic(r, "views", "count", from, p.end), 0);
+    const views14 = sum(repos.map((r) => sumTraffic(r, "views", "count", from, p.end)));
     const share = views14 ? Math.round((referred / views14) * 100) : 0;
     return {
       label: "From other sites",
@@ -304,163 +403,219 @@
     };
   }
 
+  // ---------- Chart helpers ----------
   // Draws a vertical hairline at the hovered day.
   const crosshair = {
     id: "crosshair",
     afterDatasetsDraw(chart) {
       const active = chart.tooltip && chart.tooltip.getActiveElements();
       if (!active || !active.length) return;
-      const x = active[0].element.x;
+      const x = Math.round(active[0].element.x) + 0.5;
       const { top, bottom } = chart.chartArea;
       const ctx = chart.ctx;
       ctx.save();
       ctx.strokeStyle = "rgba(212, 208, 200, 0.22)";
       ctx.lineWidth = 1;
       ctx.beginPath();
-      ctx.moveTo(Math.round(x) + 0.5, top);
-      ctx.lineTo(Math.round(x) + 0.5, bottom);
+      ctx.moveTo(x, top);
+      ctx.lineTo(x, bottom);
       ctx.stroke();
       ctx.restore();
     },
   };
 
-  function chartData(p) {
-    const days = eachDay(p.start, p.end);
-    const m = state.metric;
-    const count = days.map((d) => state.repos.reduce((s, r) => s + ((r[m] || {})[d]?.count || 0), 0));
-    const uniq = days.map((d) => state.repos.reduce((s, r) => s + ((r[m] || {})[d]?.uniques || 0), 0));
-    return { days, count, uniq };
+  // Draws a dashed brass line and a small tag for each release in chart.$markers.
+  const releaseLines = {
+    id: "releaseLines",
+    beforeDatasetsDraw(chart) {
+      const markers = chart.$markers || [];
+      if (!markers.length) return;
+      const { top, bottom, left, right } = chart.chartArea;
+      const xScale = chart.scales.x;
+      const ctx = chart.ctx;
+      ctx.save();
+      ctx.font = `400 10px ${C.mono}`;
+      let lastLabelEnd = -Infinity;
+      for (const m of markers) {
+        const x = Math.round(xScale.getPixelForValue(m.index)) + 0.5;
+        ctx.strokeStyle = "rgba(201, 169, 110, 0.55)";
+        ctx.setLineDash([2, 3]);
+        ctx.lineWidth = 1;
+        ctx.beginPath();
+        ctx.moveTo(x, top);
+        ctx.lineTo(x, bottom);
+        ctx.stroke();
+        ctx.setLineDash([]);
+        // Tag in the padding above the plot, skipped when it would overlap the previous one
+        const text = m.tag;
+        const w = ctx.measureText(text).width + 10;
+        const tx = Math.max(left, Math.min(x - w / 2, right - w));
+        if (tx < lastLabelEnd + 4) continue;
+        lastLabelEnd = tx + w;
+        ctx.fillStyle = "#2a2621";
+        ctx.strokeStyle = "rgba(201, 169, 110, 0.45)";
+        roundRect(ctx, tx, top - 22, w, 16, 4);
+        ctx.fill();
+        ctx.stroke();
+        ctx.fillStyle = C.brass;
+        ctx.textBaseline = "middle";
+        ctx.fillText(text, tx + 5, top - 13.5);
+      }
+      ctx.restore();
+    },
+  };
+
+  function roundRect(ctx, x, y, w, h, r) {
+    ctx.beginPath();
+    ctx.moveTo(x + r, y);
+    ctx.arcTo(x + w, y, x + w, y + h, r);
+    ctx.arcTo(x + w, y + h, x, y + h, r);
+    ctx.arcTo(x, y + h, x, y, r);
+    ctx.arcTo(x, y, x + w, y, r);
+    ctx.closePath();
   }
 
-  function renderChart(p) {
-    const { days, count, uniq } = chartData(p);
-    const meta = METRICS[state.metric];
-    const partialIdx = state.partialDay ? days.indexOf(state.partialDay) : -1;
-    const dashPartial = (ctx) => (partialIdx > 0 && ctx.p1DataIndex === partialIdx ? [4, 4] : undefined);
-
-    $("#chart-title").textContent = `${meta.label} per day`;
-    $("#legend").innerHTML =
-      `<li style="color:${C.brass}"><i></i><span style="color:${C.text2}">${meta.label}</span></li>` +
-      `<li style="color:${C.text3}"><i></i><span>${meta.uniques}</span></li>` +
-      (partialIdx > 0 ? `<li class="dashed"><i></i><span>Today, still counting</span></li>` : "");
-
-    const datasets = [
-      {
-        label: meta.label,
-        data: count,
-        borderColor: C.brass,
-        backgroundColor: "rgba(201, 169, 110, 0.10)",
-        fill: "origin",
-        borderWidth: 2,
-        pointRadius: 0,
-        pointHoverRadius: 4,
-        pointHoverBackgroundColor: C.brass,
-        pointHoverBorderColor: C.card,
-        pointHoverBorderWidth: 2,
-        cubicInterpolationMode: "monotone",
-        segment: { borderDash: dashPartial },
-        order: 1,
+  function baseOptions({ topPad = 4 } = {}) {
+    return {
+      responsive: true,
+      maintainAspectRatio: false,
+      animation: { duration: 360, easing: "easeOutQuart" },
+      interaction: { mode: "index", intersect: false },
+      layout: { padding: { top: topPad, right: 4 } },
+      scales: {
+        x: {
+          grid: { display: false },
+          border: { color: C.line },
+          ticks: {
+            maxRotation: 0,
+            autoSkip: true,
+            autoSkipPadding: 24,
+            padding: 8,
+            callback(value) {
+              return shortDate(this.getLabelForValue(value));
+            },
+          },
+        },
+        y: {
+          beginAtZero: true,
+          grace: "8%",
+          border: { display: false },
+          grid: { color: C.grid, drawTicks: false },
+          ticks: { padding: 12, maxTicksLimit: 5, precision: 0, callback: (v) => nf.format(v) },
+        },
       },
-      {
-        label: meta.uniques,
-        data: uniq,
-        borderColor: C.text3,
-        backgroundColor: "transparent",
-        fill: false,
-        borderWidth: 1.5,
-        pointRadius: 0,
-        pointHoverRadius: 3.5,
-        pointHoverBackgroundColor: C.text2,
-        pointHoverBorderColor: C.card,
-        pointHoverBorderWidth: 2,
-        cubicInterpolationMode: "monotone",
-        segment: { borderDash: dashPartial },
-        order: 2,
+      plugins: {
+        legend: { display: false },
+        tooltip: {
+          backgroundColor: C.raised,
+          borderColor: "rgba(212, 208, 200, 0.14)",
+          borderWidth: 1,
+          cornerRadius: 10,
+          padding: 12,
+          caretSize: 0,
+          caretPadding: 12,
+          titleColor: C.text,
+          titleFont: { family: C.sans, size: 13, weight: "500" },
+          titleMarginBottom: 8,
+          bodyColor: C.text2,
+          bodyFont: { family: C.mono, size: 12 },
+          bodySpacing: 6,
+          footerColor: C.brass,
+          footerFont: { family: C.mono, size: 12, weight: "400" },
+          footerMarginTop: 8,
+          boxWidth: 8,
+          boxHeight: 8,
+          boxPadding: 6,
+          usePointStyle: true,
+          callbacks: {
+            title(items) {
+              const d = items[0].label;
+              return weekdayDate(d) + (d === state.partialDay ? " · still counting" : "");
+            },
+            label: (item) => ` ${item.dataset.label}  ${fmt(item.parsed.y)}`,
+            labelPointStyle: () => ({ pointStyle: "circle", rotation: 0 }),
+            labelColor: (item) => ({ borderColor: item.dataset.borderColor, backgroundColor: item.dataset.borderColor }),
+            footer(items) {
+              const ms = (items[0].chart.$markers || []).filter((m) => m.index === items[0].dataIndex);
+              return ms.length ? ms.map((m) => `Released ${m.tag}${m.prerelease ? " (pre-release)" : ""}`) : "";
+            },
+          },
+        },
       },
-    ];
-    const label = `${meta.label} per day, ${shortDate(p.start)} to ${shortDate(p.end)}. Total ${fmt(
-      count.reduce((a, b) => a + b, 0)
-    )}.`;
-    $("#chart").setAttribute("aria-label", label);
+    };
+  }
 
-    if (state.chart) {
-      state.chart.data.labels = days;
-      state.chart.data.datasets = datasets;
-      state.chart.update();
-      return;
+  function upsertChart(key, canvas, data, options, markers = []) {
+    let chart = state.charts[key];
+    if (chart) {
+      chart.$markers = markers;
+      chart.data.labels = data.labels;
+      chart.data.datasets = data.datasets;
+      chart.update();
+      return chart;
     }
-
     Chart.defaults.font.family = C.mono;
     Chart.defaults.font.size = 11;
     Chart.defaults.color = C.text3;
-
-    state.chart = new Chart($("#chart"), {
-      type: "line",
-      data: { labels: days, datasets },
-      plugins: [crosshair],
-      options: {
-        responsive: true,
-        maintainAspectRatio: false,
-        animation: { duration: 360, easing: "easeOutQuart" },
-        interaction: { mode: "index", intersect: false },
-        layout: { padding: { top: 4, right: 4 } },
-        scales: {
-          x: {
-            grid: { display: false },
-            border: { color: C.line },
-            ticks: {
-              maxRotation: 0,
-              autoSkip: true,
-              autoSkipPadding: 24,
-              padding: 8,
-              callback(value) {
-                return shortDate(this.getLabelForValue(value));
-              },
-            },
-          },
-          y: {
-            beginAtZero: true,
-            grace: "8%",
-            border: { display: false },
-            grid: { color: C.grid, drawTicks: false },
-            ticks: { padding: 12, maxTicksLimit: 5, precision: 0, callback: (v) => nf.format(v) },
-          },
-        },
-        plugins: {
-          legend: { display: false },
-          tooltip: {
-            backgroundColor: C.raised,
-            borderColor: "rgba(212, 208, 200, 0.14)",
-            borderWidth: 1,
-            cornerRadius: 10,
-            padding: 12,
-            caretSize: 0,
-            caretPadding: 12,
-            titleColor: C.text,
-            titleFont: { family: C.sans, size: 13, weight: "500" },
-            titleMarginBottom: 8,
-            bodyColor: C.text2,
-            bodyFont: { family: C.mono, size: 12 },
-            bodySpacing: 6,
-            boxWidth: 8,
-            boxHeight: 8,
-            boxPadding: 6,
-            usePointStyle: true,
-            callbacks: {
-              title(items) {
-                const d = items[0].label;
-                return weekdayDate(d) + (d === state.partialDay ? " · still counting" : "");
-              },
-              label: (item) => ` ${item.dataset.label}  ${fmt(item.parsed.y)}`,
-              labelPointStyle: () => ({ pointStyle: "circle", rotation: 0 }),
-              labelColor: (item) => ({ borderColor: item.dataset.borderColor, backgroundColor: item.dataset.borderColor }),
-            },
-          },
-        },
-      },
-    });
+    chart = new Chart($(canvas), { type: "line", data, options, plugins: [crosshair, releaseLines] });
+    chart.$markers = markers;
+    chart.update("none");
+    state.charts[key] = chart;
+    return chart;
   }
 
+  function trafficChart({ key, canvas, title, legend, repos, p, markers }) {
+    const days = eachDay(p.start, p.end);
+    const m = state.metric;
+    const meta = METRICS[m];
+    const count = days.map((d) => sum(repos.map((r) => (r[m] || {})[d]?.count || 0)));
+    const uniq = days.map((d) => sum(repos.map((r) => (r[m] || {})[d]?.uniques || 0)));
+    const partialIdx = state.partialDay ? days.indexOf(state.partialDay) : -1;
+    const dashPartial = (ctx) => (partialIdx > 0 && ctx.p1DataIndex === partialIdx ? [4, 4] : undefined);
+
+    $(title).textContent = `${meta.label} per day`;
+    $(legend).innerHTML =
+      `<li style="color:${C.brass}"><i></i><span style="color:${C.text2}">${meta.label}</span></li>` +
+      `<li style="color:${C.text3}"><i></i><span>${meta.uniques}</span></li>` +
+      (markers.length ? `<li class="marker"><i></i><span>Release</span></li>` : "") +
+      (partialIdx > 0 ? `<li class="dashed"><i></i><span>Today, still counting</span></li>` : "");
+
+    const line = (label, data, color, extra) => ({
+      label,
+      data,
+      borderColor: color,
+      pointRadius: 0,
+      pointHoverBorderColor: C.card,
+      pointHoverBorderWidth: 2,
+      cubicInterpolationMode: "monotone",
+      segment: { borderDash: dashPartial },
+      ...extra,
+    });
+    const datasets = [
+      line(meta.label, count, C.brass, {
+        backgroundColor: "rgba(201, 169, 110, 0.10)",
+        fill: "origin",
+        borderWidth: 2,
+        pointHoverRadius: 4,
+        pointHoverBackgroundColor: C.brass,
+        order: 1,
+      }),
+      line(meta.uniques, uniq, C.text3, {
+        backgroundColor: "transparent",
+        fill: false,
+        borderWidth: 1.5,
+        pointHoverRadius: 3.5,
+        pointHoverBackgroundColor: C.text2,
+        order: 2,
+      }),
+    ];
+    let aria = `${meta.label} per day, ${shortDate(p.start)} to ${shortDate(p.end)}. Total ${fmt(sum(count))}.`;
+    if (markers.length) aria += ` Releases: ${markers.map((x) => x.tag).join(", ")}.`;
+    $(canvas).setAttribute("aria-label", aria);
+    upsertChart(key, canvas, { labels: days, datasets }, baseOptions({ topPad: markers.length ? 24 : 4 }), markers);
+  }
+
+  // ---------- Overview parts ----------
   function renderRank(rows) {
     const m = state.metric;
     const top = rows.filter((r) => r[m] > 0).sort((a, b) => b[m] - a[m]).slice(0, 8);
@@ -474,7 +629,7 @@
       .map(
         (r, i) => `<li>
           <span class="pos">${i + 1}</span>
-          <a class="name" href="${esc(r.repo.meta?.html_url || "#")}">${esc(r.name)}</a>
+          <a class="name" href="${hashFor(r.name, state.range)}">${esc(r.name)}</a>
           <span class="val">${fmt(r[m])}</span>
           <span class="bar"><span style="width:${Math.max((r[m] / max) * 100, 2).toFixed(1)}%"></span></span>
         </li>`
@@ -482,12 +637,10 @@
       .join("");
   }
 
-  function sparkline(values) {
-    const w = 112;
-    const h = 28;
-    const max = Math.max(...values, 1);
+  function sparkline(values, w = 112, h = 28) {
     const n = values.length;
     if (n < 2) return "";
+    const max = Math.max(...values, 1);
     const pts = values.map((v, i) => `${((i / (n - 1)) * w).toFixed(1)},${(h - 2 - (v / max) * (h - 4)).toFixed(1)}`);
     return `<svg class="spark" viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" aria-hidden="true">
       <polyline points="${pts.join(" ")}" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
@@ -510,11 +663,11 @@
     $("#repos tbody").innerHTML = rows
       .map((r) => {
         const meta = r.repo.meta || {};
-        const lang = r.repo.stats ? snapshotAt(r.repo.stats, state.latest)?.language : null;
+        const lang = snapshotAt(r.repo.stats, state.latest)?.language;
         const subtitle = [lang, meta.description].filter(Boolean).join(" · ");
-        return `<tr>
+        return `<tr data-href="${hashFor(r.name, state.range)}">
           <td class="col-name"><div class="repo-name">
-            <a href="${esc(meta.html_url || "#")}">${esc(r.name)}</a>
+            <a href="${hashFor(r.name, state.range)}">${esc(r.name)}</a>
             ${subtitle ? `<small title="${esc(subtitle)}">${esc(subtitle)}</small>` : ""}
           </div></td>
           <td class="col-spark">${sparkline(r.spark)}</td>
@@ -532,6 +685,163 @@
     if (active) active.parentElement.setAttribute("aria-sort", dir > 0 ? "ascending" : "descending");
   }
 
+  // ---------- Repo parts ----------
+  function renderReleases(repo, p) {
+    const snap = snapshotAt(repo.downloads, p.end) || {};
+    const baseKey = latestKey(repo.downloads, addDays(p.start, -1));
+    const base = baseKey ? repo.downloads[baseKey] : null;
+    const list = Object.entries(repo.releases || {})
+      .filter(([tag]) => tag in snap) // Releases deleted on GitHub are left out
+      .map(([tag, m]) => {
+        const total = assetTotal(snap[tag]);
+        return {
+          tag,
+          m,
+          total,
+          assets: snap[tag],
+          gained: base ? total - assetTotal(base[tag]) : null,
+        };
+      })
+      .sort((a, b) => String(b.m.published_at).localeCompare(String(a.m.published_at)));
+
+    const el = $("#releases");
+    const more = $("#rel-more");
+    if (!list.length) {
+      el.innerHTML = `<li class="rank-empty">No releases</li>`;
+      $("#rel-meta").textContent = "";
+      more.hidden = true;
+      return;
+    }
+    $("#rel-meta").textContent = `${list.length} ${list.length === 1 ? "release" : "releases"} · ${fmt(sum(list.map((r) => r.total)))} total`;
+    const max = Math.max(...list.map((r) => r.total), 1);
+    const shown = state.showAllReleases ? list : list.slice(0, RELEASES_SHOWN);
+    el.innerHTML = shown
+      .map((r) => {
+        const assets = Object.entries(r.assets)
+          .map(([n, c]) => `${n}: ${c}`)
+          .join("\n");
+        const date = r.m.published_at ? shortDate(r.m.published_at.slice(0, 10)) + " " + r.m.published_at.slice(0, 4) : "";
+        const g = r.gained ? `<span class="gain">+${fmt(r.gained)}</span>` : "";
+        return `<li title="${esc(assets || "No files")}">
+          <span class="rel-tag"><a class="name" href="${esc(r.m.html_url || "#")}">${esc(r.tag)}</a>
+            <small>${esc(date)}${r.m.prerelease ? " · pre-release" : ""}</small></span>
+          <span class="val">${g}${fmt(r.total)}</span>
+          <span class="bar"><span style="width:${Math.max((r.total / max) * 100, 1.5).toFixed(1)}%"></span></span>
+        </li>`;
+      })
+      .join("");
+    more.hidden = list.length <= RELEASES_SHOWN;
+    more.textContent = state.showAllReleases ? "Show fewer" : `Show all ${list.length}`;
+  }
+
+  function renderReferrers(repo, p) {
+    const all = repo.referrers || {};
+    const endKey = latestKey(all, p.end);
+    const dates = Object.keys(all)
+      .filter((d) => d >= p.start && d <= p.end)
+      .sort();
+    const latest = endKey ? all[endKey] : [];
+    const names = new Set(latest.map((r) => r.referrer));
+    for (const d of dates) for (const r of all[d]) names.add(r.referrer);
+
+    const rows = [...names].map((name) => {
+      const now = latest.find((r) => r.referrer === name);
+      const series = dates.map((d) => all[d].find((r) => r.referrer === name)?.count || 0);
+      return { name, count: now?.count || 0, uniques: now?.uniques || 0, series, own: OWN_REFERRERS.has(name.toLowerCase()) };
+    });
+    rows.sort((a, b) => b.count - a.count || a.name.localeCompare(b.name));
+
+    const body = $("#referrers tbody");
+    if (!rows.length) {
+      body.innerHTML = `<tr><td colspan="4" class="empty-cell">No visits from other sites in the last 14 days</td></tr>`;
+      return;
+    }
+    const history = dates.length >= 2;
+    $("#referrers").classList.toggle("no-history", !history);
+    body.innerHTML = rows
+      .map(
+        (r) => `<tr>
+          <td><span class="site">${esc(r.name)}</span>${r.own ? `<small class="tag">on GitHub</small>` : ""}</td>
+          <td class="col-spark">${history ? sparkline(r.series, 96, 24) : `<span class="muted-dash">Builds daily</span>`}</td>
+          <td class="num">${cell(r.count)}</td>
+          <td class="num hide-sm">${cell(r.uniques)}</td>
+        </tr>`
+      )
+      .join("");
+  }
+
+  function renderStars(repo, p) {
+    const keys = Object.keys(repo.stats || {}).sort();
+    const first = keys[0];
+    const box = $("#stars-box");
+    const empty = $("#stars-empty");
+    const nowStars = starsAt(repo, p.end);
+    const g = gained(starsAt, repo, p);
+    $("#stars-meta").textContent = nowStars == null ? "" : `${fmt(nowStars)} now${g ? ` · ${g > 0 ? "+" : "−"}${fmt(Math.abs(g))} in this period` : ""}`;
+    const start = first && first > p.start ? first : p.start;
+    const days = first ? eachDay(start, p.end) : [];
+    if (days.length < 2) {
+      box.hidden = true;
+      empty.hidden = false;
+      empty.textContent = first
+        ? `Star history starts on ${longDate(first)}. The chart appears from the second daily snapshot.`
+        : "No star data yet.";
+      return;
+    }
+    box.hidden = false;
+    empty.hidden = true;
+    const vals = days.map((d) => starsAt(repo, d));
+    const opts = baseOptions();
+    opts.scales.y.beginAtZero = false;
+    opts.scales.y.grace = "20%";
+    const datasets = [
+      {
+        label: "Stars",
+        data: vals,
+        borderColor: C.brass,
+        borderWidth: 2,
+        stepped: "after",
+        pointRadius: 0,
+        pointHoverRadius: 4,
+        pointHoverBackgroundColor: C.brass,
+        pointHoverBorderColor: C.card,
+        pointHoverBorderWidth: 2,
+        fill: false,
+      },
+    ];
+    $("#stars-chart").setAttribute("aria-label", `Stars from ${shortDate(days[0])} to ${shortDate(p.end)}: ${fmt(vals[0])} to ${fmt(vals[vals.length - 1])}.`);
+    upsertChart("stars", "#stars-chart", { labels: days, datasets }, opts, releaseMarkers(repo, days));
+  }
+
+  function renderPaths(repo, p) {
+    const list = snapshotAt(repo.paths, p.end) || [];
+    const prefix = `/${state.index.user}/${repo.name}`;
+    const body = $("#paths tbody");
+    if (!list.length) {
+      body.innerHTML = `<tr><td colspan="3" class="empty-cell">No page views in the last 14 days</td></tr>`;
+      return;
+    }
+    body.innerHTML = list
+      .map((r) => {
+        let label = r.path.startsWith(prefix) ? r.path.slice(prefix.length) : r.path;
+        label = decodeURIComponentSafe(label) || "Repo home";
+        return `<tr>
+          <td class="path"><a href="https://github.com${esc(r.path)}" title="${esc(r.title || r.path)}">${esc(label)}</a></td>
+          <td class="num">${cell(r.count)}</td>
+          <td class="num hide-sm">${cell(r.uniques)}</td>
+        </tr>`;
+      })
+      .join("");
+  }
+
+  function decodeURIComponentSafe(s) {
+    try {
+      return decodeURIComponent(s);
+    } catch (e) {
+      return s;
+    }
+  }
+
   function esc(s) {
     return String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
   }
@@ -542,15 +852,10 @@
     document.querySelectorAll("[data-metric]").forEach((b) => b.setAttribute("aria-checked", String(b.dataset.metric === state.metric)));
   }
 
-  function readHash() {
-    const h = location.hash.replace("#", "");
-    if (h in RANGES) state.range = h;
-  }
-
   document.querySelectorAll("[data-range]").forEach((b) =>
     b.addEventListener("click", () => {
       state.range = b.dataset.range;
-      history.replaceState(null, "", "#" + state.range);
+      history.replaceState(null, "", hashFor(state.repo, state.range));
       if (state.repos.length) render();
       else syncControls();
     })
@@ -568,6 +873,26 @@
       if (state.repos.length) renderTable(state.repos.map((r) => repoRow(r, period())));
     })
   );
+  // A click anywhere on a table row opens that repo, except on a link inside it.
+  $("#repos tbody").addEventListener("click", (e) => {
+    if (e.target.closest("a")) return;
+    const tr = e.target.closest("tr[data-href]");
+    if (tr) location.hash = tr.dataset.href;
+  });
+  $("#rel-more").addEventListener("click", () => {
+    state.showAllReleases = !state.showAllReleases;
+    render();
+  });
+  window.addEventListener("hashchange", () => {
+    const before = state.repo;
+    readHash();
+    if (state.repo !== before) {
+      state.showAllReleases = false;
+      window.scrollTo(0, 0);
+    }
+    if (state.repos.length) render();
+    else syncControls();
+  });
   // Arrow keys move between options in the segmented controls.
   document.querySelectorAll('[role="radiogroup"]').forEach((group) =>
     group.addEventListener("keydown", (e) => {

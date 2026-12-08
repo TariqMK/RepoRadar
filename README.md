@@ -36,6 +36,19 @@ The dashboard shows the saved history on one page:
 
 It works on a phone, a tablet and a desktop screen.
 
+### A page for each repo
+
+Select a repo in the table or in the ranked list to open its page. The page shows:
+
+- The same totals, for that repo only
+- Views or clones per day, with a dashed line on each day a release was published. Use it to see if a release caused a spike
+- Downloads for each release, newest first. Point at a release to see the count for each file
+- The sites that send visitors, with a small chart of how each one changes over time
+- Stars over time, with the same release lines
+- The 10 most visited pages of the repo
+
+Select **All repos** to go back. The address of the page includes the repo and the date range, so you can bookmark it.
+
 > [!NOTE]
 > GitHub counts your own page views, and most clones come from automated tools. Use **From other sites** to see visits from other people.
 

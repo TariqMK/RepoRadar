@@ -34,6 +34,10 @@
   <main class="page" id="page" aria-busy="true">
     <section class="intro">
       <div>
+        <a class="back" id="back" href="#" hidden>
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3.5 5.5 8l4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          All repos
+        </a>
         <h1 id="title">Loading</h1>
         <p class="sub" id="subtitle"></p>
       </div>
@@ -43,6 +47,7 @@
     <p class="status" id="status" role="status">Loading data</p>
 
     <div id="content" hidden>
+    <div id="overview" hidden>
       <section class="stats" id="stats" aria-label="Totals for the selected period"></section>
 
       <section class="grid">
@@ -118,6 +123,90 @@
           </div>
         </dl>
       </section>
+    </div>
+
+    <div id="repo-view" hidden>
+      <section class="stats" id="repo-stats" aria-label="Totals for this repo"></section>
+
+      <section class="grid">
+        <article class="panel chart-panel">
+          <header class="panel-head">
+            <div>
+              <h2 id="repo-chart-title">Traffic</h2>
+              <ul class="legend" id="repo-legend"></ul>
+            </div>
+            <div class="toggle" role="radiogroup" aria-label="Chart metric">
+              <button type="button" role="radio" data-metric="views">Views</button>
+              <button type="button" role="radio" data-metric="clones">Clones</button>
+            </div>
+          </header>
+          <div class="chart-box">
+            <canvas id="repo-chart" role="img" aria-label="Daily traffic chart for this repo"></canvas>
+          </div>
+        </article>
+
+        <article class="panel">
+          <header class="panel-head">
+            <h2>Downloads by release</h2>
+            <p class="meta" id="rel-meta"></p>
+          </header>
+          <ol class="rank releases" id="releases"></ol>
+          <button type="button" class="more" id="rel-more" hidden></button>
+        </article>
+      </section>
+
+      <section class="grid grid-even">
+        <article class="panel">
+          <header class="panel-head">
+            <h2>Sites that send visitors</h2>
+            <p class="meta">14-day totals, saved daily</p>
+          </header>
+          <div class="table-wrap">
+            <table class="repos mini" id="referrers">
+              <thead>
+                <tr>
+                  <th scope="col">Site</th>
+                  <th scope="col" class="col-spark">History</th>
+                  <th scope="col" class="num">Views</th>
+                  <th scope="col" class="num hide-sm">Visitors</th>
+                </tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </article>
+
+        <article class="panel">
+          <header class="panel-head">
+            <h2>Stars</h2>
+            <p class="meta" id="stars-meta"></p>
+          </header>
+          <div class="chart-box small" id="stars-box">
+            <canvas id="stars-chart" role="img" aria-label="Stars over time"></canvas>
+          </div>
+          <p class="empty-note" id="stars-empty" hidden></p>
+        </article>
+      </section>
+
+      <section class="panel table-panel">
+        <header class="panel-head">
+          <h2>Most visited pages</h2>
+          <p class="meta">Top 10, last 14 days</p>
+        </header>
+        <div class="table-wrap">
+          <table class="repos mini" id="paths">
+            <thead>
+              <tr>
+                <th scope="col">Page</th>
+                <th scope="col" class="num">Views</th>
+                <th scope="col" class="num hide-sm">Visitors</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </section>
+    </div>
     </div>
   </main>
 
