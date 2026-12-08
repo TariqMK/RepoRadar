@@ -9,7 +9,7 @@ on:
     types: [completed]
   push:
     branches: [main]
-    paths: ["site/**", "collector/card.py", ".github/workflows/pages.yml"]
+    paths: ["site/**", "collector/card.py", "assets/social-card.png", ".github/workflows/pages.yml"]
   workflow_dispatch:
 
 permissions:
@@ -37,6 +37,7 @@ jobs:
         run: |
           mkdir _site
           cp -R site/. _site/
+          cp assets/social-card.png _site/social-card.png
           if git ls-remote --exit-code --heads origin data >/dev/null; then
             git fetch --depth=1 origin data
             git archive FETCH_HEAD data/index.json data/repos | tar -x -C _site

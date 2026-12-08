@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" width="512" height="512">
+  <!-- RepoRadar icon master: three radar arcs and a dot, brass on transparent. Used by make_assets.py. -->
+  <path d="M3 17A14 14 0 0 1 17 3M6.5 17A10.5 10.5 0 0 1 17 6.5M10 17a7 7 0 0 1 7-7" fill="none" stroke="#C9A96E" stroke-width="1.6" stroke-linecap="round"/>
+  <circle cx="17" cy="17" r="1.8" fill="#C9A96E"/>
+</svg>
