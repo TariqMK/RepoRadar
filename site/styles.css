@@ -178,7 +178,7 @@ h1 {
 /* ---------- Stat cards ---------- */
 .stats {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-columns: repeat(6, minmax(0, 1fr));
   gap: 12px;
   margin-bottom: 12px;
 }
@@ -354,6 +354,22 @@ h2 { margin: 0; font-size: 15px; line-height: 20px; font-weight: 500; }
 .cell-sub.up { color: var(--pos); }
 .zero { color: var(--text-3); }
 
+/* ---------- Notes ---------- */
+.notes {
+  margin-top: 40px;
+  padding-top: 24px;
+  border-top: 1px solid var(--line);
+}
+.notes h2 { color: var(--text-2); margin-bottom: 16px; }
+.notes dl {
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px 32px;
+}
+.notes dt { font-size: 13px; font-weight: 500; margin-bottom: 4px; }
+.notes dd { margin: 0; color: var(--text-3); font-size: 13px; line-height: 20px; max-width: 44ch; }
+
 /* ---------- Footer ---------- */
 .footer {
   max-width: 1440px;
@@ -371,9 +387,7 @@ h2 { margin: 0; font-size: 15px; line-height: 20px; font-weight: 500; }
 
 /* ---------- Responsive ---------- */
 @media (max-width: 1180px) {
-  .stats { grid-template-columns: repeat(6, minmax(0, 1fr)); }
-  .stats .stat { grid-column: span 2; }
-  .stats .stat:nth-child(n + 4) { grid-column: span 3; }
+  .stats { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 @media (max-width: 1024px) {
   .grid { grid-template-columns: minmax(0, 1fr); }
@@ -384,9 +398,9 @@ h2 { margin: 0; font-size: 15px; line-height: 20px; font-weight: 500; }
   .intro { flex-direction: column; align-items: flex-start; gap: 16px; margin-bottom: 24px; }
   h1 { font-size: 26px; }
   .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
-  .stats .stat { grid-column: span 1; }
-  .stats .stat.lead { grid-column: 1 / -1; }
-  .stats .stat:nth-child(n + 4) { grid-column: span 1; }
+  .stats .stat.lead,
+  .stats .stat:last-child { grid-column: 1 / -1; }
+  .notes { margin-top: 32px; }
   .stat { padding: 16px; min-height: 104px; border-radius: 12px; }
   .stat-value { font-size: 26px; }
   .grid, .stats { margin-bottom: 8px; }

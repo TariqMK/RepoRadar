@@ -82,7 +82,7 @@
                 <th scope="col" class="col-name"><button type="button" data-sort="name">Repo</button></th>
                 <th scope="col" class="col-spark"><span>Views per day</span></th>
                 <th scope="col" class="num"><button type="button" data-sort="views">Views</button></th>
-                <th scope="col" class="num hide-sm"><button type="button" data-sort="uniques">Visitors</button></th>
+                <th scope="col" class="num hide-sm"><button type="button" data-sort="uniques">Daily visitors</button></th>
                 <th scope="col" class="num hide-sm"><button type="button" data-sort="clones">Clones</button></th>
                 <th scope="col" class="num hide-sm"><button type="button" data-sort="stars">Stars</button></th>
                 <th scope="col" class="num hide-sm"><button type="button" data-sort="downloads">Downloads</button></th>
@@ -91,6 +91,32 @@
             <tbody></tbody>
           </table>
         </div>
+      </section>
+
+      <section class="notes" aria-labelledby="notes-title">
+        <h2 id="notes-title">How to read these numbers</h2>
+        <dl>
+          <div>
+            <dt>Views</dt>
+            <dd>Every page view on GitHub, including your own. GitHub does not filter out the owner.</dd>
+          </div>
+          <div>
+            <dt>Daily visitors</dt>
+            <dd>Each repo counts each visitor once per day, and the counts are added up. One person who opens 3 repos on 2 days counts as 6.</dd>
+          </div>
+          <div>
+            <dt>From other sites</dt>
+            <dd>Views that came from a link on another site, such as a search engine or a project page. The most reliable sign of other people. GitHub gives a 14-day total of the top 10 sites per repo.</dd>
+          </div>
+          <div>
+            <dt>Clones</dt>
+            <dd>Most clones come from automated tools, such as code indexers, archivers and scanners, not from people.</dd>
+          </div>
+          <div>
+            <dt>Downloads</dt>
+            <dd>Total downloads of release files since each release was published. Includes your own downloads, for example to test a release.</dd>
+          </div>
+        </dl>
       </section>
     </div>
   </main>

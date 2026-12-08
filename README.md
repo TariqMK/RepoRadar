@@ -25,7 +25,9 @@ New repos are added automatically. Forks, archived repos and private repos are s
 
 The dashboard shows the saved history on one page:
 
-- Totals for views, unique visitors, clones, stars and downloads, with the change against the previous period
+- Totals for views, daily visitors, clones, stars and downloads, with the change against the previous period
+- Views that came from links on other sites, such as search engines. This is the most reliable sign of other people
+- A short guide, **How to read these numbers**, that says what each figure counts
 - A daily chart of views or clones. Point at a day to see its numbers
 - The most viewed repos, ranked
 - A table of all repos with a small chart of views per day. Select a column heading to sort by it
@@ -33,6 +35,9 @@ The dashboard shows the saved history on one page:
 - The date the history starts, marked **Logged since**
 
 It works on a phone, a tablet and a desktop screen.
+
+> [!NOTE]
+> GitHub counts your own page views, and most clones come from automated tools. Use **From other sites** to see visits from other people.
 
 ### Free to run
 

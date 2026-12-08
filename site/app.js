@@ -8,8 +8,8 @@
   const RANGES = { "7d": 7, "30d": 30, "90d": 90, all: null };
   const RANGE_NAMES = { "7d": "Last 7 days", "30d": "Last 30 days", "90d": "Last 90 days", all: "All time" };
   const METRICS = {
-    views: { label: "Views", uniques: "Unique visitors", rank: "Most viewed" },
-    clones: { label: "Clones", uniques: "Unique cloners", rank: "Most cloned" },
+    views: { label: "Views", uniques: "Daily visitors", rank: "Most viewed" },
+    clones: { label: "Clones", uniques: "Daily cloners", rank: "Most cloned" },
   };
   const css = getComputedStyle(document.documentElement);
   const C = {
@@ -264,20 +264,44 @@
 
     const cards = [
       { label: "Views", value: total("views"), change: compare("views", "count"), lead: true },
-      { label: "Unique visitors", value: total("uniques"), change: compare("views", "uniques") },
+      { label: "Daily visitors", value: total("uniques"), change: compare("views", "uniques") },
       { label: "Clones", value: total("clones"), change: compare("clones", "count") },
       { label: "Stars", value: total("stars"), change: gainedText(rows, "starsGained", p) },
       { label: "Downloads", value: total("downloads"), change: gainedText(rows, "downloadsGained", p) },
+      referredCard(p),
     ];
     $("#stats").innerHTML = cards
       .map(
-        (c) => `<div class="stat${c.lead ? " lead" : ""}">
+        (c) => `<div class="stat${c.lead ? " lead" : ""}"${c.title ? ` title="${esc(c.title)}"` : ""}>
           <span class="stat-label">${c.label}</span>
           <span class="stat-value">${fmt(c.value)}</span>
           <span class="stat-change">${c.change}</span>
         </div>`
       )
       .join("");
+  }
+
+  // Views that arrived from a link on another site. GitHub only gives a 14-day total (top 10 sites per repo),
+  // so this card always covers the 14 days up to the end of the period, whatever range is selected.
+  function referredCard(p) {
+    const own = new Set(["github.com"]);
+    let referred = 0;
+    let have = false;
+    for (const r of state.repos) {
+      const list = snapshotAt(r.referrers, p.end);
+      if (!list) continue;
+      have = true;
+      for (const ref of list) if (!own.has(String(ref.referrer).toLowerCase())) referred += ref.count || 0;
+    }
+    const from = addDays(p.end, -13);
+    const views14 = state.repos.reduce((s, r) => s + sumTraffic(r, "views", "count", from, p.end), 0);
+    const share = views14 ? Math.round((referred / views14) * 100) : 0;
+    return {
+      label: "From other sites",
+      value: have ? referred : null,
+      change: have ? `<b class="flat">${share}%</b> of views in the last 14 days` : `<span>No referrer data yet</span>`,
+      title: "Views that came from a link on another site, such as a search engine or your project pages. Visits from github.com are not counted.",
+    };
   }
 
   // Draws a vertical hairline at the hovered day.
