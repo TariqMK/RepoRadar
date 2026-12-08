@@ -127,6 +127,14 @@ The dashboard updates after each daily run.
 3. Open the **Actions** tab, select **Deploy dashboard**, then select **Run workflow**.
 4. When the run finishes, open the address shown on the **Settings → Pages** page.
 
+### 5. Set the link preview (optional)
+
+When you share a link to the dashboard, chat and social apps show `assets/social-card.png`. To show the same picture for links to the repo:
+
+1. Open **Settings → General** in the repo.
+2. Under **Social preview**, select **Edit → Upload an image**.
+3. Select `assets/social-card.png`.
+
 ## How to use
 
 ### Run it now
@@ -148,7 +156,7 @@ Everything runs on GitHub. Your computer does not need to be on.
 | 06:17 UTC each day | **Collect stats** | Saves the day's numbers to the `data` branch. Then checks for views spikes and opens an issue for each new one |
 | 18:17 UTC each day | **Collect stats** (backup) | The same steps again. It replaces that day's numbers with newer ones |
 | After each **Collect stats** run | **Deploy dashboard** | Publishes the dashboard with the new data and makes a new stats card |
-| When `site/` or `collector/card.py` changes on `main` | **Deploy dashboard** | Publishes the changed dashboard or card |
+| When `site/`, `collector/card.py` or `assets/social-card.png` changes on `main` | **Deploy dashboard** | Publishes the changed dashboard or card |
 | When you select **Run workflow** | Either workflow | Runs it now |
 
 UTC is the same as UK time in winter. In British Summer Time, the runs are at 07:17 and 19:17 UK time.
@@ -249,6 +257,23 @@ Bundled files and their licences are listed in `site/THIRD-PARTY-LICENSES.txt`.
 </details>
 
 <details>
+<summary><strong>Remake the social card</strong></summary>
+
+`assets/make_assets.py` makes `assets/social-card.png` from the icon in `assets/icon/reporadar.svg` and the fonts in `site/fonts/`. The name and tagline are in its **CONFIG** section. It needs PySide6, which the collector does not use, so install it in a separate virtual environment:
+
+```bash
+python3 -m venv .venv && .venv/bin/pip install PySide6
+```
+
+```bash
+.venv/bin/python assets/make_assets.py
+```
+
+The script checks that the text stays 80 px inside each edge. Commit the new PNG. **Deploy dashboard** then publishes it. If you set it as the repo's social preview, upload it again.
+
+</details>
+
+<details>
 <summary><strong>Run the tests</strong></summary>
 
 ```bash
@@ -274,7 +299,7 @@ flowchart LR
 - The workflow checks out `main` for the code and the `data` branch for the history. It creates the `data` branch on the first run.
 - The collector pushes with the workflow's own `GITHUB_TOKEN`. The `REPORADAR_TOKEN` is used for reading only.
 - `main` gets no automatic commits.
-- **Deploy dashboard** copies `site/` from `main` and `data/index.json` plus `data/repos/` from the `data` branch, then publishes them. It starts when **Collect stats** finishes, when `site/` changes on `main`, or by hand.
+- **Deploy dashboard** copies `site/` and `assets/social-card.png` from `main` and `data/index.json` plus `data/repos/` from the `data` branch, then publishes them. It starts when **Collect stats** finishes, when `site/`, `collector/card.py` or the social card changes on `main`, or by hand.
 - The dashboard compares a period with the period of the same length before it. Today is still counting, so it is left out of that comparison.
 
 **Data files on the `data` branch**
