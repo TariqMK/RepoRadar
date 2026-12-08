@@ -55,6 +55,10 @@
   "2026-12-06": {
    "count": 0,
    "uniques": 0
+  },
+  "2026-12-07": {
+   "count": 2,
+   "uniques": 2
   }
  },
  "downloads": {
@@ -101,10 +105,10 @@
  "paths": {
   "2026-12-08": [
    {
-    "count": 50,
+    "count": 42,
     "path": "/TariqMK/Wayfarer",
     "title": "Overview",
-    "uniques": 35
+    "uniques": 27
    },
    {
     "count": 4,
@@ -156,8 +160,8 @@
    },
    {
     "count": 1,
-    "path": "/TariqMK/Wayfarer/commit/d2ba7cb1140442e9d2b00e5fcdccbf54014b4524",
-    "title": "/commit/d2ba7cb1140442e9d2b00e5fcdccbf54014b4524",
+    "path": "/TariqMK/Wayfarer/projects",
+    "title": "/projects",
     "uniques": 1
    }
   ]
@@ -165,9 +169,9 @@
  "referrers": {
   "2026-12-08": [
    {
-    "count": 37,
+    "count": 30,
     "referrer": "tariqmk.github.io",
-    "uniques": 35
+    "uniques": 28
    },
    {
     "count": 2,
@@ -274,6 +278,10 @@
   },
   "2026-12-06": {
    "count": 4,
+   "uniques": 1
+  },
+  "2026-12-07": {
+   "count": 1,
    "uniques": 1
   }
  }

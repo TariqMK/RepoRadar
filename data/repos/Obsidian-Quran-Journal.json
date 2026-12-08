@@ -55,6 +55,10 @@
   "2026-12-06": {
    "count": 0,
    "uniques": 0
+  },
+  "2026-12-07": {
+   "count": 0,
+   "uniques": 0
   }
  },
  "downloads": {
@@ -84,16 +88,16 @@
  "paths": {
   "2026-12-08": [
    {
-    "count": 17,
+    "count": 20,
     "path": "/TariqMK/Obsidian-Quran-Journal",
     "title": "Overview",
-    "uniques": 13
+    "uniques": 15
    },
    {
-    "count": 6,
+    "count": 8,
     "path": "/TariqMK/Obsidian-Quran-Journal/tree/main/Markdown Files",
     "title": "/tree/main/Markdown Files",
-    "uniques": 4
+    "uniques": 6
    },
    {
     "count": 2,
@@ -142,9 +146,9 @@
  "referrers": {
   "2026-12-08": [
    {
-    "count": 10,
+    "count": 12,
     "referrer": "Google",
-    "uniques": 9
+    "uniques": 11
    },
    {
     "count": 2,
@@ -239,6 +243,10 @@
   "2026-12-06": {
    "count": 0,
    "uniques": 0
+  },
+  "2026-12-07": {
+   "count": 5,
+   "uniques": 2
   }
  }
 }

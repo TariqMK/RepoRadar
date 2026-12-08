@@ -55,6 +55,10 @@
   "2026-12-06": {
    "count": 1,
    "uniques": 1
+  },
+  "2026-12-07": {
+   "count": 1,
+   "uniques": 1
   }
  },
  "downloads": {
@@ -135,16 +139,16 @@
  "paths": {
   "2026-12-08": [
    {
-    "count": 15,
+    "count": 16,
     "path": "/TariqMK/NetBlade",
     "title": "Overview",
-    "uniques": 7
+    "uniques": 8
    },
    {
-    "count": 1,
+    "count": 2,
     "path": "/TariqMK/NetBlade/releases",
     "title": "/releases",
-    "uniques": 1
+    "uniques": 2
    },
    {
     "count": 1,
@@ -162,9 +166,9 @@
     "uniques": 1
    },
    {
-    "count": 4,
+    "count": 5,
     "referrer": "Bing",
-    "uniques": 4
+    "uniques": 5
    },
    {
     "count": 1,
@@ -309,6 +313,10 @@
   "2026-12-06": {
    "count": 4,
    "uniques": 3
+  },
+  "2026-12-07": {
+   "count": 2,
+   "uniques": 1
   }
  }
 }

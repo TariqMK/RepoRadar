@@ -55,6 +55,10 @@
   "2026-12-06": {
    "count": 0,
    "uniques": 0
+  },
+  "2026-12-07": {
+   "count": 54,
+   "uniques": 16
   }
  },
  "downloads": {
@@ -105,7 +109,7 @@
  "paths": {
   "2026-12-08": [
    {
-    "count": 3,
+    "count": 4,
     "path": "/TariqMK/Heritara",
     "title": "Overview",
     "uniques": 3
@@ -115,13 +119,19 @@
     "path": "/TariqMK/Heritara/releases/tag/v1.0.0",
     "title": "/releases/tag/v1.0.0",
     "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/Heritara/releases/tag/v1.1.2",
+    "title": "/releases/tag/v1.1.2",
+    "uniques": 1
    }
   ]
  },
  "referrers": {
   "2026-12-08": [
    {
-    "count": 3,
+    "count": 4,
     "referrer": "github.com",
     "uniques": 3
    },
@@ -171,7 +181,7 @@
    "language": "Rust",
    "open_issues": 0,
    "pushed_at": "2026-12-07T23:40:14Z",
-   "size_kb": 6649,
+   "size_kb": 7138,
    "stars": 1,
    "watchers": 0
   }
@@ -232,6 +242,10 @@
   "2026-12-06": {
    "count": 0,
    "uniques": 0
+  },
+  "2026-12-07": {
+   "count": 2,
+   "uniques": 1
   }
  }
 }

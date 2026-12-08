@@ -55,6 +55,10 @@
   "2026-12-06": {
    "count": 0,
    "uniques": 0
+  },
+  "2026-12-07": {
+   "count": 1,
+   "uniques": 1
   }
  },
  "downloads": {
@@ -135,7 +139,7 @@
  "paths": {
   "2026-12-08": [
    {
-    "count": 6,
+    "count": 7,
     "path": "/TariqMK/Quotical",
     "title": "Overview",
     "uniques": 6
@@ -144,6 +148,12 @@
     "count": 1,
     "path": "/TariqMK/Quotical/releases",
     "title": "/releases",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/Quotical/releases/tag/v1.6.4",
+    "title": "/releases/tag/v1.6.4",
     "uniques": 1
    },
    {
@@ -157,7 +167,7 @@
  "referrers": {
   "2026-12-08": [
    {
-    "count": 2,
+    "count": 3,
     "referrer": "github.com",
     "uniques": 2
    },
@@ -165,6 +175,11 @@
     "count": 2,
     "referrer": "tariqmk.github.io",
     "uniques": 2
+   },
+   {
+    "count": 1,
+    "referrer": "chatgpt.com",
+    "uniques": 1
    }
   ]
  },
@@ -304,6 +319,10 @@
   "2026-12-06": {
    "count": 0,
    "uniques": 0
+  },
+  "2026-12-07": {
+   "count": 3,
+   "uniques": 2
   }
  }
 }

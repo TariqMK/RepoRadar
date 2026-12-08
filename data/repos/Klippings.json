@@ -55,6 +55,10 @@
   "2026-12-06": {
    "count": 4,
    "uniques": 4
+  },
+  "2026-12-07": {
+   "count": 1,
+   "uniques": 1
   }
  },
  "downloads": {
@@ -172,25 +176,13 @@
     "count": 12,
     "path": "/TariqMK/Klippings",
     "title": "Overview",
-    "uniques": 11
+    "uniques": 12
    },
    {
     "count": 2,
     "path": "/TariqMK/Klippings/blob/main/README.md",
     "title": "/blob/main/README.md",
     "uniques": 2
-   },
-   {
-    "count": 2,
-    "path": "/TariqMK/Klippings/issues",
-    "title": "/issues",
-    "uniques": 2
-   },
-   {
-    "count": 1,
-    "path": "/TariqMK/Klippings/actions",
-    "title": "/actions",
-    "uniques": 1
    },
    {
     "count": 1,
@@ -200,14 +192,14 @@
    },
    {
     "count": 1,
-    "path": "/TariqMK/Klippings/releases",
-    "title": "/releases",
+    "path": "/TariqMK/Klippings/issues",
+    "title": "/issues",
     "uniques": 1
    },
    {
     "count": 1,
-    "path": "/TariqMK/Klippings/security",
-    "title": "/security",
+    "path": "/TariqMK/Klippings/releases/tag/v2.5.7",
+    "title": "/releases/tag/v2.5.7",
     "uniques": 1
    },
    {
@@ -227,6 +219,18 @@
     "path": "/TariqMK/Klippings/tree/main/.github/workflows",
     "title": "/tree/main/.github/workflows",
     "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/Klippings/tree/main/assets/gifs",
+    "title": "/tree/main/assets/gifs",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/Klippings/tree/main/docs",
+    "title": "/tree/main/docs",
+    "uniques": 1
    }
   ]
  },
@@ -235,16 +239,16 @@
    {
     "count": 8,
     "referrer": "tariqmk.github.io",
-    "uniques": 8
+    "uniques": 7
+   },
+   {
+    "count": 2,
+    "referrer": "reddit.com",
+    "uniques": 2
    },
    {
     "count": 1,
     "referrer": "github.com",
-    "uniques": 1
-   },
-   {
-    "count": 1,
-    "referrer": "reddit.com",
     "uniques": 1
    }
   ]
@@ -427,6 +431,10 @@
   "2026-12-06": {
    "count": 0,
    "uniques": 0
+  },
+  "2026-12-07": {
+   "count": 4,
+   "uniques": 3
   }
  }
 }

@@ -55,6 +55,10 @@
   "2026-12-06": {
    "count": 10,
    "uniques": 10
+  },
+  "2026-12-07": {
+   "count": 2,
+   "uniques": 2
   }
  },
  "downloads": {
@@ -102,7 +106,7 @@
    "v2.0.5": {
     "MetaFix-v2.0.5-linux-x64.tar.gz": 6,
     "MetaFix-v2.0.5-macos-arm64.zip": 7,
-    "MetaFix-v2.0.5-windows-x64.zip": 37
+    "MetaFix-v2.0.5-windows-x64.zip": 39
    }
   }
  },
@@ -125,10 +129,10 @@
  "paths": {
   "2026-12-08": [
    {
-    "count": 41,
+    "count": 42,
     "path": "/TariqMK/MetaFix",
     "title": "Overview",
-    "uniques": 26
+    "uniques": 27
    },
    {
     "count": 18,
@@ -189,14 +193,9 @@
  "referrers": {
   "2026-12-08": [
    {
-    "count": 9,
+    "count": 10,
     "referrer": "chatgpt.com",
-    "uniques": 8
-   },
-   {
-    "count": 4,
-    "referrer": "tariqmk.github.io",
-    "uniques": 4
+    "uniques": 9
    },
    {
     "count": 4,
@@ -207,6 +206,11 @@
     "count": 4,
     "referrer": "github.com",
     "uniques": 1
+   },
+   {
+    "count": 3,
+    "referrer": "tariqmk.github.io",
+    "uniques": 3
    }
   ]
  },
@@ -334,6 +338,10 @@
   "2026-12-06": {
    "count": 15,
    "uniques": 9
+  },
+  "2026-12-07": {
+   "count": 2,
+   "uniques": 2
   }
  }
 }

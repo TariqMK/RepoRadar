@@ -55,6 +55,10 @@
   "2026-12-06": {
    "count": 0,
    "uniques": 0
+  },
+  "2026-12-07": {
+   "count": 1,
+   "uniques": 1
   }
  },
  "downloads": {
@@ -108,16 +112,10 @@
  "paths": {
   "2026-12-08": [
    {
-    "count": 13,
+    "count": 9,
     "path": "/TariqMK/Minium",
     "title": "Overview",
-    "uniques": 9
-   },
-   {
-    "count": 2,
-    "path": "/TariqMK/Minium/releases/tag/v2.0.3",
-    "title": "/releases/tag/v2.0.3",
-    "uniques": 2
+    "uniques": 5
    },
    {
     "count": 1,
@@ -151,20 +149,14 @@
    },
    {
     "count": 1,
+    "path": "/TariqMK/Minium/releases/tag/v2.0.3",
+    "title": "/releases/tag/v2.0.3",
+    "uniques": 1
+   },
+   {
+    "count": 1,
     "path": "/TariqMK/Minium/tags",
     "title": "/tags",
-    "uniques": 1
-   },
-   {
-    "count": 1,
-    "path": "/TariqMK/Minium/tree/main/.github/workflows",
-    "title": "/tree/main/.github/workflows",
-    "uniques": 1
-   },
-   {
-    "count": 1,
-    "path": "/TariqMK/Minium/tree/main/assets",
-    "title": "/tree/main/assets",
     "uniques": 1
    }
   ]
@@ -172,9 +164,9 @@
  "referrers": {
   "2026-12-08": [
    {
-    "count": 9,
+    "count": 4,
     "referrer": "tariqmk.github.io",
-    "uniques": 8
+    "uniques": 4
    },
    {
     "count": 2,
@@ -287,6 +279,10 @@
    "uniques": 1
   },
   "2026-12-06": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-07": {
    "count": 0,
    "uniques": 0
   }
