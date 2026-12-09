@@ -59,6 +59,10 @@
   "2026-12-07": {
    "count": 2,
    "uniques": 2
+  },
+  "2026-12-08": {
+   "count": 0,
+   "uniques": 0
   }
  },
  "downloads": {
@@ -107,6 +111,53 @@
     "MetaFix-v2.0.5-linux-x64.tar.gz": 6,
     "MetaFix-v2.0.5-macos-arm64.zip": 7,
     "MetaFix-v2.0.5-windows-x64.zip": 39
+   }
+  },
+  "2026-12-09": {
+   "v1.0.0": {
+    "MetaFix-v1.0.0-linux-x64.tar.gz": 1,
+    "MetaFix-v1.0.0-macos-arm64.zip": 1,
+    "MetaFix-v1.0.0-windows-x64.zip": 2
+   },
+   "v1.1.1": {
+    "MetaFix-v1.1.1-linux-x64.tar.gz": 1,
+    "MetaFix-v1.1.1-macos-arm64.zip": 1,
+    "MetaFix-v1.1.1-windows-x64.zip": 2
+   },
+   "v1.3.0": {
+    "MetaFix-v1.3.0-linux-x64.tar.gz": 1,
+    "MetaFix-v1.3.0-macos-arm64.zip": 1,
+    "MetaFix-v1.3.0-windows-x64.zip": 2
+   },
+   "v2.0.0": {
+    "MetaFix-v2.0.0-linux-x64.tar.gz": 1,
+    "MetaFix-v2.0.0-macos-arm64.zip": 1,
+    "MetaFix-v2.0.0-windows-x64.zip": 2
+   },
+   "v2.0.1": {
+    "MetaFix-v2.0.1-linux-x64.tar.gz": 1,
+    "MetaFix-v2.0.1-macos-arm64.zip": 1,
+    "MetaFix-v2.0.1-windows-x64.zip": 1
+   },
+   "v2.0.2": {
+    "MetaFix-v2.0.2-linux-x64.tar.gz": 1,
+    "MetaFix-v2.0.2-macos-arm64.zip": 1,
+    "MetaFix-v2.0.2-windows-x64.zip": 3
+   },
+   "v2.0.3": {
+    "MetaFix-v2.0.3-linux-x64.tar.gz": 1,
+    "MetaFix-v2.0.3-macos-arm64.zip": 4,
+    "MetaFix-v2.0.3-windows-x64.zip": 15
+   },
+   "v2.0.4": {
+    "MetaFix-v2.0.4-linux-x64.tar.gz": 2,
+    "MetaFix-v2.0.4-macos-arm64.zip": 7,
+    "MetaFix-v2.0.4-windows-x64.zip": 6
+   },
+   "v2.0.5": {
+    "MetaFix-v2.0.5-linux-x64.tar.gz": 6,
+    "MetaFix-v2.0.5-macos-arm64.zip": 7,
+    "MetaFix-v2.0.5-windows-x64.zip": 42
    }
   }
  },
@@ -188,10 +239,94 @@
     "title": "/tree/main/packaging",
     "uniques": 1
    }
+  ],
+  "2026-12-09": [
+   {
+    "count": 42,
+    "path": "/TariqMK/MetaFix",
+    "title": "Overview",
+    "uniques": 27
+   },
+   {
+    "count": 21,
+    "path": "/TariqMK/MetaFix/releases/tag/v2.0.5",
+    "title": "/releases/tag/v2.0.5",
+    "uniques": 17
+   },
+   {
+    "count": 3,
+    "path": "/TariqMK/MetaFix/blob/main/docs/assets/banner.svg",
+    "title": "/blob/main/docs/assets/banner.svg",
+    "uniques": 3
+   },
+   {
+    "count": 3,
+    "path": "/TariqMK/MetaFix/releases",
+    "title": "/releases",
+    "uniques": 2
+   },
+   {
+    "count": 2,
+    "path": "/TariqMK/MetaFix/blob/main/docs/assets/screenshots/set-date-preview-dark.png",
+    "title": "/blob/main/docs/assets/screenshots/set-date-preview-dark.png",
+    "uniques": 2
+   },
+   {
+    "count": 2,
+    "path": "/TariqMK/MetaFix/tree/main/metafix",
+    "title": "/tree/main/metafix",
+    "uniques": 2
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/MetaFix/blame/main/docs/assets/banner.svg",
+    "title": "/blame/main/docs/assets/banner.svg",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/MetaFix/commit/e2251a076d58d2cd3dbbfcdc79e96eb1d99e9cfc",
+    "title": "/commit/e2251a076d58d2cd3dbbfcdc79e96eb1d99e9cfc",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/MetaFix/tree/main/.github/workflows",
+    "title": "/tree/main/.github/workflows",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/MetaFix/tree/main/packaging",
+    "title": "/tree/main/packaging",
+    "uniques": 1
+   }
   ]
  },
  "referrers": {
   "2026-12-08": [
+   {
+    "count": 10,
+    "referrer": "chatgpt.com",
+    "uniques": 9
+   },
+   {
+    "count": 4,
+    "referrer": "Google",
+    "uniques": 1
+   },
+   {
+    "count": 4,
+    "referrer": "github.com",
+    "uniques": 1
+   },
+   {
+    "count": 3,
+    "referrer": "tariqmk.github.io",
+    "uniques": 3
+   }
+  ],
+  "2026-12-09": [
    {
     "count": 10,
     "referrer": "chatgpt.com",
@@ -280,6 +415,15 @@
    "size_kb": 6200,
    "stars": 12,
    "watchers": 0
+  },
+  "2026-12-09": {
+   "forks": 0,
+   "language": "Python",
+   "open_issues": 0,
+   "pushed_at": "2026-11-27T01:17:12Z",
+   "size_kb": 6200,
+   "stars": 12,
+   "watchers": 0
   }
  },
  "views": {
@@ -341,6 +485,10 @@
   },
   "2026-12-07": {
    "count": 2,
+   "uniques": 2
+  },
+  "2026-12-08": {
+   "count": 3,
    "uniques": 2
   }
  }

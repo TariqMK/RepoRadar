@@ -59,6 +59,10 @@
   "2026-12-07": {
    "count": 1,
    "uniques": 1
+  },
+  "2026-12-08": {
+   "count": 2,
+   "uniques": 1
   }
  },
  "downloads": {
@@ -118,6 +122,68 @@
     "Quotical-v1.6.4-macos-arm64.zip": 7,
     "Quotical-v1.6.4-windows-x64.exe": 5
    }
+  },
+  "2026-12-09": {
+   "v1.0.0": {
+    "Quote-Maker-v1.0.0-linux-x64.tar.gz": 3,
+    "Quote-Maker-v1.0.0-macos-arm64.zip": 3,
+    "Quote-Maker-v1.0.0-windows-x64.exe": 3
+   },
+   "v1.1.0": {
+    "Quote-Maker-v1.1.0-linux-x64.tar.gz": 2,
+    "Quote-Maker-v1.1.0-macos-arm64.zip": 2,
+    "Quote-Maker-v1.1.0-windows-x64.exe": 3
+   },
+   "v1.2.0": {
+    "Quote-Maker-v1.2.0-linux-x64.tar.gz": 2,
+    "Quote-Maker-v1.2.0-macos-arm64.zip": 4,
+    "Quote-Maker-v1.2.0-windows-x64.exe": 5
+   },
+   "v1.3.0": {
+    "Quote-Maker-v1.3.0-linux-x64.tar.gz": 2,
+    "Quote-Maker-v1.3.0-macos-arm64.zip": 2,
+    "Quote-Maker-v1.3.0-windows-x64.exe": 3
+   },
+   "v1.4.0": {
+    "Quotical-v1.4.0-linux-x64.tar.gz": 2,
+    "Quotical-v1.4.0-macos-arm64.zip": 1,
+    "Quotical-v1.4.0-windows-x64.exe": 1
+   },
+   "v1.5.0": {
+    "Quotical-v1.5.0-linux-x64.tar.gz": 1,
+    "Quotical-v1.5.0-macos-arm64.zip": 1,
+    "Quotical-v1.5.0-windows-x64.exe": 2
+   },
+   "v1.6.0": {
+    "Quotical-v1.6.0-linux-x64.tar.gz": 1,
+    "Quotical-v1.6.0-macos-arm64.zip": 1,
+    "Quotical-v1.6.0-windows-x64.exe": 3
+   },
+   "v1.6.1": {
+    "Quotical-v1.6.1-linux-x64.tar.gz": 1,
+    "Quotical-v1.6.1-macos-arm64.zip": 1,
+    "Quotical-v1.6.1-windows-x64.exe": 2
+   },
+   "v1.6.2": {
+    "Quotical-v1.6.2-linux-x64.tar.gz": 3,
+    "Quotical-v1.6.2-macos-arm64.zip": 7,
+    "Quotical-v1.6.2-windows-x64.exe": 6
+   },
+   "v1.6.3": {
+    "Quotical-v1.6.3-linux-x64.tar.gz": 1,
+    "Quotical-v1.6.3-macos-arm64.zip": 1,
+    "Quotical-v1.6.3-windows-x64.exe": 1
+   },
+   "v1.6.4": {
+    "Quotical-v1.6.4-linux-x64.tar.gz": 3,
+    "Quotical-v1.6.4-macos-arm64.zip": 7,
+    "Quotical-v1.6.4-windows-x64.exe": 5
+   },
+   "v1.7.0": {
+    "Quotical-v1.7.0-linux-x64.tar.gz": 1,
+    "Quotical-v1.7.0-macos-arm64.zip": 1,
+    "Quotical-v1.7.0-windows-x64.exe": 2
+   }
   }
  },
  "first_seen": "2026-12-08",
@@ -162,10 +228,53 @@
     "title": "Overview",
     "uniques": 1
    }
+  ],
+  "2026-12-09": [
+   {
+    "count": 7,
+    "path": "/TariqMK/Quotical",
+    "title": "Overview",
+    "uniques": 6
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/Quotical/releases",
+    "title": "/releases",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/Quotical/releases/tag/v1.6.4",
+    "title": "/releases/tag/v1.6.4",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/tariqmk/quotical",
+    "title": "Overview",
+    "uniques": 1
+   }
   ]
  },
  "referrers": {
   "2026-12-08": [
+   {
+    "count": 3,
+    "referrer": "github.com",
+    "uniques": 2
+   },
+   {
+    "count": 2,
+    "referrer": "tariqmk.github.io",
+    "uniques": 2
+   },
+   {
+    "count": 1,
+    "referrer": "chatgpt.com",
+    "uniques": 1
+   }
+  ],
+  "2026-12-09": [
    {
     "count": 3,
     "referrer": "github.com",
@@ -249,6 +358,12 @@
    "name": "Quotical v1.6.4",
    "prerelease": false,
    "published_at": "2026-11-28T15:16:16Z"
+  },
+  "v1.7.0": {
+   "html_url": "https://github.com/TariqMK/Quotical/releases/tag/v1.7.0",
+   "name": "Quotical v1.7.0",
+   "prerelease": false,
+   "published_at": "2026-12-09T00:42:55Z"
   }
  },
  "schema": 1,
@@ -259,6 +374,15 @@
    "open_issues": 0,
    "pushed_at": "2026-11-28T15:16:13Z",
    "size_kb": 73081,
+   "stars": 7,
+   "watchers": 0
+  },
+  "2026-12-09": {
+   "forks": 1,
+   "language": "JavaScript",
+   "open_issues": 0,
+   "pushed_at": "2026-12-09T00:44:29Z",
+   "size_kb": 83404,
    "stars": 7,
    "watchers": 0
   }
@@ -323,6 +447,10 @@
   "2026-12-07": {
    "count": 3,
    "uniques": 2
+  },
+  "2026-12-08": {
+   "count": 0,
+   "uniques": 0
   }
  }
 }

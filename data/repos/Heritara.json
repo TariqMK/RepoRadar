@@ -59,10 +59,41 @@
   "2026-12-07": {
    "count": 54,
    "uniques": 16
+  },
+  "2026-12-08": {
+   "count": 4,
+   "uniques": 3
   }
  },
  "downloads": {
   "2026-12-08": {
+   "v1.0.0": {
+    "Heritara-v1.0.0-linux-x64.tar.gz": 2,
+    "Heritara-v1.0.0-macos-arm64.zip": 2,
+    "Heritara-v1.0.0-windows-x64.exe": 3
+   },
+   "v1.1.0": {
+    "Heritara-v1.1.0-linux-x64.tar.gz": 1,
+    "Heritara-v1.1.0-macos-arm64.zip": 2,
+    "Heritara-v1.1.0-windows-x64.exe": 3
+   },
+   "v1.1.1": {
+    "Heritara-v1.1.1-linux-x64.tar.gz": 1,
+    "Heritara-v1.1.1-macos-arm64.zip": 1,
+    "Heritara-v1.1.1-windows-x64.exe": 1
+   },
+   "v1.1.2": {
+    "Heritara-v1.1.2-linux-x64.tar.gz": 1,
+    "Heritara-v1.1.2-macos-arm64.zip": 1,
+    "Heritara-v1.1.2-windows-x64.exe": 3
+   },
+   "v1.2.0": {
+    "Heritara-v1.2.0-linux-x64.tar.gz": 1,
+    "Heritara-v1.2.0-macos-arm64.zip": 1,
+    "Heritara-v1.2.0-windows-x64.exe": 2
+   }
+  },
+  "2026-12-09": {
    "v1.0.0": {
     "Heritara-v1.0.0-linux-x64.tar.gz": 2,
     "Heritara-v1.0.0-macos-arm64.zip": 2,
@@ -126,10 +157,42 @@
     "title": "/releases/tag/v1.1.2",
     "uniques": 1
    }
+  ],
+  "2026-12-09": [
+   {
+    "count": 4,
+    "path": "/TariqMK/Heritara",
+    "title": "Overview",
+    "uniques": 3
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/Heritara/releases/tag/v1.0.0",
+    "title": "/releases/tag/v1.0.0",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/Heritara/releases/tag/v1.1.2",
+    "title": "/releases/tag/v1.1.2",
+    "uniques": 1
+   }
   ]
  },
  "referrers": {
   "2026-12-08": [
+   {
+    "count": 4,
+    "referrer": "github.com",
+    "uniques": 3
+   },
+   {
+    "count": 1,
+    "referrer": "tariqmk.github.io",
+    "uniques": 1
+   }
+  ],
+  "2026-12-09": [
    {
     "count": 4,
     "referrer": "github.com",
@@ -177,6 +240,15 @@
  "schema": 1,
  "stats": {
   "2026-12-08": {
+   "forks": 0,
+   "language": "Rust",
+   "open_issues": 0,
+   "pushed_at": "2026-12-07T23:40:14Z",
+   "size_kb": 7138,
+   "stars": 1,
+   "watchers": 0
+  },
+  "2026-12-09": {
    "forks": 0,
    "language": "Rust",
    "open_issues": 0,
@@ -246,6 +318,10 @@
   "2026-12-07": {
    "count": 2,
    "uniques": 1
+  },
+  "2026-12-08": {
+   "count": 0,
+   "uniques": 0
   }
  }
 }
