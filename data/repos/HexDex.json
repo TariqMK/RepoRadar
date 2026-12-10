@@ -165,6 +165,56 @@
     "HexDex-v3.0.2-windows-x64.zip": 1,
     "SHA256SUMS.txt": 1
    }
+  },
+  "2026-12-10": {
+   "v1.5.0": {
+    "HexDex.v1.5.0.zip": 1
+   },
+   "v1.6.0": {
+    "HexDex.v1.6.0.zip": 1
+   },
+   "v1.7.0": {
+    "HexDex.v1.7.0.zip": 2
+   },
+   "v1.8.0": {
+    "HexDex.v1.8.0.zip": 12
+   },
+   "v1.8.1": {
+    "HexDex.v.1.8.1.zip": 1
+   },
+   "v1.8.2": {
+    "HexDex.v.1.8.2.zip": 2
+   },
+   "v1.8.6": {
+    "HexDex-v1.8.6-linux-x64.tar.gz": 1,
+    "HexDex-v1.8.6-macos-arm64.zip": 1,
+    "HexDex-v1.8.6-windows-x64.zip": 2,
+    "SHA256SUMS.txt": 1
+   },
+   "v2.0.0": {
+    "HexDex-v2.0.0-linux-x64.tar.gz": 1,
+    "HexDex-v2.0.0-macos-arm64.zip": 1,
+    "HexDex-v2.0.0-windows-x64.zip": 3,
+    "SHA256SUMS.txt": 1
+   },
+   "v3.0.0": {
+    "HexDex-v3.0.0-linux-x64.tar.gz": 2,
+    "HexDex-v3.0.0-macos-arm64.zip": 2,
+    "HexDex-v3.0.0-windows-x64.zip": 4,
+    "SHA256SUMS.txt": 1
+   },
+   "v3.0.1": {
+    "HexDex-v3.0.1-linux-x64.tar.gz": 2,
+    "HexDex-v3.0.1-macos-arm64.zip": 2,
+    "HexDex-v3.0.1-windows-x64.zip": 4,
+    "SHA256SUMS.txt": 2
+   },
+   "v3.0.2": {
+    "HexDex-v3.0.2-linux-x64.tar.gz": 1,
+    "HexDex-v3.0.2-macos-arm64.zip": 1,
+    "HexDex-v3.0.2-windows-x64.zip": 1,
+    "SHA256SUMS.txt": 1
+   }
   }
  },
  "first_seen": "2026-12-08",
@@ -247,6 +297,38 @@
     "title": "/tree/main",
     "uniques": 1
    }
+  ],
+  "2026-12-10": [
+   {
+    "count": 7,
+    "path": "/TariqMK/HexDex",
+    "title": "Overview",
+    "uniques": 7
+   },
+   {
+    "count": 2,
+    "path": "/TariqMK/HexDex/blob/main/update_check.py",
+    "title": "/blob/main/update_check.py",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/HexDex/blob/main/app.py",
+    "title": "/blob/main/app.py",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/HexDex/blob/main/launch.py",
+    "title": "/blob/main/launch.py",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/HexDex/tree/main",
+    "title": "/tree/main",
+    "uniques": 1
+   }
   ]
  },
  "referrers": {
@@ -268,6 +350,23 @@
    }
   ],
   "2026-12-09": [
+   {
+    "count": 4,
+    "referrer": "github.com",
+    "uniques": 3
+   },
+   {
+    "count": 1,
+    "referrer": "m.search.naver.com",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "referrer": "tariqmk.github.io",
+    "uniques": 1
+   }
+  ],
+  "2026-12-10": [
    {
     "count": 4,
     "referrer": "github.com",
@@ -365,6 +464,15 @@
    "watchers": 0
   },
   "2026-12-09": {
+   "forks": 0,
+   "language": "Python",
+   "open_issues": 0,
+   "pushed_at": "2026-11-27T02:16:56Z",
+   "size_kb": 4633,
+   "stars": 7,
+   "watchers": 0
+  },
+  "2026-12-10": {
    "forks": 0,
    "language": "Python",
    "open_issues": 0,
