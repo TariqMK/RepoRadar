@@ -293,9 +293,9 @@
     "NetBlade-v1.6.0-windows-x64.exe": 2
    },
    "v1.6.1": {
-    "NetBlade-v1.6.1-linux-x64.tar.gz": 1,
-    "NetBlade-v1.6.1-macos-arm64.zip": 2,
-    "NetBlade-v1.6.1-windows-x64.exe": 3
+    "NetBlade-v1.6.1-linux-x64.tar.gz": 2,
+    "NetBlade-v1.6.1-macos-arm64.zip": 3,
+    "NetBlade-v1.6.1-windows-x64.exe": 4
    }
   }
  },
