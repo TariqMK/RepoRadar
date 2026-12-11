@@ -63,6 +63,10 @@
   "2026-12-08": {
    "count": 5,
    "uniques": 4
+  },
+  "2026-12-09": {
+   "count": 2,
+   "uniques": 2
   }
  },
  "downloads": {
@@ -243,6 +247,94 @@
    }
   },
   "2026-12-10": {
+   "v1.0.0": {
+    "Kindle.Highlight.Processor.v1.0.0.exe": 4
+   },
+   "v1.2.0": {
+    "Klippings.v1.2.0.exe": 15
+   },
+   "v1.3.0": {
+    "Klippings-v1.3.0-linux-x64.tar.gz": 1,
+    "Klippings-v1.3.0-macos-arm64.zip": 1,
+    "Klippings-v1.3.0-windows-x64.exe": 1
+   },
+   "v2.0.0": {
+    "Klippings-v2.0.0-linux-x64.tar.gz": 1,
+    "Klippings-v2.0.0-macos-arm64.zip": 1,
+    "Klippings-v2.0.0-windows-x64.exe": 2
+   },
+   "v2.1.0": {
+    "Klippings-v2.1.0-linux-x64.tar.gz": 1,
+    "Klippings-v2.1.0-macos-arm64.zip": 1,
+    "Klippings-v2.1.0-windows-x64.exe": 2
+   },
+   "v2.2.0": {
+    "Klippings-v2.2.0-linux-x64.tar.gz": 1,
+    "Klippings-v2.2.0-macos-arm64.zip": 1,
+    "Klippings-v2.2.0-windows-x64.exe": 1
+   },
+   "v2.3.0": {
+    "Klippings-v2.3.0-linux-x64.tar.gz": 0,
+    "Klippings-v2.3.0-macos-arm64.zip": 1,
+    "Klippings-v2.3.0-windows-x64.exe": 2
+   },
+   "v2.3.1": {
+    "Klippings-v2.3.1-linux-x64.tar.gz": 1,
+    "Klippings-v2.3.1-macos-arm64.zip": 1,
+    "Klippings-v2.3.1-windows-x64.exe": 0
+   },
+   "v2.4.0": {
+    "Klippings-v2.4.0-linux-x64.tar.gz": 1,
+    "Klippings-v2.4.0-macos-arm64.zip": 1,
+    "Klippings-v2.4.0-windows-x64.exe": 2
+   },
+   "v2.4.1": {
+    "Klippings-v2.4.1-linux-x64.tar.gz": 1,
+    "Klippings-v2.4.1-macos-arm64.zip": 1,
+    "Klippings-v2.4.1-windows-x64.exe": 1
+   },
+   "v2.5.0": {
+    "Klippings-v2.5.0-linux-x64.tar.gz": 1,
+    "Klippings-v2.5.0-macos-arm64.zip": 1,
+    "Klippings-v2.5.0-windows-x64.exe": 2
+   },
+   "v2.5.1": {
+    "Klippings-v2.5.1-linux-x64.tar.gz": 1,
+    "Klippings-v2.5.1-macos-arm64.zip": 1,
+    "Klippings-v2.5.1-windows-x64.exe": 2
+   },
+   "v2.5.2": {
+    "Klippings-v2.5.2-linux-x64.tar.gz": 1,
+    "Klippings-v2.5.2-macos-arm64.zip": 1,
+    "Klippings-v2.5.2-windows-x64.exe": 2
+   },
+   "v2.5.3": {
+    "Klippings-v2.5.3-linux-x64.tar.gz": 1,
+    "Klippings-v2.5.3-macos-arm64.zip": 1,
+    "Klippings-v2.5.3-windows-x64.exe": 2
+   },
+   "v2.5.4": {
+    "Klippings-v2.5.4-linux-x64.tar.gz": 2,
+    "Klippings-v2.5.4-macos-arm64.zip": 1,
+    "Klippings-v2.5.4-windows-x64.exe": 4
+   },
+   "v2.5.5": {
+    "Klippings-v2.5.5-linux-x64.tar.gz": 3,
+    "Klippings-v2.5.5-macos-arm64.zip": 13,
+    "Klippings-v2.5.5-windows-x64.exe": 10
+   },
+   "v2.5.6": {
+    "Klippings-v2.5.6-linux-x64.tar.gz": 1,
+    "Klippings-v2.5.6-macos-arm64.zip": 2,
+    "Klippings-v2.5.6-windows-x64.exe": 1
+   },
+   "v2.5.7": {
+    "Klippings-v2.5.7-linux-x64.tar.gz": 1,
+    "Klippings-v2.5.7-macos-arm64.zip": 4,
+    "Klippings-v2.5.7-windows-x64.exe": 2
+   }
+  },
+  "2026-12-11": {
    "v1.0.0": {
     "Kindle.Highlight.Processor.v1.0.0.exe": 4
    },
@@ -536,6 +628,68 @@
     "title": "/tree/main/docs",
     "uniques": 1
    }
+  ],
+  "2026-12-11": [
+   {
+    "count": 11,
+    "path": "/TariqMK/Klippings",
+    "title": "Overview",
+    "uniques": 11
+   },
+   {
+    "count": 2,
+    "path": "/TariqMK/Klippings/blob/main/README.md",
+    "title": "/blob/main/README.md",
+    "uniques": 2
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/Klippings/blob/main/tests/test_app_log.py",
+    "title": "/blob/main/tests/test_app_log.py",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/Klippings/issues",
+    "title": "/issues",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/Klippings/releases/tag/v2.5.7",
+    "title": "/releases/tag/v2.5.7",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/Klippings/tree/main/.github",
+    "title": "/tree/main/.github",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/Klippings/tree/main/.github/scripts",
+    "title": "/tree/main/.github/scripts",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/Klippings/tree/main/.github/workflows",
+    "title": "/tree/main/.github/workflows",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/Klippings/tree/main/assets/gifs",
+    "title": "/tree/main/assets/gifs",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/Klippings/tree/main/docs",
+    "title": "/tree/main/docs",
+    "uniques": 1
+   }
   ]
  },
  "referrers": {
@@ -574,6 +728,23 @@
    }
   ],
   "2026-12-10": [
+   {
+    "count": 7,
+    "referrer": "tariqmk.github.io",
+    "uniques": 6
+   },
+   {
+    "count": 2,
+    "referrer": "reddit.com",
+    "uniques": 2
+   },
+   {
+    "count": 1,
+    "referrer": "github.com",
+    "uniques": 1
+   }
+  ],
+  "2026-12-11": [
    {
     "count": 7,
     "referrer": "tariqmk.github.io",
@@ -729,6 +900,15 @@
    "size_kb": 2853,
    "stars": 7,
    "watchers": 0
+  },
+  "2026-12-11": {
+   "forks": 2,
+   "language": "Python",
+   "open_issues": 0,
+   "pushed_at": "2026-11-27T02:06:40Z",
+   "size_kb": 2853,
+   "stars": 7,
+   "watchers": 0
   }
  },
  "views": {
@@ -793,6 +973,10 @@
    "uniques": 3
   },
   "2026-12-08": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-09": {
    "count": 0,
    "uniques": 0
   }

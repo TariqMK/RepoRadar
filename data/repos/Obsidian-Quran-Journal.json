@@ -63,6 +63,10 @@
   "2026-12-08": {
    "count": 1,
    "uniques": 1
+  },
+  "2026-12-09": {
+   "count": 1,
+   "uniques": 1
   }
  },
  "downloads": {
@@ -77,6 +81,11 @@
    }
   },
   "2026-12-10": {
+   "v1.0.0": {
+    "Quran_Journal.zip": 64
+   }
+  },
+  "2026-12-11": {
    "v1.0.0": {
     "Quran_Journal.zip": 64
    }
@@ -267,6 +276,50 @@
     "title": "/tree/main",
     "uniques": 1
    }
+  ],
+  "2026-12-11": [
+   {
+    "count": 18,
+    "path": "/TariqMK/Obsidian-Quran-Journal",
+    "title": "Overview",
+    "uniques": 16
+   },
+   {
+    "count": 8,
+    "path": "/TariqMK/Obsidian-Quran-Journal/tree/main/Markdown Files",
+    "title": "/tree/main/Markdown Files",
+    "uniques": 7
+   },
+   {
+    "count": 2,
+    "path": "/TariqMK/Obsidian-Quran-Journal/blob/main/Markdown Files/114 - An-Naas.md",
+    "title": "/blob/main/Markdown Files/114 - An-Naas.md",
+    "uniques": 2
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/Obsidian-Quran-Journal/blob/main/Markdown Files/001 - Al-Faatiha.md",
+    "title": "/blob/main/Markdown Files/001 - Al-Faatiha.md",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/Obsidian-Quran-Journal/commits",
+    "title": "/commits",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/Obsidian-Quran-Journal/releases",
+    "title": "/releases",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/Obsidian-Quran-Journal/tree/main",
+    "title": "/tree/main",
+    "uniques": 1
+   }
   ]
  },
  "referrers": {
@@ -335,6 +388,23 @@
     "referrer": "search.brave.com",
     "uniques": 1
    }
+  ],
+  "2026-12-11": [
+   {
+    "count": 12,
+    "referrer": "Google",
+    "uniques": 12
+   },
+   {
+    "count": 2,
+    "referrer": "reddit.com",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "referrer": "search.brave.com",
+    "uniques": 1
+   }
   ]
  },
  "releases": {
@@ -366,6 +436,15 @@
    "watchers": 0
   },
   "2026-12-10": {
+   "forks": 1,
+   "language": null,
+   "open_issues": 0,
+   "pushed_at": "2026-03-23T15:45:52Z",
+   "size_kb": 1111,
+   "stars": 6,
+   "watchers": 0
+  },
+  "2026-12-11": {
    "forks": 1,
    "language": null,
    "open_issues": 0,
@@ -439,6 +518,10 @@
   "2026-12-08": {
    "count": 1,
    "uniques": 1
+  },
+  "2026-12-09": {
+   "count": 4,
+   "uniques": 2
   }
  }
 }

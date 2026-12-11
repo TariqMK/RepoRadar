@@ -63,6 +63,10 @@
   "2026-12-08": {
    "count": 1,
    "uniques": 1
+  },
+  "2026-12-09": {
+   "count": 0,
+   "uniques": 0
   }
  },
  "downloads": {
@@ -131,6 +135,38 @@
    }
   },
   "2026-12-10": {
+   "v1.1.0": {
+    "AssetManager-v1.1.0-linux-x64.tar.gz": 2,
+    "AssetManager-v1.1.0-macos-arm64.zip": 2,
+    "AssetManager-v1.1.0-windows-x64.zip": 3
+   },
+   "v1.2.2": {
+    "AssetManager-v1.2.2-linux-x64.tar.gz": 2,
+    "AssetManager-v1.2.2-macos-arm64.zip": 2,
+    "AssetManager-v1.2.2-windows-x64.zip": 6
+   },
+   "v2.0.0": {
+    "AssetManager-v2.0.0-linux-x64.tar.gz": 2,
+    "AssetManager-v2.0.0-macos-arm64.zip": 2,
+    "AssetManager-v2.0.0-windows-x64.zip": 3
+   },
+   "v2.0.1": {
+    "AssetManager-v2.0.1-linux-x64.tar.gz": 2,
+    "AssetManager-v2.0.1-macos-arm64.zip": 2,
+    "AssetManager-v2.0.1-windows-x64.zip": 5
+   },
+   "v2.0.2": {
+    "Minium-v2.0.2-linux-x64.tar.gz": 1,
+    "Minium-v2.0.2-macos-arm64.zip": 1,
+    "Minium-v2.0.2-windows-x64.zip": 2
+   },
+   "v2.0.3": {
+    "Minium-v2.0.3-linux-x64.tar.gz": 4,
+    "Minium-v2.0.3-macos-arm64.zip": 5,
+    "Minium-v2.0.3-windows-x64.zip": 7
+   }
+  },
+  "2026-12-11": {
    "v1.1.0": {
     "AssetManager-v1.1.0-linux-x64.tar.gz": 2,
     "AssetManager-v1.1.0-macos-arm64.zip": 2,
@@ -327,6 +363,44 @@
     "title": "/tags",
     "uniques": 1
    }
+  ],
+  "2026-12-11": [
+   {
+    "count": 5,
+    "path": "/TariqMK/Minium",
+    "title": "Overview",
+    "uniques": 3
+   },
+   {
+    "count": 2,
+    "path": "/TariqMK/Minium/releases/tag/v2.0.3",
+    "title": "/releases/tag/v2.0.3",
+    "uniques": 2
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/Minium/commits",
+    "title": "/commits",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/Minium/projects",
+    "title": "/projects",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/Minium/releases",
+    "title": "/releases",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/Minium/tags",
+    "title": "/tags",
+    "uniques": 1
+   }
   ]
  },
  "referrers": {
@@ -359,6 +433,18 @@
     "count": 4,
     "referrer": "tariqmk.github.io",
     "uniques": 4
+   },
+   {
+    "count": 2,
+    "referrer": "github.com",
+    "uniques": 2
+   }
+  ],
+  "2026-12-11": [
+   {
+    "count": 3,
+    "referrer": "tariqmk.github.io",
+    "uniques": 3
    },
    {
     "count": 2,
@@ -433,6 +519,15 @@
    "size_kb": 7776,
    "stars": 3,
    "watchers": 0
+  },
+  "2026-12-11": {
+   "forks": 0,
+   "language": "Python",
+   "open_issues": 0,
+   "pushed_at": "2026-11-28T01:25:36Z",
+   "size_kb": 7776,
+   "stars": 3,
+   "watchers": 0
   }
  },
  "views": {
@@ -499,6 +594,10 @@
   "2026-12-08": {
    "count": 0,
    "uniques": 0
+  },
+  "2026-12-09": {
+   "count": 1,
+   "uniques": 1
   }
  }
 }

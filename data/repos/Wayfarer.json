@@ -63,6 +63,10 @@
   "2026-12-08": {
    "count": 4,
    "uniques": 3
+  },
+  "2026-12-09": {
+   "count": 17,
+   "uniques": 10
   }
  },
  "downloads": {
@@ -116,6 +120,33 @@
    }
   },
   "2026-12-10": {
+   "v1.0.0": {
+    "Wayfarer-v1.0.0-linux-x64.tar.gz": 1,
+    "Wayfarer-v1.0.0-macos-arm64.zip": 2,
+    "Wayfarer-v1.0.0-windows-x64.exe": 3
+   },
+   "v1.1.0": {
+    "Wayfarer-v1.1.0-linux-x64.tar.gz": 7,
+    "Wayfarer-v1.1.0-macos-arm64.zip": 8,
+    "Wayfarer-v1.1.0-windows-x64.exe": 14
+   },
+   "v1.1.1": {
+    "Wayfarer-v1.1.1-linux-x64.tar.gz": 3,
+    "Wayfarer-v1.1.1-macos-arm64.zip": 16,
+    "Wayfarer-v1.1.1-windows-x64.exe": 7
+   },
+   "v1.1.2": {
+    "Wayfarer-v1.1.2-linux-x64.tar.gz": 3,
+    "Wayfarer-v1.1.2-macos-arm64.zip": 5,
+    "Wayfarer-v1.1.2-windows-x64.exe": 5
+   },
+   "v1.2.0": {
+    "Wayfarer-v1.2.0-linux-x64.tar.gz": 2,
+    "Wayfarer-v1.2.0-macos-arm64.zip": 4,
+    "Wayfarer-v1.2.0-windows-x64.exe": 2
+   }
+  },
+  "2026-12-11": {
    "v1.0.0": {
     "Wayfarer-v1.0.0-linux-x64.tar.gz": 1,
     "Wayfarer-v1.0.0-macos-arm64.zip": 2,
@@ -346,6 +377,68 @@
     "title": "/releases",
     "uniques": 1
    }
+  ],
+  "2026-12-11": [
+   {
+    "count": 29,
+    "path": "/TariqMK/Wayfarer",
+    "title": "Overview",
+    "uniques": 19
+   },
+   {
+    "count": 3,
+    "path": "/TariqMK/Wayfarer/issues",
+    "title": "/issues",
+    "uniques": 3
+   },
+   {
+    "count": 3,
+    "path": "/TariqMK/Wayfarer/blob/main/Wayfarer.spec",
+    "title": "/blob/main/Wayfarer.spec",
+    "uniques": 1
+   },
+   {
+    "count": 2,
+    "path": "/TariqMK/Wayfarer/releases/tag/v1.1.2",
+    "title": "/releases/tag/v1.1.2",
+    "uniques": 2
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/Wayfarer/blame/main/Wayfarer.spec",
+    "title": "/blame/main/Wayfarer.spec",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/Wayfarer/blob/main/LICENSE",
+    "title": "/blob/main/LICENSE",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/Wayfarer/blob/main/assets/icon/wayfarer.png",
+    "title": "/blob/main/assets/icon/wayfarer.png",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/Wayfarer/blob/main/pyproject.toml",
+    "title": "/blob/main/pyproject.toml",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/Wayfarer/projects",
+    "title": "/projects",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/Wayfarer/releases",
+    "title": "/releases",
+    "uniques": 1
+   }
   ]
  },
  "referrers": {
@@ -383,6 +476,18 @@
     "count": 19,
     "referrer": "tariqmk.github.io",
     "uniques": 18
+   },
+   {
+    "count": 2,
+    "referrer": "github.com",
+    "uniques": 2
+   }
+  ],
+  "2026-12-11": [
+   {
+    "count": 18,
+    "referrer": "tariqmk.github.io",
+    "uniques": 17
    },
    {
     "count": 2,
@@ -444,6 +549,15 @@
    "watchers": 0
   },
   "2026-12-10": {
+   "forks": 1,
+   "language": "Python",
+   "open_issues": 0,
+   "pushed_at": "2026-12-09T01:01:31Z",
+   "size_kb": 5118,
+   "stars": 8,
+   "watchers": 0
+  },
+  "2026-12-11": {
    "forks": 1,
    "language": "Python",
    "open_issues": 0,
@@ -517,6 +631,10 @@
   "2026-12-08": {
    "count": 0,
    "uniques": 0
+  },
+  "2026-12-09": {
+   "count": 1,
+   "uniques": 1
   }
  }
 }

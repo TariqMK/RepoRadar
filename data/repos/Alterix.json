@@ -63,6 +63,10 @@
   "2026-12-08": {
    "count": 0,
    "uniques": 0
+  },
+  "2026-12-09": {
+   "count": 1,
+   "uniques": 1
   }
  },
  "downloads": {
@@ -101,6 +105,23 @@
    }
   },
   "2026-12-10": {
+   "v1.0.0": {
+    "Alterix-v1.0.0-linux-x64.AppImage": 1,
+    "Alterix-v1.0.0-macos-arm64.zip": 1,
+    "Alterix-v1.0.0-windows-x64.exe": 2
+   },
+   "v1.1.0": {
+    "Alterix-v1.1.0-linux-x64.AppImage": 1,
+    "Alterix-v1.1.0-macos-arm64.zip": 1,
+    "Alterix-v1.1.0-windows-x64.exe": 1
+   },
+   "v1.1.1": {
+    "Alterix-v1.1.1-linux-x64.AppImage": 1,
+    "Alterix-v1.1.1-macos-arm64.zip": 2,
+    "Alterix-v1.1.1-windows-x64.exe": 4
+   }
+  },
+  "2026-12-11": {
    "v1.0.0": {
     "Alterix-v1.0.0-linux-x64.AppImage": 1,
     "Alterix-v1.0.0-macos-arm64.zip": 1,
@@ -212,6 +233,32 @@
     "title": "/releases/tag/v1.1.1",
     "uniques": 1
    }
+  ],
+  "2026-12-11": [
+   {
+    "count": 1,
+    "path": "/TariqMK/Alterix",
+    "title": "Overview",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/Alterix/commits",
+    "title": "/commits",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/Alterix/releases",
+    "title": "/releases",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/Alterix/releases/tag/v1.1.1",
+    "title": "/releases/tag/v1.1.1",
+    "uniques": 1
+   }
   ]
  },
  "referrers": {
@@ -230,6 +277,13 @@
    }
   ],
   "2026-12-10": [
+   {
+    "count": 1,
+    "referrer": "github.com",
+    "uniques": 1
+   }
+  ],
+  "2026-12-11": [
    {
     "count": 1,
     "referrer": "github.com",
@@ -278,6 +332,15 @@
    "watchers": 0
   },
   "2026-12-10": {
+   "forks": 0,
+   "language": "Rust",
+   "open_issues": 0,
+   "pushed_at": "2026-11-28T17:50:51Z",
+   "size_kb": 10902,
+   "stars": 0,
+   "watchers": 0
+  },
+  "2026-12-11": {
    "forks": 0,
    "language": "Rust",
    "open_issues": 0,
@@ -349,6 +412,10 @@
    "uniques": 2
   },
   "2026-12-08": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-09": {
    "count": 0,
    "uniques": 0
   }
