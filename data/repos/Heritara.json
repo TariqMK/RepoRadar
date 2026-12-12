@@ -67,6 +67,14 @@
   "2026-12-09": {
    "count": 19,
    "uniques": 10
+  },
+  "2026-12-10": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-11": {
+   "count": 1,
+   "uniques": 1
   }
  },
  "downloads": {
@@ -152,6 +160,33 @@
    }
   },
   "2026-12-11": {
+   "v1.0.0": {
+    "Heritara-v1.0.0-linux-x64.tar.gz": 2,
+    "Heritara-v1.0.0-macos-arm64.zip": 2,
+    "Heritara-v1.0.0-windows-x64.exe": 3
+   },
+   "v1.1.0": {
+    "Heritara-v1.1.0-linux-x64.tar.gz": 1,
+    "Heritara-v1.1.0-macos-arm64.zip": 2,
+    "Heritara-v1.1.0-windows-x64.exe": 3
+   },
+   "v1.1.1": {
+    "Heritara-v1.1.1-linux-x64.tar.gz": 1,
+    "Heritara-v1.1.1-macos-arm64.zip": 1,
+    "Heritara-v1.1.1-windows-x64.exe": 1
+   },
+   "v1.1.2": {
+    "Heritara-v1.1.2-linux-x64.tar.gz": 1,
+    "Heritara-v1.1.2-macos-arm64.zip": 1,
+    "Heritara-v1.1.2-windows-x64.exe": 3
+   },
+   "v1.2.0": {
+    "Heritara-v1.2.0-linux-x64.tar.gz": 1,
+    "Heritara-v1.2.0-macos-arm64.zip": 1,
+    "Heritara-v1.2.0-windows-x64.exe": 2
+   }
+  },
+  "2026-12-12": {
    "v1.0.0": {
     "Heritara-v1.0.0-linux-x64.tar.gz": 2,
     "Heritara-v1.0.0-macos-arm64.zip": 2,
@@ -269,6 +304,20 @@
     "title": "/releases/tag/v1.1.2",
     "uniques": 1
    }
+  ],
+  "2026-12-12": [
+   {
+    "count": 3,
+    "path": "/TariqMK/Heritara",
+    "title": "Overview",
+    "uniques": 3
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/Heritara/releases/tag/v1.1.2",
+    "title": "/releases/tag/v1.1.2",
+    "uniques": 1
+   }
   ]
  },
  "referrers": {
@@ -311,6 +360,13 @@
   "2026-12-11": [
    {
     "count": 4,
+    "referrer": "github.com",
+    "uniques": 3
+   }
+  ],
+  "2026-12-12": [
+   {
+    "count": 3,
     "referrer": "github.com",
     "uniques": 3
    }
@@ -378,6 +434,15 @@
    "watchers": 0
   },
   "2026-12-11": {
+   "forks": 0,
+   "language": "Rust",
+   "open_issues": 0,
+   "pushed_at": "2026-12-07T23:40:14Z",
+   "size_kb": 7138,
+   "stars": 1,
+   "watchers": 0
+  },
+  "2026-12-12": {
    "forks": 0,
    "language": "Rust",
    "open_issues": 0,
@@ -453,6 +518,14 @@
    "uniques": 0
   },
   "2026-12-09": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-10": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-11": {
    "count": 0,
    "uniques": 0
   }

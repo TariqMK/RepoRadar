@@ -67,6 +67,14 @@
   "2026-12-09": {
    "count": 0,
    "uniques": 0
+  },
+  "2026-12-10": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-11": {
+   "count": 1,
+   "uniques": 1
   }
  },
  "downloads": {
@@ -297,6 +305,63 @@
     "NetBlade-v1.6.1-macos-arm64.zip": 3,
     "NetBlade-v1.6.1-windows-x64.exe": 4
    }
+  },
+  "2026-12-12": {
+   "v1.0.0": {
+    "NetBlade-v1.0.0-linux-x64.tar.gz": 1,
+    "NetBlade-v1.0.0-macos-arm64.zip": 1,
+    "NetBlade-v1.0.0-windows-x64.exe": 2
+   },
+   "v1.1.0": {
+    "NetBlade-v1.1.0-linux-x64.tar.gz": 1,
+    "NetBlade-v1.1.0-macos-arm64.zip": 1,
+    "NetBlade-v1.1.0-windows-x64.exe": 3
+   },
+   "v1.2.0": {
+    "NetBlade-v1.2.0-linux-x64.tar.gz": 1,
+    "NetBlade-v1.2.0-macos-arm64.zip": 1,
+    "NetBlade-v1.2.0-windows-x64.exe": 1
+   },
+   "v1.3.0": {
+    "NetBlade-v1.3.0-linux-x64.tar.gz": 2,
+    "NetBlade-v1.3.0-macos-arm64.zip": 1,
+    "NetBlade-v1.3.0-windows-x64.exe": 3
+   },
+   "v1.3.1": {
+    "NetBlade-v1.3.1-linux-x64.tar.gz": 1,
+    "NetBlade-v1.3.1-macos-arm64.zip": 1,
+    "NetBlade-v1.3.1-windows-x64.exe": 2
+   },
+   "v1.4.0": {
+    "NetBlade-v1.4.0-linux-x64.tar.gz": 1,
+    "NetBlade-v1.4.0-macos-arm64.zip": 1,
+    "NetBlade-v1.4.0-windows-x64.exe": 1
+   },
+   "v1.4.1": {
+    "NetBlade-v1.4.1-linux-x64.tar.gz": 1,
+    "NetBlade-v1.4.1-macos-arm64.zip": 2,
+    "NetBlade-v1.4.1-windows-x64.exe": 11
+   },
+   "v1.5.0": {
+    "NetBlade-v1.5.0-linux-x64.tar.gz": 1,
+    "NetBlade-v1.5.0-macos-arm64.zip": 1,
+    "NetBlade-v1.5.0-windows-x64.exe": 1
+   },
+   "v1.5.1": {
+    "NetBlade-v1.5.1-linux-x64.tar.gz": 1,
+    "NetBlade-v1.5.1-macos-arm64.zip": 1,
+    "NetBlade-v1.5.1-windows-x64.exe": 4
+   },
+   "v1.6.0": {
+    "NetBlade-v1.6.0-linux-x64.tar.gz": 2,
+    "NetBlade-v1.6.0-macos-arm64.zip": 2,
+    "NetBlade-v1.6.0-windows-x64.exe": 2
+   },
+   "v1.6.1": {
+    "NetBlade-v1.6.1-linux-x64.tar.gz": 2,
+    "NetBlade-v1.6.1-macos-arm64.zip": 3,
+    "NetBlade-v1.6.1-windows-x64.exe": 4
+   }
   }
  },
  "first_seen": "2026-12-08",
@@ -395,6 +460,26 @@
     "title": "/releases/tag/v1.6.1",
     "uniques": 1
    }
+  ],
+  "2026-12-12": [
+   {
+    "count": 17,
+    "path": "/TariqMK/NetBlade",
+    "title": "Overview",
+    "uniques": 10
+   },
+   {
+    "count": 2,
+    "path": "/TariqMK/NetBlade/releases",
+    "title": "/releases",
+    "uniques": 2
+   },
+   {
+    "count": 2,
+    "path": "/TariqMK/NetBlade/releases/tag/v1.6.1",
+    "title": "/releases/tag/v1.6.1",
+    "uniques": 2
+   }
   ]
  },
  "referrers": {
@@ -459,6 +544,23 @@
     "count": 6,
     "referrer": "Bing",
     "uniques": 6
+   },
+   {
+    "count": 1,
+    "referrer": "github.com",
+    "uniques": 1
+   }
+  ],
+  "2026-12-12": [
+   {
+    "count": 8,
+    "referrer": "Bing",
+    "uniques": 7
+   },
+   {
+    "count": 7,
+    "referrer": "tariqmk.github.io",
+    "uniques": 1
    },
    {
     "count": 1,
@@ -572,6 +674,15 @@
    "size_kb": 12763,
    "stars": 1,
    "watchers": 0
+  },
+  "2026-12-12": {
+   "forks": 0,
+   "language": "Python",
+   "open_issues": 0,
+   "pushed_at": "2026-11-27T01:17:19Z",
+   "size_kb": 12763,
+   "stars": 1,
+   "watchers": 0
   }
  },
  "views": {
@@ -642,6 +753,14 @@
   "2026-12-09": {
    "count": 1,
    "uniques": 1
+  },
+  "2026-12-10": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-11": {
+   "count": 5,
+   "uniques": 3
   }
  }
 }

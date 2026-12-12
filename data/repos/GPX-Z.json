@@ -63,6 +63,14 @@
   "2026-12-09": {
    "count": 0,
    "uniques": 0
+  },
+  "2026-12-10": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-11": {
+   "count": 0,
+   "uniques": 0
   }
  },
  "downloads": {
@@ -133,6 +141,23 @@
     "GPX-Z-v1.0.1-macos-arm64.zip": 1,
     "GPX-Z-v1.0.1-windows-x64.exe": 2
    }
+  },
+  "2026-12-12": {
+   "v0.1.0": {
+    "GPX-Z-v0.1.0-linux-x64.tar.gz": 2,
+    "GPX-Z-v0.1.0-macos-arm64.zip": 2,
+    "GPX-Z-v0.1.0-windows-x64.exe": 3
+   },
+   "v1.0.0": {
+    "GPX-Z-v1.0.0-linux-x64.tar.gz": 1,
+    "GPX-Z-v1.0.0-macos-arm64.zip": 1,
+    "GPX-Z-v1.0.0-windows-x64.exe": 2
+   },
+   "v1.0.1": {
+    "GPX-Z-v1.0.1-linux-x64.tar.gz": 1,
+    "GPX-Z-v1.0.1-macos-arm64.zip": 1,
+    "GPX-Z-v1.0.1-windows-x64.exe": 2
+   }
   }
  },
  "first_seen": "2026-12-08",
@@ -183,6 +208,20 @@
     "title": "/releases",
     "uniques": 1
    }
+  ],
+  "2026-12-12": [
+   {
+    "count": 2,
+    "path": "/TariqMK/GPX-Z",
+    "title": "Overview",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/GPX-Z/releases",
+    "title": "/releases",
+    "uniques": 1
+   }
   ]
  },
  "referrers": {
@@ -208,6 +247,13 @@
    }
   ],
   "2026-12-11": [
+   {
+    "count": 1,
+    "referrer": "tariqmk.github.io",
+    "uniques": 1
+   }
+  ],
+  "2026-12-12": [
    {
     "count": 1,
     "referrer": "tariqmk.github.io",
@@ -265,6 +311,15 @@
    "watchers": 0
   },
   "2026-12-11": {
+   "forks": 0,
+   "language": "Rust",
+   "open_issues": 0,
+   "pushed_at": "2026-12-07T22:34:01Z",
+   "size_kb": 29009,
+   "stars": 0,
+   "watchers": 0
+  },
+  "2026-12-12": {
    "forks": 0,
    "language": "Rust",
    "open_issues": 0,
@@ -338,6 +393,14 @@
   "2026-12-09": {
    "count": 0,
    "uniques": 0
+  },
+  "2026-12-10": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-11": {
+   "count": 2,
+   "uniques": 1
   }
  }
 }

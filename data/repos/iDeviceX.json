@@ -53,12 +53,12 @@
    "uniques": 0
   },
   "2026-12-10": {
-   "count": 0,
-   "uniques": 0
+   "count": 79,
+   "uniques": 29
   },
   "2026-12-11": {
-   "count": 0,
-   "uniques": 0
+   "count": 21,
+   "uniques": 12
   }
  },
  "downloads": {
@@ -115,6 +115,33 @@
     "iDeviceX-v1.2.0-macos-arm64.zip": 2,
     "iDeviceX-v1.2.0-windows-x64.exe": 2
    }
+  },
+  "2026-12-12": {
+   "v1.0.0": {
+    "iDeviceX-v1.0.0-linux-x64.tar.gz": 2,
+    "iDeviceX-v1.0.0-macos-arm64.zip": 2,
+    "iDeviceX-v1.0.0-windows-x64.exe": 3
+   },
+   "v1.0.1": {
+    "iDeviceX-v1.0.1-linux-x64.tar.gz": 1,
+    "iDeviceX-v1.0.1-macos-arm64.zip": 1,
+    "iDeviceX-v1.0.1-windows-x64.exe": 1
+   },
+   "v1.0.2": {
+    "iDeviceX-v1.0.2-linux-x64.tar.gz": 1,
+    "iDeviceX-v1.0.2-macos-arm64.zip": 1,
+    "iDeviceX-v1.0.2-windows-x64.exe": 2
+   },
+   "v1.1.0": {
+    "iDeviceX-v1.1.0-linux-x64.tar.gz": 1,
+    "iDeviceX-v1.1.0-macos-arm64.zip": 1,
+    "iDeviceX-v1.1.0-windows-x64.exe": 2
+   },
+   "v1.2.0": {
+    "iDeviceX-v1.2.0-linux-x64.tar.gz": 1,
+    "iDeviceX-v1.2.0-macos-arm64.zip": 2,
+    "iDeviceX-v1.2.0-windows-x64.exe": 2
+   }
   }
  },
  "first_seen": "2026-12-10",
@@ -135,11 +162,26 @@
  "name": "iDeviceX",
  "paths": {
   "2026-12-10": [],
-  "2026-12-11": []
+  "2026-12-11": [],
+  "2026-12-12": [
+   {
+    "count": 1,
+    "path": "/TariqMK/iDeviceX/releases/tag/v1.0.2",
+    "title": "/releases/tag/v1.0.2",
+    "uniques": 1
+   }
+  ]
  },
  "referrers": {
   "2026-12-10": [],
-  "2026-12-11": []
+  "2026-12-11": [],
+  "2026-12-12": [
+   {
+    "count": 1,
+    "referrer": "tariqmk.github.io",
+    "uniques": 1
+   }
+  ]
  },
  "releases": {
   "v1.0.0": {
@@ -185,6 +227,15 @@
    "watchers": 0
   },
   "2026-12-11": {
+   "forks": 0,
+   "language": "Rust",
+   "open_issues": 0,
+   "pushed_at": "2026-12-10T18:18:38Z",
+   "size_kb": 3399,
+   "stars": 0,
+   "watchers": 0
+  },
+  "2026-12-12": {
    "forks": 0,
    "language": "Rust",
    "open_issues": 0,
@@ -248,8 +299,8 @@
    "uniques": 0
   },
   "2026-12-10": {
-   "count": 0,
-   "uniques": 0
+   "count": 1,
+   "uniques": 1
   },
   "2026-12-11": {
    "count": 0,

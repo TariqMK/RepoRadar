@@ -67,6 +67,14 @@
   "2026-12-09": {
    "count": 0,
    "uniques": 0
+  },
+  "2026-12-10": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-11": {
+   "count": 2,
+   "uniques": 2
   }
  },
  "downloads": {
@@ -167,6 +175,38 @@
    }
   },
   "2026-12-11": {
+   "v1.0.0": {
+    "Audio-Transcriber-v1.0.0-linux-x64.tar.gz": 2,
+    "Audio-Transcriber-v1.0.0-macos-arm64.zip": 2,
+    "Audio-Transcriber-v1.0.0-windows-x64.exe": 2
+   },
+   "v2.0.0": {
+    "Verbatica-v2.0.0-linux-x64.tar.gz": 1,
+    "Verbatica-v2.0.0-macos-arm64.zip": 1,
+    "Verbatica-v2.0.0-windows-x64.exe": 3
+   },
+   "v2.0.1": {
+    "Verbatica-v2.0.1-linux-x64.tar.gz": 1,
+    "Verbatica-v2.0.1-macos-arm64.zip": 1,
+    "Verbatica-v2.0.1-windows-x64.exe": 1
+   },
+   "v2.0.2": {
+    "Verbatica-v2.0.2-linux-x64.tar.gz": 1,
+    "Verbatica-v2.0.2-macos-arm64.zip": 11,
+    "Verbatica-v2.0.2-windows-x64.exe": 15
+   },
+   "v2.0.3": {
+    "Verbatica-v2.0.3-linux-x64.tar.gz": 1,
+    "Verbatica-v2.0.3-macos-arm64.zip": 4,
+    "Verbatica-v2.0.3-windows-x64.exe": 7
+   },
+   "v2.0.4": {
+    "Verbatica-v2.0.4-linux-x64.tar.gz": 2,
+    "Verbatica-v2.0.4-macos-arm64.zip": 1,
+    "Verbatica-v2.0.4-windows-x64.exe": 7
+   }
+  },
+  "2026-12-12": {
    "v1.0.0": {
     "Audio-Transcriber-v1.0.0-linux-x64.tar.gz": 2,
     "Audio-Transcriber-v1.0.0-macos-arm64.zip": 2,
@@ -300,6 +340,20 @@
     "title": "/commits",
     "uniques": 1
    }
+  ],
+  "2026-12-12": [
+   {
+    "count": 13,
+    "path": "/TariqMK/Verbatica",
+    "title": "Overview",
+    "uniques": 9
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/Verbatica/commits",
+    "title": "/commits",
+    "uniques": 1
+   }
   ]
  },
  "referrers": {
@@ -342,6 +396,18 @@
   "2026-12-11": [
    {
     "count": 10,
+    "referrer": "tariqmk.github.io",
+    "uniques": 6
+   },
+   {
+    "count": 4,
+    "referrer": "github.com",
+    "uniques": 3
+   }
+  ],
+  "2026-12-12": [
+   {
+    "count": 9,
     "referrer": "tariqmk.github.io",
     "uniques": 6
    },
@@ -427,6 +493,15 @@
    "size_kb": 1852,
    "stars": 9,
    "watchers": 0
+  },
+  "2026-12-12": {
+   "forks": 0,
+   "language": "Python",
+   "open_issues": 0,
+   "pushed_at": "2026-11-28T00:21:43Z",
+   "size_kb": 1852,
+   "stars": 9,
+   "watchers": 0
   }
  },
  "views": {
@@ -495,6 +570,14 @@
    "uniques": 0
   },
   "2026-12-09": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-10": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-11": {
    "count": 0,
    "uniques": 0
   }
