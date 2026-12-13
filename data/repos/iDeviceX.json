@@ -176,8 +176,8 @@
    },
    "v1.4.0": {
     "iDeviceX-v1.4.0-linux-x64.tar.gz": 1,
-    "iDeviceX-v1.4.0-macos-arm64.zip": 1,
-    "iDeviceX-v1.4.0-windows-x64.exe": 2
+    "iDeviceX-v1.4.0-macos-arm64.zip": 2,
+    "iDeviceX-v1.4.0-windows-x64.exe": 8
    }
   }
  },
