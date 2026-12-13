@@ -152,6 +152,21 @@
     "JDeck-Server-v2.0.0-macos-arm64.zip": 1,
     "JDeck-Server-v2.0.0-windows-x64.exe": 2
    }
+  },
+  "2026-12-13": {
+   "v1.0.0": {
+    "JDeck-v1.0.0-linux-x64.tar.gz": 1,
+    "JDeck-v1.0.0-macos-arm64.zip": 1,
+    "JDeck-v1.0.0-windows-x64.exe": 2
+   },
+   "v2.0.0": {
+    "JDeck-Desktop-v2.0.0-linux-x64.tar.gz": 1,
+    "JDeck-Desktop-v2.0.0-macos-arm64.zip": 1,
+    "JDeck-Desktop-v2.0.0-windows-x64.exe": 4,
+    "JDeck-Server-v2.0.0-linux-x64.tar.gz": 1,
+    "JDeck-Server-v2.0.0-macos-arm64.zip": 1,
+    "JDeck-Server-v2.0.0-windows-x64.exe": 2
+   }
   }
  },
  "first_seen": "2026-12-08",
@@ -177,14 +192,16 @@
   "2026-12-09": [],
   "2026-12-10": [],
   "2026-12-11": [],
-  "2026-12-12": []
+  "2026-12-12": [],
+  "2026-12-13": []
  },
  "referrers": {
   "2026-12-08": [],
   "2026-12-09": [],
   "2026-12-10": [],
   "2026-12-11": [],
-  "2026-12-12": []
+  "2026-12-12": [],
+  "2026-12-13": []
  },
  "releases": {
   "v1.0.0": {
@@ -239,6 +256,15 @@
    "watchers": 0
   },
   "2026-12-12": {
+   "forks": 0,
+   "language": "Python",
+   "open_issues": 0,
+   "pushed_at": "2026-11-23T21:43:42Z",
+   "size_kb": 1369,
+   "stars": 0,
+   "watchers": 0
+  },
+  "2026-12-13": {
    "forks": 0,
    "language": "Python",
    "open_issues": 0,
