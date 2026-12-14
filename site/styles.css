@@ -59,7 +59,7 @@ button { font: inherit; color: inherit; }
   position: sticky;
   top: 0;
   z-index: 10;
-  background: rgba(22, 22, 22, 0.92);
+  background: rgba(12, 12, 14, 0.92);
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
   border-bottom: 1px solid var(--line);
@@ -295,7 +295,7 @@ h2 { margin: 0; font-size: 15px; line-height: 20px; font-weight: 500; }
   color: var(--text-3);
   font-size: 12px;
   font-weight: 400;
-  border-bottom: 1px solid var(--line);
+  box-shadow: inset 0 -1px 0 var(--line); /* A border would scroll away from a sticky cell; a shadow stays with it */
   white-space: nowrap;
 }
 .repos th button {
@@ -321,6 +321,8 @@ h2 { margin: 0; font-size: 15px; line-height: 20px; font-weight: 500; }
   border-top: 5px solid var(--accent);
 }
 .repos th[aria-sort="ascending"] button::after { transform: rotate(180deg); }
+/* Main repo table: the column names stay under the top bar (56px + 1px border) while the rows scroll */
+#repos thead th { position: sticky; top: 57px; z-index: 2; background: var(--card); }
 .repos .num { text-align: right; }
 .repos th.num button { flex-direction: row-reverse; }
 .repos tbody tr { transition: background-color 140ms var(--ease); }
