@@ -21,7 +21,7 @@ from pathlib import Path
 from xml.sax.saxutils import escape
 
 W, H = 480, 200
-BG, TEXT, TEXT2, TEXT3, BRASS = "#161616", "#D4D0C8", "#A5A29B", "#8C8A84", "#C9A96E"
+BG, TEXT, TEXT2, TEXT3, ACCENT = "#0c0c0e", "#e4e4e8", "#a2a2ab", "#85858e", "#6ea8fe"
 SANS = "'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif"
 MONO = "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
 
@@ -84,7 +84,7 @@ def render(s: dict) -> str:
     line = " ".join(f"{x:.1f},{y:.1f}" for x, y in pts)
     area = f"M{x0},{y1} L" + " L".join(f"{x:.1f},{y:.1f}" for x, y in pts) + f" L{x1},{y1} Z"
 
-    stats = [("Views", compact(s["views"]), BRASS), ("Stars", compact(s["stars"]), TEXT),
+    stats = [("Views", compact(s["views"]), ACCENT), ("Stars", compact(s["stars"]), TEXT),
              ("Downloads", compact(s["downloads"]), TEXT), ("Repos", compact(s["repos"]), TEXT)]
     col = (W - 48) / 4
     stat_svg = "".join(
@@ -105,17 +105,17 @@ text {{ font-family: {SANS}; }}
 .label {{ font-size: 12px; fill: {TEXT2}; }}
 .value {{ font-size: 26px; font-weight: 450; font-variant-numeric: tabular-nums; }}
 </style>
-<rect x="0.5" y="0.5" width="{W - 1}" height="{H - 1}" rx="14" fill="{BG}" stroke="#D4D0C8" stroke-opacity="0.12"/>
-<g transform="translate(24 17)" fill="none" stroke="{BRASS}" stroke-width="1.6" stroke-linecap="round">
+<rect x="0.5" y="0.5" width="{W - 1}" height="{H - 1}" rx="14" fill="{BG}" stroke="#e4e4e8" stroke-opacity="0.12"/>
+<g transform="translate(24 17)" fill="none" stroke="{ACCENT}" stroke-width="1.6" stroke-linecap="round">
 <path d="M3 17A14 14 0 0 1 17 3M6.5 17A10.5 10.5 0 0 1 17 6.5M10 17a7 7 0 0 1 7-7"/>
-<circle cx="17" cy="17" r="1.8" fill="{BRASS}" stroke="none"/>
+<circle cx="17" cy="17" r="1.8" fill="{ACCENT}" stroke="none"/>
 </g>
 <text x="52" y="33" class="brand">RepoRadar</text>
 <text x="{W - 24}" y="32" class="meta" text-anchor="end">{escape(s['user'])} · last {n_days} days</text>
 {stat_svg}
-<line x1="{x0}" y1="{y1 + 0.5}" x2="{x1}" y2="{y1 + 0.5}" stroke="#D4D0C8" stroke-opacity="0.10"/>
-<path d="{area}" fill="{BRASS}" fill-opacity="0.10"/>
-<polyline points="{line}" fill="none" stroke="{BRASS}" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="{x0}" y1="{y1 + 0.5}" x2="{x1}" y2="{y1 + 0.5}" stroke="#e4e4e8" stroke-opacity="0.10"/>
+<path d="{area}" fill="{ACCENT}" fill-opacity="0.10"/>
+<polyline points="{line}" fill="none" stroke="{ACCENT}" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round"/>
 <text x="{x0}" y="186" class="meta">Daily views · {escape(span)}</text>
 <text x="{x1}" y="186" class="meta" text-anchor="end">Updated {escape(short_date(s['updated']))}</text>
 </svg>

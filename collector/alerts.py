@@ -152,7 +152,7 @@ class Issues:
 
     def ensure_label(self) -> None:
         try:
-            self._call("POST", f"/repos/{self.repo}/labels", {"name": LABEL, "color": "C9A96E", "description": "Views spike found by RepoRadar"})
+            self._call("POST", f"/repos/{self.repo}/labels", {"name": LABEL, "color": "6EA8FE", "description": "Views spike found by RepoRadar"})
         except urllib.error.HTTPError as e:
             if e.code != 422:  # 422: the label exists already
                 raise

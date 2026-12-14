@@ -16,14 +16,14 @@
 
   const css = getComputedStyle(document.documentElement);
   const C = {
-    brass: css.getPropertyValue("--brass").trim(),
+    accent: css.getPropertyValue("--accent").trim(),
     text: css.getPropertyValue("--text").trim(),
     text2: css.getPropertyValue("--text-2").trim(),
     text3: css.getPropertyValue("--text-3").trim(),
     card: css.getPropertyValue("--card").trim(),
     raised: css.getPropertyValue("--raised").trim(),
-    line: "rgba(212, 208, 200, 0.08)",
-    grid: "rgba(212, 208, 200, 0.06)",
+    line: "rgba(225, 225, 235, 0.08)",
+    grid: "rgba(225, 225, 235, 0.06)",
     mono: css.getPropertyValue("--mono").trim(),
     sans: css.getPropertyValue("--sans").trim(),
   };
@@ -414,7 +414,7 @@
       const { top, bottom } = chart.chartArea;
       const ctx = chart.ctx;
       ctx.save();
-      ctx.strokeStyle = "rgba(212, 208, 200, 0.22)";
+      ctx.strokeStyle = "rgba(225, 225, 235, 0.22)";
       ctx.lineWidth = 1;
       ctx.beginPath();
       ctx.moveTo(x, top);
@@ -424,7 +424,7 @@
     },
   };
 
-  // Draws a dashed brass line and a small tag for each release in chart.$markers.
+  // Draws a dashed accent line and a small tag for each release in chart.$markers.
   const releaseLines = {
     id: "releaseLines",
     beforeDatasetsDraw(chart) {
@@ -438,7 +438,7 @@
       let lastLabelEnd = -Infinity;
       for (const m of markers) {
         const x = Math.round(xScale.getPixelForValue(m.index)) + 0.5;
-        ctx.strokeStyle = "rgba(201, 169, 110, 0.55)";
+        ctx.strokeStyle = "rgba(110, 168, 254, 0.55)";
         ctx.setLineDash([2, 3]);
         ctx.lineWidth = 1;
         ctx.beginPath();
@@ -452,12 +452,12 @@
         const tx = Math.max(left, Math.min(x - w / 2, right - w));
         if (tx < lastLabelEnd + 4) continue;
         lastLabelEnd = tx + w;
-        ctx.fillStyle = "#2a2621";
-        ctx.strokeStyle = "rgba(201, 169, 110, 0.45)";
+        ctx.fillStyle = "#16202f";
+        ctx.strokeStyle = "rgba(110, 168, 254, 0.45)";
         roundRect(ctx, tx, top - 22, w, 16, 4);
         ctx.fill();
         ctx.stroke();
-        ctx.fillStyle = C.brass;
+        ctx.fillStyle = C.accent;
         ctx.textBaseline = "middle";
         ctx.fillText(text, tx + 5, top - 13.5);
       }
@@ -508,7 +508,7 @@
         legend: { display: false },
         tooltip: {
           backgroundColor: C.raised,
-          borderColor: "rgba(212, 208, 200, 0.14)",
+          borderColor: "rgba(225, 225, 235, 0.14)",
           borderWidth: 1,
           cornerRadius: 10,
           padding: 12,
@@ -520,7 +520,7 @@
           bodyColor: C.text2,
           bodyFont: { family: C.mono, size: 12 },
           bodySpacing: 6,
-          footerColor: C.brass,
+          footerColor: C.accent,
           footerFont: { family: C.mono, size: 12, weight: "400" },
           footerMarginTop: 8,
           boxWidth: 8,
@@ -575,7 +575,7 @@
 
     $(title).textContent = `${meta.label} per day`;
     $(legend).innerHTML =
-      `<li style="color:${C.brass}"><i></i><span style="color:${C.text2}">${meta.label}</span></li>` +
+      `<li style="color:${C.accent}"><i></i><span style="color:${C.text2}">${meta.label}</span></li>` +
       `<li style="color:${C.text3}"><i></i><span>${meta.uniques}</span></li>` +
       (markers.length ? `<li class="marker"><i></i><span>Release</span></li>` : "") +
       (partialIdx > 0 ? `<li class="dashed"><i></i><span>Today, still counting</span></li>` : "");
@@ -592,12 +592,12 @@
       ...extra,
     });
     const datasets = [
-      line(meta.label, count, C.brass, {
-        backgroundColor: "rgba(201, 169, 110, 0.10)",
+      line(meta.label, count, C.accent, {
+        backgroundColor: "rgba(110, 168, 254, 0.10)",
         fill: "origin",
         borderWidth: 2,
         pointHoverRadius: 4,
-        pointHoverBackgroundColor: C.brass,
+        pointHoverBackgroundColor: C.accent,
         order: 1,
       }),
       line(meta.uniques, uniq, C.text3, {
@@ -798,12 +798,12 @@
       {
         label: "Stars",
         data: vals,
-        borderColor: C.brass,
+        borderColor: C.accent,
         borderWidth: 2,
         stepped: "after",
         pointRadius: 0,
         pointHoverRadius: 4,
-        pointHoverBackgroundColor: C.brass,
+        pointHoverBackgroundColor: C.accent,
         pointHoverBorderColor: C.card,
         pointHoverBorderWidth: 2,
         fill: false,

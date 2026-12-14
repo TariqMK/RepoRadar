@@ -29,7 +29,7 @@ OUT = ROOT / "assets" / "social-card.png"
 FONTS = [ROOT / "site" / "fonts" / "instrument-sans-latin-wght-normal.woff2", ROOT / "site" / "fonts" / "jetbrains-mono-latin-wght-normal.woff2"]
 
 # Palette, from the dashboard theme (site/styles.css)
-BG, TEXT, TEXT2, TEXT3 = "#161616", "#D4D0C8", "#A5A29B", "#8C8A84"
+BG, TEXT, TEXT2, TEXT3 = "#0c0c0e", "#e4e4e8", "#a2a2ab", "#85858e"
 
 # Fixed social card layout (GitHub's repo card template). The same values in every project.
 WIDTH, HEIGHT = 1280, 640
