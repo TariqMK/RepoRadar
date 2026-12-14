@@ -86,10 +86,10 @@ def render(s: dict) -> str:
 
     stats = [("Views", compact(s["views"]), ACCENT), ("Stars", compact(s["stars"]), TEXT),
              ("Downloads", compact(s["downloads"]), TEXT), ("Repos", compact(s["repos"]), TEXT)]
-    col = (W - 48) / 4
+    col = (W - 48) / 4  # Four equal columns; each label and value is centred in its own column
     stat_svg = "".join(
-        f'<text x="{24 + i * col:.0f}" y="66" class="label">{label}</text>'
-        f'<text x="{24 + i * col:.0f}" y="98" class="value" fill="{color}">{escape(value)}</text>'
+        f'<text x="{24 + (i + 0.5) * col:.0f}" y="66" class="label" text-anchor="middle">{label}</text>'
+        f'<text x="{24 + (i + 0.5) * col:.0f}" y="98" class="value" fill="{color}" text-anchor="middle">{escape(value)}</text>'
         for i, (label, value, color) in enumerate(stats)
     )
     span = f"{short_date(s['days'][0])} – {short_date(s['days'][-1])}"
