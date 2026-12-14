@@ -179,6 +179,58 @@
     "iDeviceX-v1.4.0-macos-arm64.zip": 2,
     "iDeviceX-v1.4.0-windows-x64.exe": 8
    }
+  },
+  "2026-12-14": {
+   "v1.0.0": {
+    "iDeviceX-v1.0.0-linux-x64.tar.gz": 2,
+    "iDeviceX-v1.0.0-macos-arm64.zip": 2,
+    "iDeviceX-v1.0.0-windows-x64.exe": 3
+   },
+   "v1.0.1": {
+    "iDeviceX-v1.0.1-linux-x64.tar.gz": 1,
+    "iDeviceX-v1.0.1-macos-arm64.zip": 1,
+    "iDeviceX-v1.0.1-windows-x64.exe": 1
+   },
+   "v1.0.2": {
+    "iDeviceX-v1.0.2-linux-x64.tar.gz": 1,
+    "iDeviceX-v1.0.2-macos-arm64.zip": 1,
+    "iDeviceX-v1.0.2-windows-x64.exe": 2
+   },
+   "v1.1.0": {
+    "iDeviceX-v1.1.0-linux-x64.tar.gz": 1,
+    "iDeviceX-v1.1.0-macos-arm64.zip": 1,
+    "iDeviceX-v1.1.0-windows-x64.exe": 2
+   },
+   "v1.2.0": {
+    "iDeviceX-v1.2.0-linux-x64.tar.gz": 1,
+    "iDeviceX-v1.2.0-macos-arm64.zip": 2,
+    "iDeviceX-v1.2.0-windows-x64.exe": 3
+   },
+   "v1.3.0": {
+    "iDeviceX-v1.3.0-linux-x64.tar.gz": 1,
+    "iDeviceX-v1.3.0-macos-arm64.zip": 1,
+    "iDeviceX-v1.3.0-windows-x64.exe": 2
+   },
+   "v1.4.0": {
+    "iDeviceX-v1.4.0-linux-x64.tar.gz": 1,
+    "iDeviceX-v1.4.0-macos-arm64.zip": 2,
+    "iDeviceX-v1.4.0-windows-x64.exe": 8
+   },
+   "v1.4.1": {
+    "iDeviceX-v1.4.1-linux-x64.tar.gz": 1,
+    "iDeviceX-v1.4.1-macos-arm64.zip": 1,
+    "iDeviceX-v1.4.1-windows-x64.exe": 1
+   },
+   "v1.4.2": {
+    "iDeviceX-v1.4.2-linux-x64.tar.gz": 1,
+    "iDeviceX-v1.4.2-macos-arm64.zip": 1,
+    "iDeviceX-v1.4.2-windows-x64.exe": 1
+   },
+   "v1.4.3": {
+    "iDeviceX-v1.4.3-linux-x64.tar.gz": 1,
+    "iDeviceX-v1.4.3-macos-arm64.zip": 1,
+    "iDeviceX-v1.4.3-windows-x64.exe": 1
+   }
   }
  },
  "first_seen": "2026-12-10",
@@ -215,6 +267,14 @@
     "title": "/releases/tag/v1.0.2",
     "uniques": 1
    }
+  ],
+  "2026-12-14": [
+   {
+    "count": 1,
+    "path": "/TariqMK/iDeviceX/releases/tag/v1.0.2",
+    "title": "/releases/tag/v1.0.2",
+    "uniques": 1
+   }
   ]
  },
  "referrers": {
@@ -228,6 +288,13 @@
    }
   ],
   "2026-12-13": [
+   {
+    "count": 1,
+    "referrer": "tariqmk.github.io",
+    "uniques": 1
+   }
+  ],
+  "2026-12-14": [
    {
     "count": 1,
     "referrer": "tariqmk.github.io",
@@ -277,6 +344,24 @@
    "name": "iDeviceX v1.4.0",
    "prerelease": false,
    "published_at": "2026-12-13T02:01:15Z"
+  },
+  "v1.4.1": {
+   "html_url": "https://github.com/TariqMK/iDeviceX/releases/tag/v1.4.1",
+   "name": "iDeviceX v1.4.1",
+   "prerelease": false,
+   "published_at": "2026-12-14T00:11:04Z"
+  },
+  "v1.4.2": {
+   "html_url": "https://github.com/TariqMK/iDeviceX/releases/tag/v1.4.2",
+   "name": "iDeviceX v1.4.2",
+   "prerelease": false,
+   "published_at": "2026-12-14T00:21:29Z"
+  },
+  "v1.4.3": {
+   "html_url": "https://github.com/TariqMK/iDeviceX/releases/tag/v1.4.3",
+   "name": "iDeviceX v1.4.3",
+   "prerelease": false,
+   "published_at": "2026-12-14T01:56:34Z"
   }
  },
  "schema": 1,
@@ -314,6 +399,15 @@
    "open_issues": 0,
    "pushed_at": "2026-12-13T02:07:14Z",
    "size_kb": 3753,
+   "stars": 0,
+   "watchers": 0
+  },
+  "2026-12-14": {
+   "forks": 0,
+   "language": "Rust",
+   "open_issues": 0,
+   "pushed_at": "2026-12-14T01:56:28Z",
+   "size_kb": 5414,
    "stars": 0,
    "watchers": 0
   }

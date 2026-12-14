@@ -1,0 +1,191 @@
+{
+ "clones": {
+  "2026-11-30": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-01": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-02": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-03": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-04": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-05": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-06": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-07": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-08": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-09": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-10": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-11": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-12": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-13": {
+   "count": 19,
+   "uniques": 12
+  }
+ },
+ "downloads": {
+  "2026-12-14": {
+   "v1.0.0": {
+    "Pagatica-v1.0.0-linux-x64.tar.gz": 2,
+    "Pagatica-v1.0.0-macos-arm64.zip": 2,
+    "Pagatica-v1.0.0-windows-x64.exe": 2
+   },
+   "v1.0.1": {
+    "Pagatica-v1.0.1-linux-x64.tar.gz": 1,
+    "Pagatica-v1.0.1-macos-arm64.zip": 2,
+    "Pagatica-v1.0.1-windows-x64.exe": 2
+   },
+   "v1.0.2": {
+    "Pagatica-v1.0.2-linux-x64.tar.gz": 1,
+    "Pagatica-v1.0.2-macos-arm64.zip": 1,
+    "Pagatica-v1.0.2-windows-x64.exe": 1
+   }
+  }
+ },
+ "first_seen": "2026-12-14",
+ "id": 1495601454,
+ "meta": {
+  "archived": false,
+  "created_at": "2026-12-13T23:34:10Z",
+  "description": "Turn Markdown and text into EPUB books, with a live page preview. Works offline.",
+  "fork": false,
+  "homepage": "https://tariqmk.github.io/Pagatica/",
+  "html_url": "https://github.com/TariqMK/Pagatica",
+  "topics": [
+   "ebook-creator",
+   "epub",
+   "markdown-to-epub"
+  ]
+ },
+ "name": "Pagatica",
+ "paths": {
+  "2026-12-14": []
+ },
+ "referrers": {
+  "2026-12-14": []
+ },
+ "releases": {
+  "v1.0.0": {
+   "html_url": "https://github.com/TariqMK/Pagatica/releases/tag/v1.0.0",
+   "name": "Pagatica v1.0.0",
+   "prerelease": false,
+   "published_at": "2026-12-14T00:14:55Z"
+  },
+  "v1.0.1": {
+   "html_url": "https://github.com/TariqMK/Pagatica/releases/tag/v1.0.1",
+   "name": "Pagatica v1.0.1",
+   "prerelease": false,
+   "published_at": "2026-12-14T00:47:28Z"
+  },
+  "v1.0.2": {
+   "html_url": "https://github.com/TariqMK/Pagatica/releases/tag/v1.0.2",
+   "name": "Pagatica v1.0.2",
+   "prerelease": false,
+   "published_at": "2026-12-14T01:58:00Z"
+  }
+ },
+ "schema": 1,
+ "stats": {
+  "2026-12-14": {
+   "forks": 0,
+   "language": "Python",
+   "open_issues": 0,
+   "pushed_at": "2026-12-14T01:57:55Z",
+   "size_kb": 8940,
+   "stars": 0,
+   "watchers": 0
+  }
+ },
+ "views": {
+  "2026-11-30": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-01": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-02": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-03": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-04": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-05": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-06": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-07": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-08": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-09": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-10": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-11": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-12": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-13": {
+   "count": 0,
+   "uniques": 0
+  }
+ }
+}

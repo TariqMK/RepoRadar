@@ -75,11 +75,15 @@
  "meta": {
   "archived": false,
   "created_at": "2026-12-08T00:16:00Z",
-  "description": null,
+  "description": "Keeps the full traffic, star and download history of your GitHub repos past the 14-day limit, with a no-tracking dashboard.",
   "fork": false,
   "homepage": "https://tariqmk.github.io/RepoRadar/",
   "html_url": "https://github.com/TariqMK/RepoRadar",
-  "topics": []
+  "topics": [
+   "github-actions",
+   "github-analytics",
+   "github-traffic"
+  ]
  },
  "name": "RepoRadar",
  "paths": {
@@ -88,7 +92,8 @@
   "2026-12-10": [],
   "2026-12-11": [],
   "2026-12-12": [],
-  "2026-12-13": []
+  "2026-12-13": [],
+  "2026-12-14": []
  },
  "referrers": {
   "2026-12-08": [],
@@ -96,7 +101,8 @@
   "2026-12-10": [],
   "2026-12-11": [],
   "2026-12-12": [],
-  "2026-12-13": []
+  "2026-12-13": [],
+  "2026-12-14": []
  },
  "releases": {},
  "schema": 1,
@@ -152,6 +158,15 @@
    "open_issues": 1,
    "pushed_at": "2026-12-13T07:35:01Z",
    "size_kb": 419,
+   "stars": 0,
+   "watchers": 0
+  },
+  "2026-12-14": {
+   "forks": 0,
+   "language": "Python",
+   "open_issues": 1,
+   "pushed_at": "2026-12-13T21:28:12Z",
+   "size_kb": 421,
    "stars": 0,
    "watchers": 0
   }
