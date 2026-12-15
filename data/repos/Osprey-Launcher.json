@@ -309,6 +309,38 @@
     "Osprey-Launcher-v1.1.2-macos-arm64.zip": 7,
     "Osprey-Launcher-v1.1.2-windows-x64.exe": 7
    }
+  },
+  "2026-12-15": {
+   "v1.0.0": {
+    "Osprey-Launcher-v1.0.0-linux-x64.tar.gz": 1,
+    "Osprey-Launcher-v1.0.0-macos-arm64.zip": 1,
+    "Osprey-Launcher-v1.0.0-windows-x64.exe": 2
+   },
+   "v1.0.1": {
+    "Osprey-Launcher-v1.0.1-linux-x64.tar.gz": 2,
+    "Osprey-Launcher-v1.0.1-macos-arm64.zip": 3,
+    "Osprey-Launcher-v1.0.1-windows-x64.exe": 4
+   },
+   "v1.0.2": {
+    "Osprey-Launcher-v1.0.2-linux-x64.tar.gz": 3,
+    "Osprey-Launcher-v1.0.2-macos-arm64.zip": 3,
+    "Osprey-Launcher-v1.0.2-windows-x64.exe": 4
+   },
+   "v1.1.0": {
+    "Osprey-Launcher-v1.1.0-linux-x64.tar.gz": 6,
+    "Osprey-Launcher-v1.1.0-macos-arm64.zip": 11,
+    "Osprey-Launcher-v1.1.0-windows-x64.exe": 19
+   },
+   "v1.1.1": {
+    "Osprey-Launcher-v1.1.1-linux-x64.tar.gz": 2,
+    "Osprey-Launcher-v1.1.1-macos-arm64.zip": 2,
+    "Osprey-Launcher-v1.1.1-windows-x64.exe": 3
+   },
+   "v1.1.2": {
+    "Osprey-Launcher-v1.1.2-linux-x64.tar.gz": 2,
+    "Osprey-Launcher-v1.1.2-macos-arm64.zip": 8,
+    "Osprey-Launcher-v1.1.2-windows-x64.exe": 7
+   }
   }
  },
  "first_seen": "2026-12-08",
@@ -473,6 +505,14 @@
     "title": "Overview",
     "uniques": 5
    }
+  ],
+  "2026-12-15": [
+   {
+    "count": 5,
+    "path": "/TariqMK/Osprey-Launcher",
+    "title": "Overview",
+    "uniques": 5
+   }
   ]
  },
  "referrers": {
@@ -549,6 +589,18 @@
    }
   ],
   "2026-12-14": [
+   {
+    "count": 2,
+    "referrer": "github.com",
+    "uniques": 2
+   },
+   {
+    "count": 2,
+    "referrer": "tariqmk.github.io",
+    "uniques": 2
+   }
+  ],
+  "2026-12-15": [
    {
     "count": 2,
     "referrer": "github.com",
@@ -656,6 +708,15 @@
    "watchers": 0
   },
   "2026-12-14": {
+   "forks": 1,
+   "language": "Python",
+   "open_issues": 0,
+   "pushed_at": "2026-12-07T22:13:26Z",
+   "size_kb": 3613,
+   "stars": 4,
+   "watchers": 0
+  },
+  "2026-12-15": {
    "forks": 1,
    "language": "Python",
    "open_issues": 0,

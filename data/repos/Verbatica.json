@@ -309,6 +309,38 @@
     "Verbatica-v2.0.4-macos-arm64.zip": 2,
     "Verbatica-v2.0.4-windows-x64.exe": 7
    }
+  },
+  "2026-12-15": {
+   "v1.0.0": {
+    "Audio-Transcriber-v1.0.0-linux-x64.tar.gz": 2,
+    "Audio-Transcriber-v1.0.0-macos-arm64.zip": 2,
+    "Audio-Transcriber-v1.0.0-windows-x64.exe": 2
+   },
+   "v2.0.0": {
+    "Verbatica-v2.0.0-linux-x64.tar.gz": 1,
+    "Verbatica-v2.0.0-macos-arm64.zip": 1,
+    "Verbatica-v2.0.0-windows-x64.exe": 3
+   },
+   "v2.0.1": {
+    "Verbatica-v2.0.1-linux-x64.tar.gz": 1,
+    "Verbatica-v2.0.1-macos-arm64.zip": 1,
+    "Verbatica-v2.0.1-windows-x64.exe": 1
+   },
+   "v2.0.2": {
+    "Verbatica-v2.0.2-linux-x64.tar.gz": 1,
+    "Verbatica-v2.0.2-macos-arm64.zip": 11,
+    "Verbatica-v2.0.2-windows-x64.exe": 15
+   },
+   "v2.0.3": {
+    "Verbatica-v2.0.3-linux-x64.tar.gz": 1,
+    "Verbatica-v2.0.3-macos-arm64.zip": 4,
+    "Verbatica-v2.0.3-windows-x64.exe": 7
+   },
+   "v2.0.4": {
+    "Verbatica-v2.0.4-linux-x64.tar.gz": 2,
+    "Verbatica-v2.0.4-macos-arm64.zip": 2,
+    "Verbatica-v2.0.4-windows-x64.exe": 7
+   }
   }
  },
  "first_seen": "2026-12-08",
@@ -460,6 +492,26 @@
     "title": "/releases",
     "uniques": 1
    }
+  ],
+  "2026-12-15": [
+   {
+    "count": 13,
+    "path": "/TariqMK/Verbatica",
+    "title": "Overview",
+    "uniques": 10
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/Verbatica/commits",
+    "title": "/commits",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/Verbatica/releases",
+    "title": "/releases",
+    "uniques": 1
+   }
   ]
  },
  "referrers": {
@@ -536,6 +588,23 @@
    }
   ],
   "2026-12-14": [
+   {
+    "count": 10,
+    "referrer": "tariqmk.github.io",
+    "uniques": 7
+   },
+   {
+    "count": 3,
+    "referrer": "github.com",
+    "uniques": 3
+   },
+   {
+    "count": 1,
+    "referrer": "Google",
+    "uniques": 1
+   }
+  ],
+  "2026-12-15": [
    {
     "count": 10,
     "referrer": "tariqmk.github.io",
@@ -648,6 +717,15 @@
    "watchers": 0
   },
   "2026-12-14": {
+   "forks": 0,
+   "language": "Python",
+   "open_issues": 0,
+   "pushed_at": "2026-11-28T00:21:43Z",
+   "size_kb": 1852,
+   "stars": 9,
+   "watchers": 0
+  },
+  "2026-12-15": {
    "forks": 0,
    "language": "Python",
    "open_issues": 0,

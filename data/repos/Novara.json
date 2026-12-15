@@ -1,0 +1,180 @@
+{
+ "clones": {
+  "2026-12-02": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-03": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-04": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-05": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-06": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-07": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-08": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-09": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-10": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-11": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-12": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-13": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-14": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-15": {
+   "count": 0,
+   "uniques": 0
+  }
+ },
+ "downloads": {
+  "2026-12-15": {
+   "v1.0.0": {
+    "Novara-v1.0.0-linux-x64.tar.gz": 2,
+    "Novara-v1.0.0-macos-arm64.zip": 2,
+    "Novara-v1.0.0-windows-x64.exe": 3
+   },
+   "v1.1.0": {
+    "Novara-v1.1.0-linux-x64.tar.gz": 1,
+    "Novara-v1.1.0-macos-arm64.zip": 1,
+    "Novara-v1.1.0-windows-x64.exe": 1
+   }
+  }
+ },
+ "first_seen": "2026-12-15",
+ "id": 1496928023,
+ "meta": {
+  "archived": false,
+  "created_at": "2026-12-14T21:29:27Z",
+  "description": "Free, offline desktop app for drawing clear, good-looking flowcharts.",
+  "fork": false,
+  "homepage": "https://tariqmk.github.io/Novara/",
+  "html_url": "https://github.com/TariqMK/Novara",
+  "topics": [
+   "diagram-editor",
+   "flowchart",
+   "offline"
+  ]
+ },
+ "name": "Novara",
+ "paths": {
+  "2026-12-15": []
+ },
+ "referrers": {
+  "2026-12-15": []
+ },
+ "releases": {
+  "v1.0.0": {
+   "html_url": "https://github.com/TariqMK/Novara/releases/tag/v1.0.0",
+   "name": "Novara v1.0.0",
+   "prerelease": false,
+   "published_at": "2026-12-14T23:28:28Z"
+  },
+  "v1.1.0": {
+   "html_url": "https://github.com/TariqMK/Novara/releases/tag/v1.1.0",
+   "name": "Novara v1.1.0",
+   "prerelease": false,
+   "published_at": "2026-12-14T23:59:54Z"
+  }
+ },
+ "schema": 1,
+ "stats": {
+  "2026-12-15": {
+   "forks": 0,
+   "language": "TypeScript",
+   "open_issues": 0,
+   "pushed_at": "2026-12-14T23:59:48Z",
+   "size_kb": 2178,
+   "stars": 0,
+   "watchers": 0
+  }
+ },
+ "views": {
+  "2026-12-02": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-03": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-04": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-05": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-06": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-07": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-08": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-09": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-10": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-11": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-12": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-13": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-14": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-15": {
+   "count": 0,
+   "uniques": 0
+  }
+ }
+}

@@ -74,6 +74,38 @@
     "Pagatica-v1.0.2-macos-arm64.zip": 1,
     "Pagatica-v1.0.2-windows-x64.exe": 1
    }
+  },
+  "2026-12-15": {
+   "v1.0.0": {
+    "Pagatica-v1.0.0-linux-x64.tar.gz": 2,
+    "Pagatica-v1.0.0-macos-arm64.zip": 2,
+    "Pagatica-v1.0.0-windows-x64.exe": 2
+   },
+   "v1.0.1": {
+    "Pagatica-v1.0.1-linux-x64.tar.gz": 1,
+    "Pagatica-v1.0.1-macos-arm64.zip": 2,
+    "Pagatica-v1.0.1-windows-x64.exe": 2
+   },
+   "v1.0.2": {
+    "Pagatica-v1.0.2-linux-x64.tar.gz": 1,
+    "Pagatica-v1.0.2-macos-arm64.zip": 1,
+    "Pagatica-v1.0.2-windows-x64.exe": 1
+   },
+   "v2.0.0": {
+    "Pagatica-v2.0.0-linux-x64.tar.gz": 1,
+    "Pagatica-v2.0.0-macos-arm64.zip": 2,
+    "Pagatica-v2.0.0-windows-x64.exe": 3
+   },
+   "v2.0.1": {
+    "Pagatica-v2.0.1-linux-x64.tar.gz": 1,
+    "Pagatica-v2.0.1-macos-arm64.zip": 2,
+    "Pagatica-v2.0.1-windows-x64.exe": 2
+   },
+   "v2.0.2": {
+    "Pagatica-v2.0.2-linux-x64.tar.gz": 0,
+    "Pagatica-v2.0.2-macos-arm64.zip": 0,
+    "Pagatica-v2.0.2-windows-x64.exe": 1
+   }
   }
  },
  "first_seen": "2026-12-14",
@@ -93,10 +125,12 @@
  },
  "name": "Pagatica",
  "paths": {
-  "2026-12-14": []
+  "2026-12-14": [],
+  "2026-12-15": []
  },
  "referrers": {
-  "2026-12-14": []
+  "2026-12-14": [],
+  "2026-12-15": []
  },
  "releases": {
   "v1.0.0": {
@@ -116,6 +150,24 @@
    "name": "Pagatica v1.0.2",
    "prerelease": false,
    "published_at": "2026-12-14T01:58:00Z"
+  },
+  "v2.0.0": {
+   "html_url": "https://github.com/TariqMK/Pagatica/releases/tag/v2.0.0",
+   "name": "Pagatica v2.0.0",
+   "prerelease": false,
+   "published_at": "2026-12-14T13:21:42Z"
+  },
+  "v2.0.1": {
+   "html_url": "https://github.com/TariqMK/Pagatica/releases/tag/v2.0.1",
+   "name": "Pagatica v2.0.1",
+   "prerelease": false,
+   "published_at": "2026-12-14T13:43:15Z"
+  },
+  "v2.0.2": {
+   "html_url": "https://github.com/TariqMK/Pagatica/releases/tag/v2.0.2",
+   "name": "Pagatica v2.0.2",
+   "prerelease": false,
+   "published_at": "2026-12-14T13:56:16Z"
   }
  },
  "schema": 1,
@@ -126,6 +178,15 @@
    "open_issues": 0,
    "pushed_at": "2026-12-14T01:57:55Z",
    "size_kb": 8940,
+   "stars": 0,
+   "watchers": 0
+  },
+  "2026-12-15": {
+   "forks": 0,
+   "language": "Python",
+   "open_issues": 0,
+   "pushed_at": "2026-12-14T22:29:15Z",
+   "size_kb": 13739,
    "stars": 0,
    "watchers": 0
   }
