@@ -38,6 +38,12 @@ jobs:
           mkdir _site
           cp -R site/. _site/
           cp assets/social-card.png _site/social-card.png
+          # Browsers keep files for 10 minutes. A content hash in the address stops a new page using an old script.
+          for f in app.js styles.css vendor/chart.umd.min.js; do
+            hash=$(sha256sum "_site/$f" | cut -c1-10)
+            sed -i "s|\"$f\"|\"$f?v=$hash\"|" _site/index.html
+            grep -qF "\"$f?v=$hash\"" _site/index.html || { echo "::error::$f has no version in index.html"; exit 1; }
+          done
           if git ls-remote --exit-code --heads origin data >/dev/null; then
             git fetch --depth=1 origin data
             git archive FETCH_HEAD data/index.json data/repos | tar -x -C _site
