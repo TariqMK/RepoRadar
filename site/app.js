@@ -10,6 +10,7 @@
   const METRICS = {
     views: { label: "Views", uniques: "Daily visitors", rank: "Most viewed" },
     clones: { label: "Clones", uniques: "Daily cloners", rank: "Most cloned" },
+    downloads: { label: "Downloads", rank: "Most downloaded", rankKey: "downloadsInPeriod" }, // GitHub gives no unique count
   };
   const OWN_REFERRERS = new Set(["github.com"]);
   const RELEASES_SHOWN = 8;
@@ -183,6 +184,29 @@
     return sum(Object.values(snap).map(assetTotal));
   }
 
+  // Downloads gained on one day: that day's running totals minus the snapshot before it, file by file.
+  // Null when the day has no snapshot or nothing earlier to compare with. A deleted file never counts as a loss.
+  function downloadsOn(repo, d) {
+    const before = addDays(d, -1);
+    if (!repo.stats?.[d] || !snapshotAt(repo.stats, before)) return null;
+    const now = repo.downloads?.[d] || {};
+    const base = snapshotAt(repo.downloads, before) || {};
+    let total = 0;
+    for (const tag in now) {
+      for (const file in now[tag]) total += Math.max(0, now[tag][file] - (base[tag]?.[file] || 0));
+    }
+    return total;
+  }
+
+  // One value per day for the chart. Null marks a day with no data in any repo.
+  function dailyCounts(repos, metric, days) {
+    if (metric !== "downloads") return days.map((d) => sum(repos.map((r) => (r[metric] || {})[d]?.count || 0)));
+    return days.map((d) => {
+      const known = repos.map((r) => downloadsOn(r, d)).filter((n) => n != null);
+      return known.length ? sum(known) : null;
+    });
+  }
+
   // Change within the period for a cumulative counter. Null when there is no baseline before the period.
   function gained(fn, repo, p) {
     const base = fn(repo, addDays(p.start, -1));
@@ -203,6 +227,7 @@
       starsGained: gained(starsAt, repo, p),
       downloads: downloadsAt(repo, p.end) ?? 0,
       downloadsGained: gained(downloadsAt, repo, p),
+      downloadsInPeriod: sum(dailyCounts([repo], "downloads", eachDay(p.start, p.end))),
       spark: eachDay(p.start, p.end).map((d) => (v[d] ? v[d].count : 0)),
     };
   }
@@ -568,15 +593,15 @@
     const days = eachDay(p.start, p.end);
     const m = state.metric;
     const meta = METRICS[m];
-    const count = days.map((d) => sum(repos.map((r) => (r[m] || {})[d]?.count || 0)));
-    const uniq = days.map((d) => sum(repos.map((r) => (r[m] || {})[d]?.uniques || 0)));
+    const count = dailyCounts(repos, m, days);
+    const uniq = meta.uniques && days.map((d) => sum(repos.map((r) => (r[m] || {})[d]?.uniques || 0)));
     const partialIdx = state.partialDay ? days.indexOf(state.partialDay) : -1;
     const dashPartial = (ctx) => (partialIdx > 0 && ctx.p1DataIndex === partialIdx ? [4, 4] : undefined);
 
     $(title).textContent = `${meta.label} per day`;
     $(legend).innerHTML =
       `<li style="color:${C.accent}"><i></i><span style="color:${C.text2}">${meta.label}</span></li>` +
-      `<li style="color:${C.text3}"><i></i><span>${meta.uniques}</span></li>` +
+      (uniq ? `<li style="color:${C.text3}"><i></i><span>${meta.uniques}</span></li>` : "") +
       (markers.length ? `<li class="marker"><i></i><span>Release</span></li>` : "") +
       (partialIdx > 0 ? `<li class="dashed"><i></i><span>Today, still counting</span></li>` : "");
 
@@ -600,15 +625,19 @@
         pointHoverBackgroundColor: C.accent,
         order: 1,
       }),
-      line(meta.uniques, uniq, C.text3, {
-        backgroundColor: "transparent",
-        fill: false,
-        borderWidth: 1.5,
-        pointHoverRadius: 3.5,
-        pointHoverBackgroundColor: C.text2,
-        order: 2,
-      }),
     ];
+    if (uniq) {
+      datasets.push(
+        line(meta.uniques, uniq, C.text3, {
+          backgroundColor: "transparent",
+          fill: false,
+          borderWidth: 1.5,
+          pointHoverRadius: 3.5,
+          pointHoverBackgroundColor: C.text2,
+          order: 2,
+        })
+      );
+    }
     let aria = `${meta.label} per day, ${shortDate(p.start)} to ${shortDate(p.end)}. Total ${fmt(sum(count))}.`;
     if (markers.length) aria += ` Releases: ${markers.map((x) => x.tag).join(", ")}.`;
     $(canvas).setAttribute("aria-label", aria);
@@ -617,11 +646,11 @@
 
   // ---------- Overview parts ----------
   function renderRank(rows) {
-    const m = state.metric;
+    const m = METRICS[state.metric].rankKey || state.metric;
     const top = rows.filter((r) => r[m] > 0).sort((a, b) => b[m] - a[m]).slice(0, 8);
-    $("#rank-title").textContent = METRICS[m].rank;
+    $("#rank-title").textContent = METRICS[state.metric].rank;
     if (!top.length) {
-      $("#rank").innerHTML = `<li class="rank-empty">No ${METRICS[m].label.toLowerCase()} in this period</li>`;
+      $("#rank").innerHTML = `<li class="rank-empty">No ${METRICS[state.metric].label.toLowerCase()} in this period</li>`;
       return;
     }
     const max = top[0][m];

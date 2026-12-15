@@ -28,8 +28,8 @@ The dashboard shows the saved history on one page:
 - Totals for views, daily visitors, clones, stars and downloads, with the change against the previous period
 - Views that came from links on other sites, such as search engines. This is the most reliable sign of other people
 - A short guide, **How to read these numbers**, that says what each figure counts
-- A daily chart of views or clones. Point at a day to see its numbers
-- The most viewed repos, ranked
+- A daily chart of views, clones or downloads. Point at a day to see its numbers
+- The most viewed, most cloned or most downloaded repos, ranked. The list follows the chart
 - A table of all repos with a small chart of views per day. Select a column heading to sort by it
 - A date range of 7 days, 30 days, 90 days or all time
 - The date the history starts, marked **Logged since**
@@ -41,13 +41,16 @@ It works on a phone, a tablet and a desktop screen.
 Select a repo in the table or in the ranked list to open its page. The page shows:
 
 - The same totals, for that repo only
-- Views or clones per day, with a dashed line on each day a release was published. Use it to see if a release caused a spike
+- Views, clones or downloads per day, with a dashed line on each day a release was published. Use it to see if a release caused a spike
 - Downloads for each release, newest first. Point at a release to see the count for each file
 - The sites that send visitors, with a small chart of how each one changes over time
 - Stars over time, with the same release lines
 - The 10 most visited pages of the repo
 
 Select **All repos** to go back. The address of the page includes the repo and the date range, so you can bookmark it.
+
+> [!NOTE]
+> GitHub gives only a running total of downloads. RepoRadar compares daily snapshots to get the downloads per day, so this chart starts on the second day of tracking.
 
 > [!NOTE]
 > GitHub counts your own page views, and most clones come from automated tools. Use **From other sites** to see visits from other people.
