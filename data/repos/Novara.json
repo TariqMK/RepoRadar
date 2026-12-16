@@ -55,6 +55,10 @@
   "2026-12-15": {
    "count": 0,
    "uniques": 0
+  },
+  "2026-12-16": {
+   "count": 0,
+   "uniques": 0
   }
  },
  "downloads": {
@@ -68,6 +72,33 @@
     "Novara-v1.1.0-linux-x64.tar.gz": 1,
     "Novara-v1.1.0-macos-arm64.zip": 1,
     "Novara-v1.1.0-windows-x64.exe": 4
+   }
+  },
+  "2026-12-16": {
+   "v1.0.0": {
+    "Novara-v1.0.0-linux-x64.tar.gz": 2,
+    "Novara-v1.0.0-macos-arm64.zip": 2,
+    "Novara-v1.0.0-windows-x64.exe": 3
+   },
+   "v1.1.0": {
+    "Novara-v1.1.0-linux-x64.tar.gz": 1,
+    "Novara-v1.1.0-macos-arm64.zip": 2,
+    "Novara-v1.1.0-windows-x64.exe": 5
+   },
+   "v1.2.0": {
+    "Novara-v1.2.0-linux-x64.tar.gz": 2,
+    "Novara-v1.2.0-macos-arm64.zip": 2,
+    "Novara-v1.2.0-windows-x64.exe": 3
+   },
+   "v1.3.0": {
+    "Novara-v1.3.0-linux-x64.tar.gz": 2,
+    "Novara-v1.3.0-macos-arm64.zip": 2,
+    "Novara-v1.3.0-windows-x64.exe": 3
+   },
+   "v1.4.0": {
+    "Novara-v1.4.0-linux-x64.tar.gz": 2,
+    "Novara-v1.4.0-macos-arm64.zip": 2,
+    "Novara-v1.4.0-windows-x64.exe": 3
    }
   }
  },
@@ -88,10 +119,12 @@
  },
  "name": "Novara",
  "paths": {
-  "2026-12-15": []
+  "2026-12-15": [],
+  "2026-12-16": []
  },
  "referrers": {
-  "2026-12-15": []
+  "2026-12-15": [],
+  "2026-12-16": []
  },
  "releases": {
   "v1.0.0": {
@@ -105,6 +138,24 @@
    "name": "Novara v1.1.0",
    "prerelease": false,
    "published_at": "2026-12-14T23:59:54Z"
+  },
+  "v1.2.0": {
+   "html_url": "https://github.com/TariqMK/Novara/releases/tag/v1.2.0",
+   "name": "Novara v1.2.0",
+   "prerelease": false,
+   "published_at": "2026-12-15T15:22:22Z"
+  },
+  "v1.3.0": {
+   "html_url": "https://github.com/TariqMK/Novara/releases/tag/v1.3.0",
+   "name": "Novara v1.3.0",
+   "prerelease": false,
+   "published_at": "2026-12-15T16:15:31Z"
+  },
+  "v1.4.0": {
+   "html_url": "https://github.com/TariqMK/Novara/releases/tag/v1.4.0",
+   "name": "Novara v1.4.0",
+   "prerelease": false,
+   "published_at": "2026-12-15T18:15:49Z"
   }
  },
  "schema": 1,
@@ -115,6 +166,15 @@
    "open_issues": 0,
    "pushed_at": "2026-12-14T23:59:48Z",
    "size_kb": 2178,
+   "stars": 0,
+   "watchers": 0
+  },
+  "2026-12-16": {
+   "forks": 0,
+   "language": "TypeScript",
+   "open_issues": 0,
+   "pushed_at": "2026-12-15T18:15:42Z",
+   "size_kb": 4623,
    "stars": 0,
    "watchers": 0
   }
@@ -173,6 +233,10 @@
    "uniques": 0
   },
   "2026-12-15": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-16": {
    "count": 0,
    "uniques": 0
   }
