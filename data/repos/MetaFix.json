@@ -83,6 +83,14 @@
   "2026-12-13": {
    "count": 2,
    "uniques": 2
+  },
+  "2026-12-14": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-15": {
+   "count": 0,
+   "uniques": 0
   }
  },
  "downloads": {
@@ -506,7 +514,7 @@
    "v2.0.5": {
     "MetaFix-v2.0.5-linux-x64.tar.gz": 6,
     "MetaFix-v2.0.5-macos-arm64.zip": 17,
-    "MetaFix-v2.0.5-windows-x64.zip": 65
+    "MetaFix-v2.0.5-windows-x64.zip": 67
    }
   }
  },
@@ -1025,28 +1033,28 @@
   ],
   "2026-12-16": [
    {
-    "count": 60,
+    "count": 66,
     "path": "/TariqMK/MetaFix",
     "title": "Overview",
-    "uniques": 41
+    "uniques": 45
    },
    {
-    "count": 35,
+    "count": 39,
     "path": "/TariqMK/MetaFix/releases/tag/v2.0.5",
     "title": "/releases/tag/v2.0.5",
-    "uniques": 27
+    "uniques": 29
    },
    {
-    "count": 5,
+    "count": 11,
     "path": "/TariqMK/MetaFix/releases",
     "title": "/releases",
-    "uniques": 4
+    "uniques": 7
    },
    {
-    "count": 3,
+    "count": 6,
     "path": "/TariqMK/MetaFix/blob/main/docs/assets/banner.svg",
     "title": "/blob/main/docs/assets/banner.svg",
-    "uniques": 3
+    "uniques": 6
    },
    {
     "count": 2,
@@ -1058,6 +1066,12 @@
     "count": 1,
     "path": "/TariqMK/MetaFix/blame/main/docs/assets/banner.svg",
     "title": "/blame/main/docs/assets/banner.svg",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/MetaFix/blob/main/README.md",
+    "title": "/blob/main/README.md",
     "uniques": 1
    },
    {
@@ -1076,12 +1090,6 @@
     "count": 1,
     "path": "/TariqMK/MetaFix/tree/main/.github/workflows",
     "title": "/tree/main/.github/workflows",
-    "uniques": 1
-   },
-   {
-    "count": 1,
-    "path": "/TariqMK/MetaFix/tree/main/packaging",
-    "title": "/tree/main/packaging",
     "uniques": 1
    }
   ]
@@ -1260,19 +1268,19 @@
   ],
   "2026-12-16": [
    {
-    "count": 21,
+    "count": 23,
     "referrer": "chatgpt.com",
-    "uniques": 18
+    "uniques": 20
+   },
+   {
+    "count": 4,
+    "referrer": "Google",
+    "uniques": 3
    },
    {
     "count": 3,
     "referrer": "tariqmk.github.io",
     "uniques": 2
-   },
-   {
-    "count": 1,
-    "referrer": "Google",
-    "uniques": 1
    }
   ]
  },
@@ -1500,6 +1508,14 @@
   "2026-12-13": {
    "count": 9,
    "uniques": 4
+  },
+  "2026-12-14": {
+   "count": 2,
+   "uniques": 2
+  },
+  "2026-12-15": {
+   "count": 21,
+   "uniques": 8
   }
  }
 }

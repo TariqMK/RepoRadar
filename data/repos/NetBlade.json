@@ -83,6 +83,14 @@
   "2026-12-13": {
    "count": 0,
    "uniques": 0
+  },
+  "2026-12-14": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-15": {
+   "count": 0,
+   "uniques": 0
   }
  },
  "downloads": {
@@ -595,7 +603,7 @@
    },
    "v1.6.1": {
     "NetBlade-v1.6.1-linux-x64.tar.gz": 2,
-    "NetBlade-v1.6.1-macos-arm64.zip": 3,
+    "NetBlade-v1.6.1-macos-arm64.zip": 5,
     "NetBlade-v1.6.1-windows-x64.exe": 4
    }
   }
@@ -782,7 +790,7 @@
     "count": 18,
     "path": "/TariqMK/NetBlade",
     "title": "Overview",
-    "uniques": 11
+    "uniques": 12
    },
    {
     "count": 3,
@@ -934,7 +942,7 @@
    {
     "count": 7,
     "referrer": "tariqmk.github.io",
-    "uniques": 1
+    "uniques": 2
    }
   ]
  },
@@ -1173,6 +1181,14 @@
   },
   "2026-12-13": {
    "count": 2,
+   "uniques": 1
+  },
+  "2026-12-14": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-15": {
+   "count": 1,
    "uniques": 1
   }
  }
