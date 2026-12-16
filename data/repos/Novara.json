@@ -49,12 +49,12 @@
    "uniques": 0
   },
   "2026-12-14": {
-   "count": 0,
-   "uniques": 0
+   "count": 56,
+   "uniques": 27
   },
   "2026-12-15": {
-   "count": 0,
-   "uniques": 0
+   "count": 67,
+   "uniques": 25
   },
   "2026-12-16": {
    "count": 0,
@@ -120,11 +120,36 @@
  "name": "Novara",
  "paths": {
   "2026-12-15": [],
-  "2026-12-16": []
+  "2026-12-16": [
+   {
+    "count": 3,
+    "path": "/TariqMK/Novara",
+    "title": "Overview",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/Novara/branches",
+    "title": "/branches",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/Novara/releases/tag/v1.1.0",
+    "title": "/releases/tag/v1.1.0",
+    "uniques": 1
+   }
+  ]
  },
  "referrers": {
   "2026-12-15": [],
-  "2026-12-16": []
+  "2026-12-16": [
+   {
+    "count": 2,
+    "referrer": "github.com",
+    "uniques": 1
+   }
+  ]
  },
  "releases": {
   "v1.0.0": {
@@ -229,12 +254,12 @@
    "uniques": 0
   },
   "2026-12-14": {
-   "count": 0,
-   "uniques": 0
+   "count": 3,
+   "uniques": 1
   },
   "2026-12-15": {
-   "count": 0,
-   "uniques": 0
+   "count": 2,
+   "uniques": 1
   },
   "2026-12-16": {
    "count": 0,

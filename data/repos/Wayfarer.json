@@ -83,6 +83,14 @@
   "2026-12-13": {
    "count": 2,
    "uniques": 1
+  },
+  "2026-12-14": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-15": {
+   "count": 2,
+   "uniques": 2
   }
  },
  "downloads": {
@@ -829,10 +837,10 @@
   ],
   "2026-12-16": [
    {
-    "count": 25,
+    "count": 23,
     "path": "/TariqMK/Wayfarer",
     "title": "Overview",
-    "uniques": 14
+    "uniques": 13
    },
    {
     "count": 3,
@@ -993,9 +1001,9 @@
     "uniques": 6
    },
    {
-    "count": 5,
+    "count": 4,
     "referrer": "github.com",
-    "uniques": 4
+    "uniques": 3
    }
   ]
  },
@@ -1199,6 +1207,14 @@
   "2026-12-13": {
    "count": 1,
    "uniques": 1
+  },
+  "2026-12-14": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-15": {
+   "count": 0,
+   "uniques": 0
   }
  }
 }

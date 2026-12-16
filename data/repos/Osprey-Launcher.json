@@ -83,6 +83,14 @@
   "2026-12-13": {
    "count": 2,
    "uniques": 1
+  },
+  "2026-12-14": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-15": {
+   "count": 0,
+   "uniques": 0
   }
  },
  "downloads": {
@@ -354,24 +362,24 @@
     "Osprey-Launcher-v1.0.1-windows-x64.exe": 4
    },
    "v1.0.2": {
-    "Osprey-Launcher-v1.0.2-linux-x64.tar.gz": 3,
-    "Osprey-Launcher-v1.0.2-macos-arm64.zip": 3,
-    "Osprey-Launcher-v1.0.2-windows-x64.exe": 4
+    "Osprey-Launcher-v1.0.2-linux-x64.tar.gz": 4,
+    "Osprey-Launcher-v1.0.2-macos-arm64.zip": 4,
+    "Osprey-Launcher-v1.0.2-windows-x64.exe": 5
    },
    "v1.1.0": {
-    "Osprey-Launcher-v1.1.0-linux-x64.tar.gz": 6,
-    "Osprey-Launcher-v1.1.0-macos-arm64.zip": 11,
-    "Osprey-Launcher-v1.1.0-windows-x64.exe": 19
+    "Osprey-Launcher-v1.1.0-linux-x64.tar.gz": 7,
+    "Osprey-Launcher-v1.1.0-macos-arm64.zip": 12,
+    "Osprey-Launcher-v1.1.0-windows-x64.exe": 20
    },
    "v1.1.1": {
-    "Osprey-Launcher-v1.1.1-linux-x64.tar.gz": 2,
-    "Osprey-Launcher-v1.1.1-macos-arm64.zip": 2,
-    "Osprey-Launcher-v1.1.1-windows-x64.exe": 3
+    "Osprey-Launcher-v1.1.1-linux-x64.tar.gz": 3,
+    "Osprey-Launcher-v1.1.1-macos-arm64.zip": 3,
+    "Osprey-Launcher-v1.1.1-windows-x64.exe": 4
    },
    "v1.1.2": {
-    "Osprey-Launcher-v1.1.2-linux-x64.tar.gz": 2,
-    "Osprey-Launcher-v1.1.2-macos-arm64.zip": 8,
-    "Osprey-Launcher-v1.1.2-windows-x64.exe": 7
+    "Osprey-Launcher-v1.1.2-linux-x64.tar.gz": 3,
+    "Osprey-Launcher-v1.1.2-macos-arm64.zip": 9,
+    "Osprey-Launcher-v1.1.2-windows-x64.exe": 8
    }
   }
  },
@@ -548,10 +556,10 @@
   ],
   "2026-12-16": [
    {
-    "count": 5,
+    "count": 7,
     "path": "/TariqMK/Osprey-Launcher",
     "title": "Overview",
-    "uniques": 5
+    "uniques": 7
    }
   ]
  },
@@ -654,13 +662,13 @@
   ],
   "2026-12-16": [
    {
-    "count": 2,
-    "referrer": "github.com",
-    "uniques": 2
+    "count": 4,
+    "referrer": "tariqmk.github.io",
+    "uniques": 4
    },
    {
     "count": 2,
-    "referrer": "tariqmk.github.io",
+    "referrer": "github.com",
     "uniques": 2
    }
   ]
@@ -869,6 +877,14 @@
    "uniques": 0
   },
   "2026-12-13": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-14": {
+   "count": 2,
+   "uniques": 2
+  },
+  "2026-12-15": {
    "count": 0,
    "uniques": 0
   }

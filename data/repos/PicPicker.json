@@ -83,6 +83,14 @@
   "2026-12-13": {
    "count": 6,
    "uniques": 5
+  },
+  "2026-12-14": {
+   "count": 2,
+   "uniques": 2
+  },
+  "2026-12-15": {
+   "count": 3,
+   "uniques": 3
   }
  },
  "downloads": {
@@ -1064,16 +1072,16 @@
   ],
   "2026-12-16": [
    {
-    "count": 10,
+    "count": 11,
     "path": "/TariqMK/PicPicker",
     "title": "Overview",
-    "uniques": 9
+    "uniques": 10
    },
    {
-    "count": 4,
+    "count": 7,
     "path": "/TariqMK/PicPicker/releases/tag/v3.1.5",
     "title": "/releases/tag/v3.1.5",
-    "uniques": 3
+    "uniques": 4
    },
    {
     "count": 1,
@@ -1083,8 +1091,8 @@
    },
    {
     "count": 1,
-    "path": "/TariqMK/PicPicker/blob/main/docs/development.md",
-    "title": "/blob/main/docs/development.md",
+    "path": "/TariqMK/PicPicker/blob/main/docs/architecture.md",
+    "title": "/blob/main/docs/architecture.md",
     "uniques": 1
    },
    {
@@ -1221,13 +1229,13 @@
   "2026-12-16": [
    {
     "count": 6,
-    "referrer": "github.com",
+    "referrer": "tariqmk.github.io",
     "uniques": 5
    },
    {
-    "count": 4,
-    "referrer": "tariqmk.github.io",
-    "uniques": 3
+    "count": 5,
+    "referrer": "github.com",
+    "uniques": 4
    }
   ]
  },
@@ -1473,6 +1481,14 @@
   "2026-12-13": {
    "count": 0,
    "uniques": 0
+  },
+  "2026-12-14": {
+   "count": 4,
+   "uniques": 3
+  },
+  "2026-12-15": {
+   "count": 4,
+   "uniques": 2
   }
  }
 }

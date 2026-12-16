@@ -83,6 +83,14 @@
   "2026-12-13": {
    "count": 4,
    "uniques": 2
+  },
+  "2026-12-14": {
+   "count": 2,
+   "uniques": 2
+  },
+  "2026-12-15": {
+   "count": 3,
+   "uniques": 2
   }
  },
  "downloads": {
@@ -1253,10 +1261,16 @@
   ],
   "2026-12-16": [
    {
-    "count": 5,
+    "count": 6,
     "path": "/TariqMK/Klippings",
     "title": "Overview",
-    "uniques": 5
+    "uniques": 6
+   },
+   {
+    "count": 2,
+    "path": "/TariqMK/Klippings/releases/tag/v2.5.7",
+    "title": "/releases/tag/v2.5.7",
+    "uniques": 2
    },
    {
     "count": 1,
@@ -1268,12 +1282,6 @@
     "count": 1,
     "path": "/TariqMK/Klippings/commits/main/README.md",
     "title": "/commits/main/README.md",
-    "uniques": 1
-   },
-   {
-    "count": 1,
-    "path": "/TariqMK/Klippings/releases/tag/v2.5.7",
-    "title": "/releases/tag/v2.5.7",
     "uniques": 1
    }
   ]
@@ -1397,9 +1405,9 @@
   ],
   "2026-12-16": [
    {
-    "count": 3,
+    "count": 5,
     "referrer": "tariqmk.github.io",
-    "uniques": 2
+    "uniques": 3
    },
    {
     "count": 1,
@@ -1686,6 +1694,14 @@
   "2026-12-13": {
    "count": 0,
    "uniques": 0
+  },
+  "2026-12-14": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-15": {
+   "count": 2,
+   "uniques": 1
   }
  }
 }

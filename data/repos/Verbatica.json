@@ -83,6 +83,14 @@
   "2026-12-13": {
    "count": 2,
    "uniques": 2
+  },
+  "2026-12-14": {
+   "count": 3,
+   "uniques": 3
+  },
+  "2026-12-15": {
+   "count": 2,
+   "uniques": 2
   }
  },
  "downloads": {
@@ -547,10 +555,10 @@
   ],
   "2026-12-16": [
    {
-    "count": 13,
+    "count": 10,
     "path": "/TariqMK/Verbatica",
     "title": "Overview",
-    "uniques": 10
+    "uniques": 9
    },
    {
     "count": 1,
@@ -562,6 +570,12 @@
     "count": 1,
     "path": "/TariqMK/Verbatica/releases",
     "title": "/releases",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/Verbatica/releases/tag/v2.0.4",
+    "title": "/releases/tag/v2.0.4",
     "uniques": 1
    }
   ]
@@ -675,14 +689,14 @@
   ],
   "2026-12-16": [
    {
-    "count": 10,
+    "count": 7,
     "referrer": "tariqmk.github.io",
     "uniques": 7
    },
    {
     "count": 3,
     "referrer": "github.com",
-    "uniques": 3
+    "uniques": 2
    },
    {
     "count": 1,
@@ -897,6 +911,14 @@
   "2026-12-13": {
    "count": 1,
    "uniques": 1
+  },
+  "2026-12-14": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-15": {
+   "count": 3,
+   "uniques": 2
   }
  }
 }
