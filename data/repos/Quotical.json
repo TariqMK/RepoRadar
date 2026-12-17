@@ -91,6 +91,10 @@
   "2026-12-15": {
    "count": 1,
    "uniques": 1
+  },
+  "2026-12-16": {
+   "count": 1,
+   "uniques": 1
   }
  },
  "downloads": {
@@ -706,7 +710,7 @@
    "v1.7.0": {
     "Quotical-v1.7.0-linux-x64.tar.gz": 1,
     "Quotical-v1.7.0-macos-arm64.zip": 2,
-    "Quotical-v1.7.0-windows-x64.exe": 4
+    "Quotical-v1.7.0-windows-x64.exe": 5
    }
   }
  },
@@ -1085,12 +1089,12 @@
   "2026-12-17": [
    {
     "count": 3,
-    "referrer": "tariqmk.github.io",
+    "referrer": "github.com",
     "uniques": 3
    },
    {
     "count": 2,
-    "referrer": "github.com",
+    "referrer": "tariqmk.github.io",
     "uniques": 2
    },
    {
@@ -1359,6 +1363,10 @@
   "2026-12-15": {
    "count": 0,
    "uniques": 0
+  },
+  "2026-12-16": {
+   "count": 1,
+   "uniques": 1
   }
  }
 }

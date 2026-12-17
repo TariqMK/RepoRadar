@@ -91,6 +91,10 @@
   "2026-12-15": {
    "count": 0,
    "uniques": 0
+  },
+  "2026-12-16": {
+   "count": 0,
+   "uniques": 0
   }
  },
  "downloads": {
@@ -811,14 +815,14 @@
   "2026-12-17": [
    {
     "count": 3,
-    "path": "/TariqMK/Minium",
-    "title": "Overview",
-    "uniques": 2
-   },
-   {
-    "count": 2,
     "path": "/TariqMK/Minium/releases/tag/v2.0.3",
     "title": "/releases/tag/v2.0.3",
+    "uniques": 3
+   },
+   {
+    "count": 3,
+    "path": "/TariqMK/Minium",
+    "title": "Overview",
     "uniques": 2
    },
    {
@@ -948,9 +952,9 @@
   ],
   "2026-12-17": [
    {
-    "count": 3,
+    "count": 4,
     "referrer": "tariqmk.github.io",
-    "uniques": 3
+    "uniques": 4
    }
   ]
  },
@@ -1177,6 +1181,10 @@
   "2026-12-15": {
    "count": 0,
    "uniques": 0
+  },
+  "2026-12-16": {
+   "count": 1,
+   "uniques": 1
   }
  }
 }

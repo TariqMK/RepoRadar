@@ -91,6 +91,10 @@
   "2026-12-15": {
    "count": 2,
    "uniques": 2
+  },
+  "2026-12-16": {
+   "count": 5,
+   "uniques": 4
   }
  },
  "downloads": {
@@ -613,10 +617,10 @@
   ],
   "2026-12-17": [
    {
-    "count": 10,
+    "count": 9,
     "path": "/TariqMK/Verbatica",
     "title": "Overview",
-    "uniques": 9
+    "uniques": 8
    },
    {
     "count": 1,
@@ -764,9 +768,9 @@
   ],
   "2026-12-17": [
    {
-    "count": 7,
+    "count": 6,
     "referrer": "tariqmk.github.io",
-    "uniques": 7
+    "uniques": 6
    },
    {
     "count": 3,
@@ -1003,6 +1007,10 @@
   "2026-12-15": {
    "count": 3,
    "uniques": 2
+  },
+  "2026-12-16": {
+   "count": 0,
+   "uniques": 0
   }
  }
 }

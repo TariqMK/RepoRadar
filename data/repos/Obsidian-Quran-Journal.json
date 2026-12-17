@@ -91,6 +91,10 @@
   "2026-12-15": {
    "count": 1,
    "uniques": 1
+  },
+  "2026-12-16": {
+   "count": 1,
+   "uniques": 1
   }
  },
  "downloads": {
@@ -603,16 +607,22 @@
   ],
   "2026-12-17": [
    {
-    "count": 22,
+    "count": 23,
     "path": "/TariqMK/Obsidian-Quran-Journal",
     "title": "Overview",
-    "uniques": 17
+    "uniques": 16
    },
    {
-    "count": 9,
+    "count": 12,
     "path": "/TariqMK/Obsidian-Quran-Journal/tree/main/Markdown Files",
     "title": "/tree/main/Markdown Files",
-    "uniques": 7
+    "uniques": 8
+   },
+   {
+    "count": 3,
+    "path": "/TariqMK/Obsidian-Quran-Journal/blob/main/Markdown Files/001 - Al-Faatiha.md",
+    "title": "/blob/main/Markdown Files/001 - Al-Faatiha.md",
+    "uniques": 3
    },
    {
     "count": 3,
@@ -621,15 +631,21 @@
     "uniques": 1
    },
    {
-    "count": 2,
-    "path": "/TariqMK/Obsidian-Quran-Journal/blob/main/Markdown Files/001 - Al-Faatiha.md",
-    "title": "/blob/main/Markdown Files/001 - Al-Faatiha.md",
-    "uniques": 2
+    "count": 3,
+    "path": "/TariqMK/Obsidian-Quran-Journal/tree/main",
+    "title": "/tree/main",
+    "uniques": 1
    },
    {
     "count": 1,
     "path": "/TariqMK/Obsidian-Quran-Journal/blob/d5329b79a187d620379b350a9a161a039da4bf13/Markdown Files/001 - Al-Faatiha.md",
     "title": "/blob/d5329b79a187d620379b350a9a161a039da4bf13/Markdown Files/001 - Al-Faatiha.md",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/Obsidian-Quran-Journal/blob/main/Markdown Files/028 - Al-Qasas.md",
+    "title": "/blob/main/Markdown Files/028 - Al-Qasas.md",
     "uniques": 1
    },
    {
@@ -648,18 +664,6 @@
     "count": 1,
     "path": "/TariqMK/Obsidian-Quran-Journal/blob/main/Markdown Files/114 - An-Naas.md",
     "title": "/blob/main/Markdown Files/114 - An-Naas.md",
-    "uniques": 1
-   },
-   {
-    "count": 1,
-    "path": "/TariqMK/Obsidian-Quran-Journal/blob/main/README.md",
-    "title": "/blob/main/README.md",
-    "uniques": 1
-   },
-   {
-    "count": 1,
-    "path": "/TariqMK/Obsidian-Quran-Journal/commit/d5329b79a187d620379b350a9a161a039da4bf13",
-    "title": "/commit/d5329b79a187d620379b350a9a161a039da4bf13",
     "uniques": 1
    }
   ]
@@ -830,9 +834,9 @@
   ],
   "2026-12-17": [
    {
-    "count": 17,
+    "count": 19,
     "referrer": "Google",
-    "uniques": 13
+    "uniques": 14
    },
    {
     "count": 1,
@@ -1034,6 +1038,10 @@
   "2026-12-15": {
    "count": 2,
    "uniques": 1
+  },
+  "2026-12-16": {
+   "count": 11,
+   "uniques": 2
   }
  }
 }
