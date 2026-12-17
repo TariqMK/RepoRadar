@@ -91,6 +91,10 @@
   "2026-12-15": {
    "count": 3,
    "uniques": 3
+  },
+  "2026-12-16": {
+   "count": 4,
+   "uniques": 3
   }
  },
  "downloads": {
@@ -710,7 +714,7 @@
    },
    "v3.1.5": {
     "PicPicker-v3.1.5-linux-x64.tar.gz": 3,
-    "PicPicker-v3.1.5-macos-arm64.zip": 15,
+    "PicPicker-v3.1.5-macos-arm64.zip": 16,
     "PicPicker-v3.1.5-windows-x64.zip": 10
    }
   }
@@ -1172,13 +1176,13 @@
   ],
   "2026-12-17": [
    {
-    "count": 11,
+    "count": 10,
     "path": "/TariqMK/PicPicker",
     "title": "Overview",
-    "uniques": 10
+    "uniques": 9
    },
    {
-    "count": 7,
+    "count": 8,
     "path": "/TariqMK/PicPicker/releases/tag/v3.1.5",
     "title": "/releases/tag/v3.1.5",
     "uniques": 4
@@ -1340,7 +1344,7 @@
   ],
   "2026-12-17": [
    {
-    "count": 6,
+    "count": 5,
     "referrer": "tariqmk.github.io",
     "uniques": 5
    },
@@ -1609,6 +1613,10 @@
   },
   "2026-12-15": {
    "count": 4,
+   "uniques": 2
+  },
+  "2026-12-16": {
+   "count": 3,
    "uniques": 2
   }
  }
