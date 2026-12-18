@@ -59,6 +59,10 @@
   "2026-12-16": {
    "count": 28,
    "uniques": 16
+  },
+  "2026-12-17": {
+   "count": 1,
+   "uniques": 1
   }
  },
  "downloads": {
@@ -102,6 +106,33 @@
    }
   },
   "2026-12-17": {
+   "v1.0.0": {
+    "Novara-v1.0.0-linux-x64.tar.gz": 2,
+    "Novara-v1.0.0-macos-arm64.zip": 2,
+    "Novara-v1.0.0-windows-x64.exe": 3
+   },
+   "v1.1.0": {
+    "Novara-v1.1.0-linux-x64.tar.gz": 1,
+    "Novara-v1.1.0-macos-arm64.zip": 2,
+    "Novara-v1.1.0-windows-x64.exe": 5
+   },
+   "v1.2.0": {
+    "Novara-v1.2.0-linux-x64.tar.gz": 2,
+    "Novara-v1.2.0-macos-arm64.zip": 2,
+    "Novara-v1.2.0-windows-x64.exe": 3
+   },
+   "v1.3.0": {
+    "Novara-v1.3.0-linux-x64.tar.gz": 2,
+    "Novara-v1.3.0-macos-arm64.zip": 2,
+    "Novara-v1.3.0-windows-x64.exe": 3
+   },
+   "v1.4.0": {
+    "Novara-v1.4.0-linux-x64.tar.gz": 2,
+    "Novara-v1.4.0-macos-arm64.zip": 2,
+    "Novara-v1.4.0-windows-x64.exe": 3
+   }
+  },
+  "2026-12-18": {
    "v1.0.0": {
     "Novara-v1.0.0-linux-x64.tar.gz": 2,
     "Novara-v1.0.0-macos-arm64.zip": 2,
@@ -186,6 +217,26 @@
     "title": "/releases/tag/v1.1.0",
     "uniques": 1
    }
+  ],
+  "2026-12-18": [
+   {
+    "count": 3,
+    "path": "/TariqMK/Novara",
+    "title": "Overview",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/Novara/branches",
+    "title": "/branches",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/Novara/releases/tag/v1.1.0",
+    "title": "/releases/tag/v1.1.0",
+    "uniques": 1
+   }
   ]
  },
  "referrers": {
@@ -198,6 +249,13 @@
    }
   ],
   "2026-12-17": [
+   {
+    "count": 2,
+    "referrer": "github.com",
+    "uniques": 1
+   }
+  ],
+  "2026-12-18": [
    {
     "count": 2,
     "referrer": "github.com",
@@ -265,6 +323,15 @@
    "size_kb": 4623,
    "stars": 0,
    "watchers": 0
+  },
+  "2026-12-18": {
+   "forks": 0,
+   "language": "TypeScript",
+   "open_issues": 0,
+   "pushed_at": "2026-12-15T18:15:42Z",
+   "size_kb": 4623,
+   "stars": 0,
+   "watchers": 0
   }
  },
  "views": {
@@ -325,6 +392,10 @@
    "uniques": 1
   },
   "2026-12-16": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-17": {
    "count": 0,
    "uniques": 0
   }
