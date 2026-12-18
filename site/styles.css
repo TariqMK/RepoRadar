@@ -515,6 +515,9 @@ h2 { margin: 0; font-size: 15px; line-height: 20px; font-weight: 500; }
 @media (max-width: 380px) {
   .range button { padding: 0 8px; }
 }
+@media (max-width: 350px) {
+  .brand span { display: none; } /* Leaves room for the date range. The link keeps its aria-label */
+}
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }

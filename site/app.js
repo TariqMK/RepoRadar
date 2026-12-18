@@ -5,8 +5,8 @@
   "use strict";
 
   // ---------- Constants ----------
-  const RANGES = { "7d": 7, "30d": 30, "90d": 90, all: null };
-  const RANGE_NAMES = { "7d": "Last 7 days", "30d": "Last 30 days", "90d": "Last 90 days", all: "All time" };
+  const RANGES = { "1d": 1, "7d": 7, "30d": 30, "90d": 90, all: null };
+  const RANGE_NAMES = { "1d": "Latest full day", "7d": "Last 7 days", "30d": "Last 30 days", "90d": "Last 90 days", all: "All time" };
   const METRICS = {
     views: { label: "Views", uniques: "Daily visitors", rank: "Most viewed" },
     clones: { label: "Clones", uniques: "Daily cloners", rank: "Most cloned" },
@@ -14,6 +14,7 @@
   };
   const OWN_REFERRERS = new Set(["github.com"]);
   const RELEASES_SHOWN = 8;
+  const TRAFFIC_LAG_DAYS = 3; // GitHub can publish a day's traffic this late
 
   const css = getComputedStyle(document.documentElement);
   const C = {
@@ -139,10 +140,26 @@
   }
 
   // ---------- Period maths ----------
+  // The day shown by the 1d range: the newest finished day that has traffic in any repo. GitHub reports
+  // zeros until it publishes a day, so newer all-zero days are skipped, but only as far back as that delay.
+  function latestFullDay() {
+    const full = state.partialDay ? addDays(state.partialDay, -1) : state.latest;
+    if (full < state.earliest) return state.latest;
+    for (let i = 0; i < TRAFFIC_LAG_DAYS; i++) {
+      const d = addDays(full, -i);
+      if (state.repos.some((r) => r.views?.[d]?.count || r.clones?.[d]?.count)) return d;
+    }
+    return full;
+  }
+
+  // trendStart is where charts and sparklines begin. One day cannot draw a line, so 1d shows the week up to it.
   function period() {
     const n = RANGES[state.range];
-    const end = state.latest;
-    if (n == null) return { start: state.earliest, end, days: daysBetween(state.earliest, end) + 1, prev: null, clamped: false };
+    const end = n === 1 ? latestFullDay() : state.latest;
+    if (n == null) {
+      const start = state.earliest;
+      return { start, trendStart: start, end, days: daysBetween(start, end) + 1, prev: null, clamped: false };
+    }
     const wantStart = addDays(end, -(n - 1));
     const start = wantStart < state.earliest ? state.earliest : wantStart;
     const prevStart = addDays(wantStart, -n);
@@ -150,7 +167,9 @@
     const cmpEnd = state.partialDay === end && n > 1 ? addDays(end, -1) : end;
     const len = daysBetween(wantStart, cmpEnd);
     const prev = prevStart >= state.earliest ? { start: prevStart, end: addDays(prevStart, len), cmpEnd } : null;
-    return { start, end, days: n, prev, clamped: start !== wantStart };
+    const week = addDays(end, -6);
+    const trendStart = n > 1 ? start : week < state.earliest ? state.earliest : week;
+    return { start, trendStart, end, days: n, prev, clamped: start !== wantStart };
   }
 
   function sumTraffic(repo, metric, field, a, b) {
@@ -228,7 +247,7 @@
       downloads: downloadsAt(repo, p.end) ?? 0,
       downloadsGained: gained(downloadsAt, repo, p),
       downloadsInPeriod: sum(dailyCounts([repo], "downloads", eachDay(p.start, p.end))),
-      spark: eachDay(p.start, p.end).map((d) => (v[d] ? v[d].count : 0)),
+      spark: eachDay(p.trendStart, p.end).map((d) => (v[d] ? v[d].count : 0)),
     };
   }
 
@@ -300,6 +319,7 @@
   }
 
   function spanText(p) {
+    if (p.days === 1) return weekdayDate(p.end);
     let s = `${shortDate(p.start)} – ${shortDate(p.end)}`;
     if (p.clamped) s += ` · ${daysBetween(p.start, p.end) + 1} days of history so far`;
     return s;
@@ -342,7 +362,7 @@
 
     const rows = [repoRow(repo, p)];
     renderStats($("#repo-stats"), p, rows, [repo]);
-    const days = eachDay(p.start, p.end);
+    const days = eachDay(p.trendStart, p.end);
     trafficChart({
       key: "repo",
       canvas: "#repo-chart",
@@ -361,7 +381,7 @@
   // ---------- Stat cards ----------
   function changeText(cur, prevVal, p) {
     if (!p.prev) return `<span>No earlier data to compare</span>`;
-    const label = `vs previous ${p.days} days`;
+    const label = p.days === 1 ? "vs the day before" : `vs previous ${p.days} days`;
     if (prevVal === 0 && cur === 0) return `<b class="flat">No change</b> ${label}`;
     if (prevVal === 0) return `<b class="up">Up from 0</b> ${label}`;
     const pct = Math.round(((cur - prevVal) / prevVal) * 100);
@@ -376,7 +396,7 @@
     const g = sum(known.map((r) => r[key]));
     const cls = g > 0 ? "up" : g < 0 ? "down" : "flat";
     const sign = g > 0 ? "+" : g < 0 ? "−" : "";
-    return `<b class="${cls}">${sign}${fmt(Math.abs(g))}</b> in ${RANGES[state.range] ? `${p.days} days` : "all time"}`;
+    return `<b class="${cls}">${sign}${fmt(Math.abs(g))}</b> ${p.days === 1 ? "that day" : RANGES[state.range] ? `in ${p.days} days` : "in all time"}`;
   }
 
   function renderStats(el, p, rows, repos) {
@@ -590,7 +610,7 @@
   }
 
   function trafficChart({ key, canvas, title, legend, repos, p, markers }) {
-    const days = eachDay(p.start, p.end);
+    const days = eachDay(p.trendStart, p.end);
     const m = state.metric;
     const meta = METRICS[m];
     const count = dailyCounts(repos, m, days);
@@ -598,7 +618,7 @@
     const partialIdx = state.partialDay ? days.indexOf(state.partialDay) : -1;
     const dashPartial = (ctx) => (partialIdx > 0 && ctx.p1DataIndex === partialIdx ? [4, 4] : undefined);
 
-    $(title).textContent = `${meta.label} per day`;
+    $(title).textContent = `${meta.label} per day${p.days === 1 ? `, week to ${shortDate(p.end)}` : ""}`;
     $(legend).innerHTML =
       `<li style="color:${C.accent}"><i></i><span style="color:${C.text2}">${meta.label}</span></li>` +
       (uniq ? `<li style="color:${C.text3}"><i></i><span>${meta.uniques}</span></li>` : "") +
@@ -638,7 +658,7 @@
         })
       );
     }
-    let aria = `${meta.label} per day, ${shortDate(p.start)} to ${shortDate(p.end)}. Total ${fmt(sum(count))}.`;
+    let aria = `${meta.label} per day, ${shortDate(p.trendStart)} to ${shortDate(p.end)}. Total ${fmt(sum(count))}.`;
     if (markers.length) aria += ` Releases: ${markers.map((x) => x.tag).join(", ")}.`;
     $(canvas).setAttribute("aria-label", aria);
     upsertChart(key, canvas, { labels: days, datasets }, baseOptions({ topPad: markers.length ? 24 : 4 }), markers);
@@ -767,7 +787,7 @@
     const all = repo.referrers || {};
     const endKey = latestKey(all, p.end);
     const dates = Object.keys(all)
-      .filter((d) => d >= p.start && d <= p.end)
+      .filter((d) => d >= p.trendStart && d <= p.end)
       .sort();
     const latest = endKey ? all[endKey] : [];
     const names = new Set(latest.map((r) => r.referrer));
@@ -807,7 +827,7 @@
     const nowStars = starsAt(repo, p.end);
     const g = gained(starsAt, repo, p);
     $("#stars-meta").textContent = nowStars == null ? "" : `${fmt(nowStars)} now${g ? ` · ${g > 0 ? "+" : "−"}${fmt(Math.abs(g))} in this period` : ""}`;
-    const start = first && first > p.start ? first : p.start;
+    const start = first && first > p.trendStart ? first : p.trendStart;
     const days = first ? eachDay(start, p.end) : [];
     if (days.length < 2) {
       box.hidden = true;

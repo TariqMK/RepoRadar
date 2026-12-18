@@ -31,7 +31,7 @@ The dashboard shows the saved history on one page:
 - A daily chart of views, clones or downloads. Point at a day to see its numbers
 - The most viewed, most cloned or most downloaded repos, ranked. The list follows the chart
 - A table of all repos with a small chart of views per day. Select a column heading to sort by it
-- A date range of 7 days, 30 days, 90 days or all time
+- A date range of 1 day (the latest full day with data), 7 days, 30 days, 90 days or all time
 - The date the history starts, marked **Logged since**
 
 It works on a phone, a tablet and a desktop screen.
