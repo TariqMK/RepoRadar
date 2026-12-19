@@ -99,6 +99,10 @@
   "2026-12-17": {
    "count": 1,
    "uniques": 1
+  },
+  "2026-12-18": {
+   "count": 0,
+   "uniques": 0
   }
  },
  "downloads": {
@@ -343,6 +347,28 @@
     "Decklet-v1.0.3-macos-arm64.zip": 1,
     "Decklet-v1.0.3-windows-x64.exe": 1
    }
+  },
+  "2026-12-19": {
+   "v1.0.0": {
+    "Decklet-v1.0.0-linux-x64.tar.gz": 1,
+    "Decklet-v1.0.0-macos-arm64.zip": 1,
+    "Decklet-v1.0.0-windows-x64.exe": 3
+   },
+   "v1.0.1": {
+    "Decklet-v1.0.1-linux-x64.tar.gz": 1,
+    "Decklet-v1.0.1-macos-arm64.zip": 1,
+    "Decklet-v1.0.1-windows-x64.exe": 2
+   },
+   "v1.0.2": {
+    "Decklet-v1.0.2-linux-x64.tar.gz": 2,
+    "Decklet-v1.0.2-macos-arm64.zip": 2,
+    "Decklet-v1.0.2-windows-x64.exe": 4
+   },
+   "v1.0.3": {
+    "Decklet-v1.0.3-linux-x64.tar.gz": 1,
+    "Decklet-v1.0.3-macos-arm64.zip": 1,
+    "Decklet-v1.0.3-windows-x64.exe": 1
+   }
   }
  },
  "first_seen": "2026-12-08",
@@ -484,6 +510,14 @@
     "title": "Overview",
     "uniques": 2
    }
+  ],
+  "2026-12-19": [
+   {
+    "count": 1,
+    "path": "/TariqMK/Decklet",
+    "title": "Overview",
+    "uniques": 1
+   }
   ]
  },
  "referrers": {
@@ -592,6 +626,13 @@
     "count": 2,
     "referrer": "github.com",
     "uniques": 2
+   }
+  ],
+  "2026-12-19": [
+   {
+    "count": 1,
+    "referrer": "github.com",
+    "uniques": 1
    }
   ]
  },
@@ -721,6 +762,15 @@
    "size_kb": 5232,
    "stars": 0,
    "watchers": 0
+  },
+  "2026-12-19": {
+   "forks": 0,
+   "language": "Python",
+   "open_issues": 0,
+   "pushed_at": "2026-11-28T16:11:33Z",
+   "size_kb": 5232,
+   "stars": 0,
+   "watchers": 0
   }
  },
  "views": {
@@ -821,6 +871,10 @@
    "uniques": 0
   },
   "2026-12-17": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-18": {
    "count": 0,
    "uniques": 0
   }
