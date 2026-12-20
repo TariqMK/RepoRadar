@@ -103,6 +103,10 @@
   "2026-12-18": {
    "count": 1,
    "uniques": 1
+  },
+  "2026-12-19": {
+   "count": 3,
+   "uniques": 3
   }
  },
  "downloads": {
@@ -285,6 +289,21 @@
     "JDeck-Server-v2.0.0-macos-arm64.zip": 1,
     "JDeck-Server-v2.0.0-windows-x64.exe": 2
    }
+  },
+  "2026-12-20": {
+   "v1.0.0": {
+    "JDeck-v1.0.0-linux-x64.tar.gz": 1,
+    "JDeck-v1.0.0-macos-arm64.zip": 1,
+    "JDeck-v1.0.0-windows-x64.exe": 2
+   },
+   "v2.0.0": {
+    "JDeck-Desktop-v2.0.0-linux-x64.tar.gz": 1,
+    "JDeck-Desktop-v2.0.0-macos-arm64.zip": 1,
+    "JDeck-Desktop-v2.0.0-windows-x64.exe": 4,
+    "JDeck-Server-v2.0.0-linux-x64.tar.gz": 1,
+    "JDeck-Server-v2.0.0-macos-arm64.zip": 1,
+    "JDeck-Server-v2.0.0-windows-x64.exe": 2
+   }
   }
  },
  "first_seen": "2026-12-08",
@@ -358,6 +377,20 @@
     "title": "/pulls",
     "uniques": 1
    }
+  ],
+  "2026-12-20": [
+   {
+    "count": 2,
+    "path": "/TariqMK/JDeck",
+    "title": "Overview",
+    "uniques": 2
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/JDeck/pulls",
+    "title": "/pulls",
+    "uniques": 1
+   }
   ]
  },
  "referrers": {
@@ -400,6 +433,18 @@
    {
     "count": 1,
     "referrer": "github.com",
+    "uniques": 1
+   }
+  ],
+  "2026-12-20": [
+   {
+    "count": 1,
+    "referrer": "github.com",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "referrer": "yandex.ru",
     "uniques": 1
    }
   ]
@@ -527,6 +572,15 @@
    "size_kb": 1369,
    "stars": 0,
    "watchers": 0
+  },
+  "2026-12-20": {
+   "forks": 0,
+   "language": "Python",
+   "open_issues": 0,
+   "pushed_at": "2026-11-23T21:43:42Z",
+   "size_kb": 1369,
+   "stars": 0,
+   "watchers": 0
   }
  },
  "views": {
@@ -631,6 +685,10 @@
    "uniques": 0
   },
   "2026-12-18": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-19": {
    "count": 1,
    "uniques": 1
   }
