@@ -25,8 +25,8 @@ New repos are added automatically. Forks, archived repos and private repos are s
 
 The dashboard shows the saved history on one page:
 
-- Totals for views, daily visitors, clones, stars and downloads, with the change against the previous period
-- Views that came from links on other sites, such as search engines. This is the most reliable sign of other people
+- Views, daily visitors, clones, new stars and downloads for the selected date range, with the change against the previous period of the same length. Select **All** to see the total stars and downloads
+- Views that came from links on other sites, such as search engines. This is the most reliable sign of other people. GitHub gives this as a 14-day total only, so it does not follow the date range
 - A short guide, **How to read these numbers**, that says what each figure counts
 - A daily chart of views, clones or downloads. Point at a day to see its numbers
 - The most viewed, most cloned or most downloaded repos, ranked. The list follows the chart
@@ -40,7 +40,7 @@ It works on a phone, a tablet and a desktop screen.
 
 Select a repo in the table or in the ranked list to open its page. The page shows:
 
-- The same totals, for that repo only
+- The same figures, for that repo only
 - Views, clones or downloads per day, with a dashed line on each day a release was published. Use it to see if a release caused a spike
 - Downloads for each release, newest first. Point at a release to see the count for each file
 - The sites that send visitors, with a small chart of how each one changes over time
@@ -53,7 +53,7 @@ Select **All repos** to go back. The address of the page includes the repo and t
 > GitHub gives only a running total of downloads. RepoRadar compares daily snapshots to get the downloads per day, so this chart starts on the second day of tracking.
 
 > [!NOTE]
-> GitHub counts your own page views, and most clones come from automated tools. Use **From other sites** to see visits from other people.
+> GitHub counts your own page views, and most clones come from automated tools. Use **From other sites, 14 days** to see visits from other people.
 
 ### Alerts when views jump
 

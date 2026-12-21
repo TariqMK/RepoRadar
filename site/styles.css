@@ -389,8 +389,8 @@ h2 { margin: 0; font-size: 15px; line-height: 20px; font-weight: 500; }
 .back svg { width: 16px; height: 16px; }
 .back:hover { color: var(--text); }
 .sub-links { display: block; margin-top: 4px; color: var(--text-3); font-size: 13px; }
-.sub-links a { color: var(--text-2); text-decoration: none; border-bottom: 1px solid var(--line-strong); }
-.sub-links a:hover { color: var(--accent); border-color: rgba(110, 168, 254, 0.5); }
+.sub a { color: var(--text-2); text-decoration: none; border-bottom: 1px solid var(--line-strong); }
+.sub a:hover { color: var(--accent); border-color: rgba(110, 168, 254, 0.5); }
 
 .grid-even { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .chart-box.small { flex: 0 0 auto; min-height: 0; height: 240px; }

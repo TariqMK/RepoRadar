@@ -47,6 +47,7 @@
   const $ = (sel) => document.querySelector(sel);
   const nf = new Intl.NumberFormat("en-GB");
   const fmt = (n) => (n == null ? "–" : nf.format(n));
+  const signed = (n) => (n < 0 ? "−" : "") + fmt(Math.abs(n));
   const sum = (arr) => arr.reduce((a, b) => a + b, 0);
 
   // ---------- Dates (ISO yyyy-mm-dd, UTC) ----------
@@ -234,6 +235,24 @@
     return now - base;
   }
 
+  // First day with a star and download snapshot in any of these repos.
+  function trackedFrom(repos) {
+    return repos.reduce((first, r) => Object.keys(r.stats || {}).reduce((a, d) => (!a || d < a ? d : a), first), null);
+  }
+
+  // Stars gained from day a to day b. A repo first tracked after day a counts from its first snapshot.
+  function starsIn(repos, a, b) {
+    return sum(
+      repos.map((r) => {
+        const now = starsAt(r, b);
+        if (now == null) return 0;
+        return now - (starsAt(r, addDays(a, -1)) ?? r.stats[trackedFrom([r])].stars);
+      })
+    );
+  }
+
+  const downloadsIn = (repos, a, b) => sum(dailyCounts(repos, "downloads", eachDay(a, b)));
+
   function repoRow(repo, p) {
     const v = repo.views || {};
     return {
@@ -337,7 +356,10 @@
     const rows = state.repos.map((r) => repoRow(r, p));
     const count = state.repos.length;
     $("#title").textContent = RANGE_NAMES[state.range];
-    $("#subtitle").textContent = `${count} public ${count === 1 ? "repo" : "repos"} by ${state.index.user} · ${spanText(p)}`;
+    const user = state.index.user;
+    $("#subtitle").innerHTML =
+      `${count} public ${count === 1 ? "repo" : "repos"} by ` +
+      `<a href="https://github.com/${encodeURIComponent(user)}">${esc(user)}</a> · ${esc(spanText(p))}`;
     renderStamp();
     document.title = `RepoRadar · ${RANGE_NAMES[state.range]}`;
     renderStats($("#stats"), p, rows, state.repos);
@@ -383,20 +405,17 @@
     if (!p.prev) return `<span>No earlier data to compare</span>`;
     const label = p.days === 1 ? "vs the day before" : `vs previous ${p.days} days`;
     if (prevVal === 0 && cur === 0) return `<b class="flat">No change</b> ${label}`;
+    // A percentage means nothing when stars were lost in either period
+    if (prevVal < 0 || cur < 0) {
+      const dir = cur > prevVal ? "up" : cur < prevVal ? "down" : "flat";
+      const word = { up: "Up from", down: "Down from", flat: "Same as" }[dir];
+      return `<b class="${dir}">${word} ${signed(prevVal)}</b> ${label}`;
+    }
     if (prevVal === 0) return `<b class="up">Up from 0</b> ${label}`;
     const pct = Math.round(((cur - prevVal) / prevVal) * 100);
     const cls = pct > 0 ? "up" : pct < 0 ? "down" : "flat";
     const sign = pct > 0 ? "+" : pct < 0 ? "−" : "";
     return `<b class="${cls}">${sign}${Math.abs(pct)}%</b> ${label}`;
-  }
-
-  function gainedText(rows, key, p) {
-    const known = rows.filter((r) => r[key] != null);
-    if (!known.length) return `<span>Tracked from ${longDate(state.index.data_since)}</span>`;
-    const g = sum(known.map((r) => r[key]));
-    const cls = g > 0 ? "up" : g < 0 ? "down" : "flat";
-    const sign = g > 0 ? "+" : g < 0 ? "−" : "";
-    return `<b class="${cls}">${sign}${fmt(Math.abs(g))}</b> ${p.days === 1 ? "that day" : RANGES[state.range] ? `in ${p.days} days` : "in all time"}`;
   }
 
   function renderStats(el, p, rows, repos) {
@@ -407,19 +426,29 @@
         ? changeText(sumAll(metric, field, p.start, p.prev.cmpEnd), sumAll(metric, field, p.prev.start, p.prev.end), p)
         : changeText(0, 0, p);
 
+    // Stars and downloads come from daily snapshots, which start later than the traffic history.
+    // For all time the cards show the full totals, including what came before tracking.
+    const allTime = RANGES[state.range] == null;
+    const tracked = trackedFrom(repos);
+    const compareGain = (fn) => {
+      if (!tracked || tracked >= p.start) return `<span>Tracked from ${longDate(tracked || state.index.data_since)}</span>`;
+      if (!p.prev || tracked >= p.prev.start) return changeText(0, 0, { ...p, prev: null });
+      return changeText(fn(repos, p.start, p.prev.cmpEnd), fn(repos, p.prev.start, p.prev.end), p);
+    };
+
     const cards = [
       { label: "Views", value: total("views"), change: compare("views", "count"), lead: true },
       { label: "Daily visitors", value: total("uniques"), change: compare("views", "uniques") },
       { label: "Clones", value: total("clones"), change: compare("clones", "count") },
-      { label: "Stars", value: total("stars"), change: gainedText(rows, "starsGained", p) },
-      { label: "Downloads", value: total("downloads"), change: gainedText(rows, "downloadsGained", p) },
+      { label: allTime ? "Stars" : "New stars", value: allTime ? total("stars") : starsIn(repos, p.start, p.end), change: compareGain(starsIn) },
+      { label: "Downloads", value: total(allTime ? "downloads" : "downloadsInPeriod"), change: compareGain(downloadsIn) },
       referredCard(p, repos),
     ];
     el.innerHTML = cards
       .map(
         (c) => `<div class="stat${c.lead ? " lead" : ""}"${c.title ? ` title="${esc(c.title)}"` : ""}>
           <span class="stat-label">${c.label}</span>
-          <span class="stat-value">${fmt(c.value)}</span>
+          <span class="stat-value">${c.value == null ? fmt(null) : signed(c.value)}</span>
           <span class="stat-change">${c.change}</span>
         </div>`
       )
@@ -427,7 +456,7 @@
   }
 
   // Views that arrived from a link on another site. GitHub only gives a 14-day total (top 10 sites per repo),
-  // so this card always covers the 14 days up to the end of the period, whatever range is selected.
+  // so a shorter range cannot be worked out. The card always covers the 14 days up to the end of the period, and its label says so.
   function referredCard(p, repos) {
     let referred = 0;
     let have = false;
@@ -441,10 +470,10 @@
     const views14 = sum(repos.map((r) => sumTraffic(r, "views", "count", from, p.end)));
     const share = views14 ? Math.round((referred / views14) * 100) : 0;
     return {
-      label: "From other sites",
+      label: "From other sites, 14 days",
       value: have ? referred : null,
-      change: have ? `<b class="flat">${share}%</b> of views in the last 14 days` : `<span>No referrer data yet</span>`,
-      title: "Views that came from a link on another site, such as a search engine or your project pages. Visits from github.com are not counted.",
+      change: have ? `<b class="flat">${share}%</b> of views in those 14 days` : `<span>No referrer data yet</span>`,
+      title: "Views that came from a link on another site, such as a search engine or your project pages. Visits from github.com are not counted. GitHub gives this as a 14-day total only, so it does not follow the date range.",
     };
   }
 
