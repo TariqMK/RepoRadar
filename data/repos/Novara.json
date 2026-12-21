@@ -71,6 +71,10 @@
   "2026-12-19": {
    "count": 1,
    "uniques": 1
+  },
+  "2026-12-20": {
+   "count": 0,
+   "uniques": 0
   }
  },
  "downloads": {
@@ -220,6 +224,43 @@
     "Novara-v1.4.0-macos-arm64.zip": 2,
     "Novara-v1.4.0-windows-x64.exe": 3
    }
+  },
+  "2026-12-21": {
+   "v1.0.0": {
+    "Novara-v1.0.0-linux-x64.tar.gz": 2,
+    "Novara-v1.0.0-macos-arm64.zip": 2,
+    "Novara-v1.0.0-windows-x64.exe": 3
+   },
+   "v1.1.0": {
+    "Novara-v1.1.0-linux-x64.tar.gz": 1,
+    "Novara-v1.1.0-macos-arm64.zip": 2,
+    "Novara-v1.1.0-windows-x64.exe": 5
+   },
+   "v1.2.0": {
+    "Novara-v1.2.0-linux-x64.tar.gz": 2,
+    "Novara-v1.2.0-macos-arm64.zip": 2,
+    "Novara-v1.2.0-windows-x64.exe": 3
+   },
+   "v1.3.0": {
+    "Novara-v1.3.0-linux-x64.tar.gz": 2,
+    "Novara-v1.3.0-macos-arm64.zip": 2,
+    "Novara-v1.3.0-windows-x64.exe": 3
+   },
+   "v1.4.0": {
+    "Novara-v1.4.0-linux-x64.tar.gz": 2,
+    "Novara-v1.4.0-macos-arm64.zip": 2,
+    "Novara-v1.4.0-windows-x64.exe": 3
+   },
+   "v1.4.1": {
+    "Novara-v1.4.1-linux-x64.tar.gz": 2,
+    "Novara-v1.4.1-macos-arm64.zip": 2,
+    "Novara-v1.4.1-windows-x64.exe": 2
+   },
+   "v1.4.2": {
+    "Novara-v1.4.2-linux-x64.tar.gz": 1,
+    "Novara-v1.4.2-macos-arm64.zip": 1,
+    "Novara-v1.4.2-windows-x64.exe": 1
+   }
   }
  },
  "first_seen": "2026-12-15",
@@ -339,6 +380,26 @@
     "title": "/releases/tag/v1.1.0",
     "uniques": 1
    }
+  ],
+  "2026-12-21": [
+   {
+    "count": 3,
+    "path": "/TariqMK/Novara",
+    "title": "Overview",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/Novara/branches",
+    "title": "/branches",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/Novara/releases/tag/v1.1.0",
+    "title": "/releases/tag/v1.1.0",
+    "uniques": 1
+   }
   ]
  },
  "referrers": {
@@ -377,6 +438,13 @@
     "referrer": "github.com",
     "uniques": 1
    }
+  ],
+  "2026-12-21": [
+   {
+    "count": 2,
+    "referrer": "github.com",
+    "uniques": 1
+   }
   ]
  },
  "releases": {
@@ -409,6 +477,18 @@
    "name": "Novara v1.4.0",
    "prerelease": false,
    "published_at": "2026-12-15T18:15:49Z"
+  },
+  "v1.4.1": {
+   "html_url": "https://github.com/TariqMK/Novara/releases/tag/v1.4.1",
+   "name": "Novara v1.4.1",
+   "prerelease": false,
+   "published_at": "2026-12-21T14:15:18Z"
+  },
+  "v1.4.2": {
+   "html_url": "https://github.com/TariqMK/Novara/releases/tag/v1.4.2",
+   "name": "Novara v1.4.2",
+   "prerelease": false,
+   "published_at": "2026-12-21T14:55:07Z"
   }
  },
  "schema": 1,
@@ -464,6 +544,15 @@
    "open_issues": 0,
    "pushed_at": "2026-12-15T18:15:42Z",
    "size_kb": 4623,
+   "stars": 0,
+   "watchers": 0
+  },
+  "2026-12-21": {
+   "forks": 0,
+   "language": "TypeScript",
+   "open_issues": 0,
+   "pushed_at": "2026-12-21T14:55:02Z",
+   "size_kb": 5815,
    "stars": 0,
    "watchers": 0
   }
@@ -538,6 +627,10 @@
    "uniques": 0
   },
   "2026-12-19": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-20": {
    "count": 0,
    "uniques": 0
   }
