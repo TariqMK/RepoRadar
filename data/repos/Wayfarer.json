@@ -111,6 +111,10 @@
   "2026-12-20": {
    "count": 0,
    "uniques": 0
+  },
+  "2026-12-21": {
+   "count": 17,
+   "uniques": 9
   }
  },
  "downloads": {
@@ -1281,10 +1285,10 @@
   ],
   "2026-12-22": [
    {
-    "count": 17,
+    "count": 16,
     "path": "/TariqMK/Wayfarer",
     "title": "Overview",
-    "uniques": 13
+    "uniques": 12
    },
    {
     "count": 2,
@@ -1775,6 +1779,10 @@
   "2026-12-20": {
    "count": 2,
    "uniques": 2
+  },
+  "2026-12-21": {
+   "count": 0,
+   "uniques": 0
   }
  }
 }

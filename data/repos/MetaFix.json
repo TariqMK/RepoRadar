@@ -111,6 +111,10 @@
   "2026-12-20": {
    "count": 3,
    "uniques": 3
+  },
+  "2026-12-21": {
+   "count": 20,
+   "uniques": 11
   }
  },
  "downloads": {
@@ -824,9 +828,9 @@
     "MetaFix-v2.0.5-windows-x64.zip": 76
    },
    "v2.0.6": {
-    "MetaFix-v2.0.6-linux-x64.tar.gz": 2,
+    "MetaFix-v2.0.6-linux-x64.tar.gz": 3,
     "MetaFix-v2.0.6-macos-arm64.zip": 2,
-    "MetaFix-v2.0.6-windows-x64.zip": 4
+    "MetaFix-v2.0.6-windows-x64.zip": 6
    }
   }
  },
@@ -1717,16 +1721,16 @@
   ],
   "2026-12-22": [
    {
-    "count": 55,
+    "count": 60,
     "path": "/TariqMK/MetaFix",
     "title": "Overview",
-    "uniques": 37
+    "uniques": 41
    },
    {
-    "count": 31,
+    "count": 32,
     "path": "/TariqMK/MetaFix/releases/tag/v2.0.5",
     "title": "/releases/tag/v2.0.5",
-    "uniques": 22
+    "uniques": 23
    },
    {
     "count": 10,
@@ -1766,14 +1770,14 @@
    },
    {
     "count": 1,
-    "path": "/TariqMK/MetaFix/tree/main",
-    "title": "/tree/main",
+    "path": "/TariqMK/MetaFix/releases/tag/v2.0.6",
+    "title": "/releases/tag/v2.0.6",
     "uniques": 1
    },
    {
     "count": 1,
-    "path": "/TariqMK/MetaFix/tree/main/scripts",
-    "title": "/tree/main/scripts",
+    "path": "/TariqMK/MetaFix/tree/main",
+    "title": "/tree/main",
     "uniques": 1
    }
   ]
@@ -2054,9 +2058,9 @@
   ],
   "2026-12-22": [
    {
-    "count": 20,
+    "count": 19,
     "referrer": "chatgpt.com",
-    "uniques": 18
+    "uniques": 17
    },
    {
     "count": 4,
@@ -2382,6 +2386,10 @@
   "2026-12-20": {
    "count": 2,
    "uniques": 2
+  },
+  "2026-12-21": {
+   "count": 9,
+   "uniques": 6
   }
  }
 }

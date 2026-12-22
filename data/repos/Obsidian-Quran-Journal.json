@@ -111,6 +111,10 @@
   "2026-12-20": {
    "count": 3,
    "uniques": 2
+  },
+  "2026-12-21": {
+   "count": 0,
+   "uniques": 0
   }
  },
  "downloads": {
@@ -958,22 +962,22 @@
   ],
   "2026-12-22": [
    {
-    "count": 26,
+    "count": 24,
     "path": "/TariqMK/Obsidian-Quran-Journal",
     "title": "Overview",
-    "uniques": 19
+    "uniques": 18
    },
    {
-    "count": 16,
+    "count": 15,
     "path": "/TariqMK/Obsidian-Quran-Journal/tree/main/Markdown Files",
     "title": "/tree/main/Markdown Files",
-    "uniques": 11
+    "uniques": 10
    },
    {
-    "count": 6,
+    "count": 7,
     "path": "/TariqMK/Obsidian-Quran-Journal/blob/main/Markdown Files/001 - Al-Faatiha.md",
     "title": "/blob/main/Markdown Files/001 - Al-Faatiha.md",
-    "uniques": 5
+    "uniques": 6
    },
    {
     "count": 4,
@@ -1001,20 +1005,20 @@
    },
    {
     "count": 2,
+    "path": "/TariqMK/Obsidian-Quran-Journal/releases/tag/v1.0.0",
+    "title": "/releases/tag/v1.0.0",
+    "uniques": 2
+   },
+   {
+    "count": 2,
     "path": "/TariqMK/Obsidian-Quran-Journal/blob/main/Markdown Files/087 - Al-A'laa.md",
     "title": "/blob/main/Markdown Files/087 - Al-A'laa.md",
     "uniques": 1
    },
    {
-    "count": 1,
-    "path": "/TariqMK/Obsidian-Quran-Journal/blob/d5329b79a187d620379b350a9a161a039da4bf13/Markdown Files/001 - Al-Faatiha.md",
-    "title": "/blob/d5329b79a187d620379b350a9a161a039da4bf13/Markdown Files/001 - Al-Faatiha.md",
-    "uniques": 1
-   },
-   {
-    "count": 1,
-    "path": "/TariqMK/Obsidian-Quran-Journal/blob/main/Markdown Files",
-    "title": "/blob/main/Markdown Files",
+    "count": 2,
+    "path": "/TariqMK/Obsidian-Quran-Journal/compare/v1.0.0...main",
+    "title": "/compare/v1.0.0...main",
     "uniques": 1
    }
   ]
@@ -1225,9 +1229,14 @@
   ],
   "2026-12-22": [
    {
-    "count": 24,
+    "count": 22,
     "referrer": "Google",
-    "uniques": 19
+    "uniques": 17
+   },
+   {
+    "count": 1,
+    "referrer": "github.com",
+    "uniques": 1
    }
   ]
  },
@@ -1489,6 +1498,10 @@
   "2026-12-20": {
    "count": 5,
    "uniques": 2
+  },
+  "2026-12-21": {
+   "count": 6,
+   "uniques": 3
   }
  }
 }
