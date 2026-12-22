@@ -566,6 +566,43 @@
     "Verbatica-v2.0.5-macos-arm64.zip": 2,
     "Verbatica-v2.0.5-windows-x64.exe": 0
    }
+  },
+  "2026-12-22": {
+   "v1.0.0": {
+    "Audio-Transcriber-v1.0.0-linux-x64.tar.gz": 2,
+    "Audio-Transcriber-v1.0.0-macos-arm64.zip": 2,
+    "Audio-Transcriber-v1.0.0-windows-x64.exe": 2
+   },
+   "v2.0.0": {
+    "Verbatica-v2.0.0-linux-x64.tar.gz": 1,
+    "Verbatica-v2.0.0-macos-arm64.zip": 1,
+    "Verbatica-v2.0.0-windows-x64.exe": 3
+   },
+   "v2.0.1": {
+    "Verbatica-v2.0.1-linux-x64.tar.gz": 1,
+    "Verbatica-v2.0.1-macos-arm64.zip": 1,
+    "Verbatica-v2.0.1-windows-x64.exe": 1
+   },
+   "v2.0.2": {
+    "Verbatica-v2.0.2-linux-x64.tar.gz": 1,
+    "Verbatica-v2.0.2-macos-arm64.zip": 11,
+    "Verbatica-v2.0.2-windows-x64.exe": 15
+   },
+   "v2.0.3": {
+    "Verbatica-v2.0.3-linux-x64.tar.gz": 1,
+    "Verbatica-v2.0.3-macos-arm64.zip": 4,
+    "Verbatica-v2.0.3-windows-x64.exe": 7
+   },
+   "v2.0.4": {
+    "Verbatica-v2.0.4-linux-x64.tar.gz": 2,
+    "Verbatica-v2.0.4-macos-arm64.zip": 2,
+    "Verbatica-v2.0.4-windows-x64.exe": 9
+   },
+   "v2.0.5": {
+    "Verbatica-v2.0.5-linux-x64.tar.gz": 1,
+    "Verbatica-v2.0.5-macos-arm64.zip": 2,
+    "Verbatica-v2.0.5-windows-x64.exe": 1
+   }
   }
  },
  "first_seen": "2026-12-08",
@@ -881,6 +918,26 @@
     "title": "/releases/tag/v2.0.4",
     "uniques": 1
    }
+  ],
+  "2026-12-22": [
+   {
+    "count": 6,
+    "path": "/TariqMK/Verbatica",
+    "title": "Overview",
+    "uniques": 6
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/Verbatica/releases",
+    "title": "/releases",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/Verbatica/releases/tag/v2.0.4",
+    "title": "/releases/tag/v2.0.4",
+    "uniques": 1
+   }
   ]
  },
  "referrers": {
@@ -1091,6 +1148,23 @@
     "referrer": "github.com",
     "uniques": 1
    }
+  ],
+  "2026-12-22": [
+   {
+    "count": 3,
+    "referrer": "tariqmk.github.io",
+    "uniques": 3
+   },
+   {
+    "count": 1,
+    "referrer": "Google",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "referrer": "github.com",
+    "uniques": 1
+   }
   ]
  },
  "releases": {
@@ -1262,6 +1336,15 @@
    "open_issues": 0,
    "pushed_at": "2026-12-21T14:53:11Z",
    "size_kb": 1852,
+   "stars": 10,
+   "watchers": 0
+  },
+  "2026-12-22": {
+   "forks": 0,
+   "language": "Python",
+   "open_issues": 0,
+   "pushed_at": "2026-12-21T14:53:11Z",
+   "size_kb": 1869,
    "stars": 10,
    "watchers": 0
   }
