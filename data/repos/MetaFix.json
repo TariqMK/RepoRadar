@@ -886,7 +886,7 @@
    "v2.0.6": {
     "MetaFix-v2.0.6-linux-x64.tar.gz": 3,
     "MetaFix-v2.0.6-macos-arm64.zip": 2,
-    "MetaFix-v2.0.6-windows-x64.zip": 7
+    "MetaFix-v2.0.6-windows-x64.zip": 11
    }
   }
  },
@@ -2419,7 +2419,7 @@
    "open_issues": 0,
    "pushed_at": "2026-12-21T15:05:09Z",
    "size_kb": 6244,
-   "stars": 12,
+   "stars": 13,
    "watchers": 0
   }
  },
