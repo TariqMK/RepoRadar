@@ -69,7 +69,12 @@
    "v1.0.0": {
     "SnapBelt-v1.0.0-linux-x64.tar.gz": 1,
     "SnapBelt-v1.0.0-macos-arm64.zip": 2,
-    "SnapBelt-v1.0.0-windows-x64.exe": 2
+    "SnapBelt-v1.0.0-windows-x64.exe": 3
+   },
+   "v2.0.0": {
+    "SnapBelt-v2.0.0-linux-x64.tar.gz": 1,
+    "SnapBelt-v2.0.0-macos-arm64.zip": 2,
+    "SnapBelt-v2.0.0-windows-x64.exe": 3
    }
   }
  },
@@ -122,6 +127,12 @@
    "name": "SnapBelt v1.0.0",
    "prerelease": false,
    "published_at": "2026-12-23T03:31:26Z"
+  },
+  "v2.0.0": {
+   "html_url": "https://github.com/TariqMK/SnapBelt/releases/tag/v2.0.0",
+   "name": "SnapBelt v2.0.0",
+   "prerelease": false,
+   "published_at": "2026-12-24T21:38:34Z"
   }
  },
  "schema": 1,
@@ -139,8 +150,8 @@
    "forks": 0,
    "language": "Python",
    "open_issues": 0,
-   "pushed_at": "2026-12-24T01:28:20Z",
-   "size_kb": 6371,
+   "pushed_at": "2026-12-24T22:44:39Z",
+   "size_kb": 11515,
    "stars": 0,
    "watchers": 0
   }
