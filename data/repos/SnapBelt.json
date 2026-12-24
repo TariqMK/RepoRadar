@@ -53,8 +53,8 @@
    "uniques": 0
   },
   "2026-12-23": {
-   "count": 0,
-   "uniques": 0
+   "count": 69,
+   "uniques": 31
   }
  },
  "downloads": {
@@ -63,6 +63,13 @@
     "SnapBelt-v1.0.0-linux-x64.tar.gz": 1,
     "SnapBelt-v1.0.0-macos-arm64.zip": 2,
     "SnapBelt-v1.0.0-windows-x64.exe": 1
+   }
+  },
+  "2026-12-24": {
+   "v1.0.0": {
+    "SnapBelt-v1.0.0-linux-x64.tar.gz": 1,
+    "SnapBelt-v1.0.0-macos-arm64.zip": 2,
+    "SnapBelt-v1.0.0-windows-x64.exe": 2
    }
   }
  },
@@ -83,10 +90,31 @@
  },
  "name": "SnapBelt",
  "paths": {
-  "2026-12-23": []
+  "2026-12-23": [],
+  "2026-12-24": [
+   {
+    "count": 2,
+    "path": "/TariqMK/SnapBelt/releases",
+    "title": "/releases",
+    "uniques": 2
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/SnapBelt",
+    "title": "Overview",
+    "uniques": 1
+   }
+  ]
  },
  "referrers": {
-  "2026-12-23": []
+  "2026-12-23": [],
+  "2026-12-24": [
+   {
+    "count": 2,
+    "referrer": "tariqmk.github.io",
+    "uniques": 2
+   }
+  ]
  },
  "releases": {
   "v1.0.0": {
@@ -104,6 +132,15 @@
    "open_issues": 0,
    "pushed_at": "2026-12-23T03:31:15Z",
    "size_kb": 6366,
+   "stars": 0,
+   "watchers": 0
+  },
+  "2026-12-24": {
+   "forks": 0,
+   "language": "Python",
+   "open_issues": 0,
+   "pushed_at": "2026-12-24T01:28:20Z",
+   "size_kb": 6371,
    "stars": 0,
    "watchers": 0
   }
@@ -162,8 +199,8 @@
    "uniques": 0
   },
   "2026-12-23": {
-   "count": 0,
-   "uniques": 0
+   "count": 3,
+   "uniques": 3
   }
  }
 }
