@@ -55,6 +55,10 @@
   "2026-12-23": {
    "count": 69,
    "uniques": 31
+  },
+  "2026-12-24": {
+   "count": 45,
+   "uniques": 17
   }
  },
  "downloads": {
@@ -75,6 +79,28 @@
     "SnapBelt-v2.0.0-linux-x64.tar.gz": 1,
     "SnapBelt-v2.0.0-macos-arm64.zip": 2,
     "SnapBelt-v2.0.0-windows-x64.exe": 3
+   }
+  },
+  "2026-12-25": {
+   "v1.0.0": {
+    "SnapBelt-v1.0.0-linux-x64.tar.gz": 1,
+    "SnapBelt-v1.0.0-macos-arm64.zip": 2,
+    "SnapBelt-v1.0.0-windows-x64.exe": 3
+   },
+   "v2.0.0": {
+    "SnapBelt-v2.0.0-linux-x64.tar.gz": 1,
+    "SnapBelt-v2.0.0-macos-arm64.zip": 2,
+    "SnapBelt-v2.0.0-windows-x64.exe": 3
+   },
+   "v2.0.1": {
+    "SnapBelt-v2.0.1-linux-x64.tar.gz": 1,
+    "SnapBelt-v2.0.1-macos-arm64.zip": 2,
+    "SnapBelt-v2.0.1-windows-x64.exe": 3
+   },
+   "v2.0.2": {
+    "SnapBelt-v2.0.2-linux-x64.tar.gz": 1,
+    "SnapBelt-v2.0.2-macos-arm64.zip": 2,
+    "SnapBelt-v2.0.2-windows-x64.exe": 2
    }
   }
  },
@@ -109,11 +135,32 @@
     "title": "Overview",
     "uniques": 1
    }
+  ],
+  "2026-12-25": [
+   {
+    "count": 2,
+    "path": "/TariqMK/SnapBelt/releases",
+    "title": "/releases",
+    "uniques": 2
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/SnapBelt",
+    "title": "Overview",
+    "uniques": 1
+   }
   ]
  },
  "referrers": {
   "2026-12-23": [],
   "2026-12-24": [
+   {
+    "count": 2,
+    "referrer": "tariqmk.github.io",
+    "uniques": 2
+   }
+  ],
+  "2026-12-25": [
    {
     "count": 2,
     "referrer": "tariqmk.github.io",
@@ -133,6 +180,18 @@
    "name": "SnapBelt v2.0.0",
    "prerelease": false,
    "published_at": "2026-12-24T21:38:34Z"
+  },
+  "v2.0.1": {
+   "html_url": "https://github.com/TariqMK/SnapBelt/releases/tag/v2.0.1",
+   "name": "SnapBelt v2.0.1",
+   "prerelease": false,
+   "published_at": "2026-12-24T22:58:15Z"
+  },
+  "v2.0.2": {
+   "html_url": "https://github.com/TariqMK/SnapBelt/releases/tag/v2.0.2",
+   "name": "SnapBelt v2.0.2",
+   "prerelease": false,
+   "published_at": "2026-12-25T00:54:54Z"
   }
  },
  "schema": 1,
@@ -152,6 +211,15 @@
    "open_issues": 0,
    "pushed_at": "2026-12-24T22:44:39Z",
    "size_kb": 11515,
+   "stars": 0,
+   "watchers": 0
+  },
+  "2026-12-25": {
+   "forks": 0,
+   "language": "Python",
+   "open_issues": 0,
+   "pushed_at": "2026-12-25T00:54:27Z",
+   "size_kb": 21733,
    "stars": 0,
    "watchers": 0
   }
@@ -212,6 +280,10 @@
   "2026-12-23": {
    "count": 3,
    "uniques": 3
+  },
+  "2026-12-24": {
+   "count": 0,
+   "uniques": 0
   }
  }
 }

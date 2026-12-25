@@ -119,6 +119,10 @@
   "2026-12-23": {
    "count": 27,
    "uniques": 12
+  },
+  "2026-12-24": {
+   "count": 2,
+   "uniques": 1
   }
  },
  "downloads": {
@@ -455,6 +459,43 @@
     "GPX-Z-v1.1.2-macos-arm64.zip": 2,
     "GPX-Z-v1.1.2-windows-x64.exe": 2
    }
+  },
+  "2026-12-25": {
+   "v0.1.0": {
+    "GPX-Z-v0.1.0-linux-x64.tar.gz": 2,
+    "GPX-Z-v0.1.0-macos-arm64.zip": 2,
+    "GPX-Z-v0.1.0-windows-x64.exe": 3
+   },
+   "v1.0.0": {
+    "GPX-Z-v1.0.0-linux-x64.tar.gz": 1,
+    "GPX-Z-v1.0.0-macos-arm64.zip": 1,
+    "GPX-Z-v1.0.0-windows-x64.exe": 2
+   },
+   "v1.0.1": {
+    "GPX-Z-v1.0.1-linux-x64.tar.gz": 1,
+    "GPX-Z-v1.0.1-macos-arm64.zip": 1,
+    "GPX-Z-v1.0.1-windows-x64.exe": 2
+   },
+   "v1.0.2": {
+    "GPX-Z-v1.0.2-linux-x64.tar.gz": 1,
+    "GPX-Z-v1.0.2-macos-arm64.zip": 1,
+    "GPX-Z-v1.0.2-windows-x64.exe": 2
+   },
+   "v1.1.0": {
+    "GPX-Z-v1.1.0-linux-x64.tar.gz": 1,
+    "GPX-Z-v1.1.0-macos-arm64.zip": 1,
+    "GPX-Z-v1.1.0-windows-x64.exe": 2
+   },
+   "v1.1.1": {
+    "GPX-Z-v1.1.1-linux-x64.tar.gz": 2,
+    "GPX-Z-v1.1.1-macos-arm64.zip": 3,
+    "GPX-Z-v1.1.1-windows-x64.exe": 3
+   },
+   "v1.1.2": {
+    "GPX-Z-v1.1.2-linux-x64.tar.gz": 2,
+    "GPX-Z-v1.1.2-macos-arm64.zip": 2,
+    "GPX-Z-v1.1.2-windows-x64.exe": 2
+   }
   }
  },
  "first_seen": "2026-12-08",
@@ -741,6 +782,26 @@
     "title": "/releases/tag/v1.0.1",
     "uniques": 1
    }
+  ],
+  "2026-12-25": [
+   {
+    "count": 8,
+    "path": "/TariqMK/GPX-Z",
+    "title": "Overview",
+    "uniques": 4
+   },
+   {
+    "count": 3,
+    "path": "/TariqMK/GPX-Z/commits/main",
+    "title": "/commits/main",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/GPX-Z/releases/tag/v1.0.1",
+    "title": "/releases/tag/v1.0.1",
+    "uniques": 1
+   }
   ]
  },
  "referrers": {
@@ -857,6 +918,13 @@
    }
   ],
   "2026-12-24": [
+   {
+    "count": 3,
+    "referrer": "tariqmk.github.io",
+    "uniques": 3
+   }
+  ],
+  "2026-12-25": [
    {
     "count": 3,
     "referrer": "tariqmk.github.io",
@@ -1062,6 +1130,15 @@
    "size_kb": 50567,
    "stars": 0,
    "watchers": 0
+  },
+  "2026-12-25": {
+   "forks": 0,
+   "language": "Rust",
+   "open_issues": 0,
+   "pushed_at": "2026-12-23T00:49:27Z",
+   "size_kb": 50567,
+   "stars": 0,
+   "watchers": 0
   }
  },
  "views": {
@@ -1182,6 +1259,10 @@
    "uniques": 0
   },
   "2026-12-23": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-24": {
    "count": 0,
    "uniques": 0
   }
