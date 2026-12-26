@@ -99,6 +99,10 @@
   "2026-12-24": {
    "count": 29,
    "uniques": 9
+  },
+  "2026-12-25": {
+   "count": 26,
+   "uniques": 12
   }
  },
  "downloads": {
@@ -495,6 +499,48 @@
     "Pagatica-v2.1.0-macos-arm64.zip": 2,
     "Pagatica-v2.1.0-windows-x64.exe": 3
    }
+  },
+  "2026-12-26": {
+   "v1.0.0": {
+    "Pagatica-v1.0.0-linux-x64.tar.gz": 2,
+    "Pagatica-v1.0.0-macos-arm64.zip": 2,
+    "Pagatica-v1.0.0-windows-x64.exe": 2
+   },
+   "v1.0.1": {
+    "Pagatica-v1.0.1-linux-x64.tar.gz": 1,
+    "Pagatica-v1.0.1-macos-arm64.zip": 2,
+    "Pagatica-v1.0.1-windows-x64.exe": 2
+   },
+   "v1.0.2": {
+    "Pagatica-v1.0.2-linux-x64.tar.gz": 1,
+    "Pagatica-v1.0.2-macos-arm64.zip": 1,
+    "Pagatica-v1.0.2-windows-x64.exe": 1
+   },
+   "v2.0.0": {
+    "Pagatica-v2.0.0-linux-x64.tar.gz": 1,
+    "Pagatica-v2.0.0-macos-arm64.zip": 2,
+    "Pagatica-v2.0.0-windows-x64.exe": 3
+   },
+   "v2.0.1": {
+    "Pagatica-v2.0.1-linux-x64.tar.gz": 1,
+    "Pagatica-v2.0.1-macos-arm64.zip": 2,
+    "Pagatica-v2.0.1-windows-x64.exe": 2
+   },
+   "v2.0.2": {
+    "Pagatica-v2.0.2-linux-x64.tar.gz": 2,
+    "Pagatica-v2.0.2-macos-arm64.zip": 1,
+    "Pagatica-v2.0.2-windows-x64.exe": 3
+   },
+   "v2.0.3": {
+    "Pagatica-v2.0.3-linux-x64.tar.gz": 2,
+    "Pagatica-v2.0.3-macos-arm64.zip": 2,
+    "Pagatica-v2.0.3-windows-x64.exe": 2
+   },
+   "v2.1.0": {
+    "Pagatica-v2.1.0-linux-x64.tar.gz": 2,
+    "Pagatica-v2.1.0-macos-arm64.zip": 2,
+    "Pagatica-v2.1.0-windows-x64.exe": 3
+   }
   }
  },
  "first_seen": "2026-12-14",
@@ -715,6 +761,26 @@
     "title": "/releases/tag/v2.0.2",
     "uniques": 2
    }
+  ],
+  "2026-12-26": [
+   {
+    "count": 3,
+    "path": "/TariqMK/Pagatica",
+    "title": "Overview",
+    "uniques": 2
+   },
+   {
+    "count": 2,
+    "path": "/TariqMK/Pagatica/releases/tag/v1.0.1",
+    "title": "/releases/tag/v1.0.1",
+    "uniques": 2
+   },
+   {
+    "count": 2,
+    "path": "/TariqMK/Pagatica/releases/tag/v2.0.2",
+    "title": "/releases/tag/v2.0.2",
+    "uniques": 2
+   }
   ]
  },
  "referrers": {
@@ -829,6 +895,18 @@
    }
   ],
   "2026-12-25": [
+   {
+    "count": 3,
+    "referrer": "github.com",
+    "uniques": 2
+   },
+   {
+    "count": 2,
+    "referrer": "tariqmk.github.io",
+    "uniques": 2
+   }
+  ],
+  "2026-12-26": [
    {
     "count": 3,
     "referrer": "github.com",
@@ -1000,6 +1078,15 @@
    "size_kb": 16265,
    "stars": 0,
    "watchers": 0
+  },
+  "2026-12-26": {
+   "forks": 0,
+   "language": "Python",
+   "open_issues": 0,
+   "pushed_at": "2026-12-25T00:11:50Z",
+   "size_kb": 16265,
+   "stars": 0,
+   "watchers": 0
   }
  },
  "views": {
@@ -1100,6 +1187,10 @@
    "uniques": 0
   },
   "2026-12-24": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-25": {
    "count": 0,
    "uniques": 0
   }

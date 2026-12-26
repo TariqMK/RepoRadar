@@ -127,6 +127,10 @@
   "2026-12-24": {
    "count": 3,
    "uniques": 3
+  },
+  "2026-12-25": {
+   "count": 8,
+   "uniques": 4
   }
  },
  "downloads": {
@@ -1065,6 +1069,68 @@
     "HexDex-v3.0.4-windows-x64.zip": 3,
     "SHA256SUMS.txt": 2
    }
+  },
+  "2026-12-26": {
+   "v1.5.0": {
+    "HexDex.v1.5.0.zip": 1
+   },
+   "v1.6.0": {
+    "HexDex.v1.6.0.zip": 1
+   },
+   "v1.7.0": {
+    "HexDex.v1.7.0.zip": 2
+   },
+   "v1.8.0": {
+    "HexDex.v1.8.0.zip": 12
+   },
+   "v1.8.1": {
+    "HexDex.v.1.8.1.zip": 1
+   },
+   "v1.8.2": {
+    "HexDex.v.1.8.2.zip": 2
+   },
+   "v1.8.6": {
+    "HexDex-v1.8.6-linux-x64.tar.gz": 1,
+    "HexDex-v1.8.6-macos-arm64.zip": 1,
+    "HexDex-v1.8.6-windows-x64.zip": 2,
+    "SHA256SUMS.txt": 1
+   },
+   "v2.0.0": {
+    "HexDex-v2.0.0-linux-x64.tar.gz": 1,
+    "HexDex-v2.0.0-macos-arm64.zip": 1,
+    "HexDex-v2.0.0-windows-x64.zip": 3,
+    "SHA256SUMS.txt": 1
+   },
+   "v3.0.0": {
+    "HexDex-v3.0.0-linux-x64.tar.gz": 2,
+    "HexDex-v3.0.0-macos-arm64.zip": 2,
+    "HexDex-v3.0.0-windows-x64.zip": 4,
+    "SHA256SUMS.txt": 1
+   },
+   "v3.0.1": {
+    "HexDex-v3.0.1-linux-x64.tar.gz": 2,
+    "HexDex-v3.0.1-macos-arm64.zip": 2,
+    "HexDex-v3.0.1-windows-x64.zip": 4,
+    "SHA256SUMS.txt": 2
+   },
+   "v3.0.2": {
+    "HexDex-v3.0.2-linux-x64.tar.gz": 1,
+    "HexDex-v3.0.2-macos-arm64.zip": 1,
+    "HexDex-v3.0.2-windows-x64.zip": 1,
+    "SHA256SUMS.txt": 1
+   },
+   "v3.0.3": {
+    "HexDex-v3.0.3-linux-x64.tar.gz": 2,
+    "HexDex-v3.0.3-macos-arm64.zip": 2,
+    "HexDex-v3.0.3-windows-x64.zip": 2,
+    "SHA256SUMS.txt": 2
+   },
+   "v3.0.4": {
+    "HexDex-v3.0.4-linux-x64.tar.gz": 2,
+    "HexDex-v3.0.4-macos-arm64.zip": 2,
+    "HexDex-v3.0.4-windows-x64.zip": 3,
+    "SHA256SUMS.txt": 2
+   }
   }
  },
  "first_seen": "2026-12-08",
@@ -1446,6 +1512,20 @@
     "title": "Overview",
     "uniques": 1
    }
+  ],
+  "2026-12-26": [
+   {
+    "count": 1,
+    "path": "/TariqMK/HexDex",
+    "title": "Overview",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/HexDex/releases/tag/v3.0.4",
+    "title": "/releases/tag/v3.0.4",
+    "uniques": 1
+   }
   ]
  },
  "referrers": {
@@ -1585,7 +1665,8 @@
   "2026-12-22": [],
   "2026-12-23": [],
   "2026-12-24": [],
-  "2026-12-25": []
+  "2026-12-25": [],
+  "2026-12-26": []
  },
  "releases": {
   "v1.5.0": {
@@ -1830,6 +1911,15 @@
    "size_kb": 4638,
    "stars": 7,
    "watchers": 0
+  },
+  "2026-12-26": {
+   "forks": 0,
+   "language": "Python",
+   "open_issues": 0,
+   "pushed_at": "2026-12-25T00:34:39Z",
+   "size_kb": 4638,
+   "stars": 7,
+   "watchers": 0
   }
  },
  "views": {
@@ -1958,6 +2048,10 @@
    "uniques": 0
   },
   "2026-12-24": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-25": {
    "count": 1,
    "uniques": 1
   }

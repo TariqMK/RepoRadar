@@ -127,6 +127,10 @@
   "2026-12-24": {
    "count": 1,
    "uniques": 1
+  },
+  "2026-12-25": {
+   "count": 0,
+   "uniques": 0
   }
  },
  "downloads": {
@@ -725,6 +729,43 @@
     "Minium-v2.0.4-macos-arm64.zip": 3,
     "Minium-v2.0.4-windows-x64.zip": 1
    }
+  },
+  "2026-12-26": {
+   "v1.1.0": {
+    "AssetManager-v1.1.0-linux-x64.tar.gz": 2,
+    "AssetManager-v1.1.0-macos-arm64.zip": 2,
+    "AssetManager-v1.1.0-windows-x64.zip": 3
+   },
+   "v1.2.2": {
+    "AssetManager-v1.2.2-linux-x64.tar.gz": 2,
+    "AssetManager-v1.2.2-macos-arm64.zip": 2,
+    "AssetManager-v1.2.2-windows-x64.zip": 6
+   },
+   "v2.0.0": {
+    "AssetManager-v2.0.0-linux-x64.tar.gz": 2,
+    "AssetManager-v2.0.0-macos-arm64.zip": 2,
+    "AssetManager-v2.0.0-windows-x64.zip": 3
+   },
+   "v2.0.1": {
+    "AssetManager-v2.0.1-linux-x64.tar.gz": 2,
+    "AssetManager-v2.0.1-macos-arm64.zip": 2,
+    "AssetManager-v2.0.1-windows-x64.zip": 5
+   },
+   "v2.0.2": {
+    "Minium-v2.0.2-linux-x64.tar.gz": 1,
+    "Minium-v2.0.2-macos-arm64.zip": 1,
+    "Minium-v2.0.2-windows-x64.zip": 2
+   },
+   "v2.0.3": {
+    "Minium-v2.0.3-linux-x64.tar.gz": 4,
+    "Minium-v2.0.3-macos-arm64.zip": 7,
+    "Minium-v2.0.3-windows-x64.zip": 10
+   },
+   "v2.0.4": {
+    "Minium-v2.0.4-linux-x64.tar.gz": 1,
+    "Minium-v2.0.4-macos-arm64.zip": 3,
+    "Minium-v2.0.4-windows-x64.zip": 1
+   }
   }
  },
  "first_seen": "2026-12-08",
@@ -1263,6 +1304,20 @@
     "title": "Overview",
     "uniques": 1
    }
+  ],
+  "2026-12-26": [
+   {
+    "count": 3,
+    "path": "/TariqMK/Minium/releases/tag/v2.0.3",
+    "title": "/releases/tag/v2.0.3",
+    "uniques": 3
+   },
+   {
+    "count": 2,
+    "path": "/TariqMK/Minium",
+    "title": "Overview",
+    "uniques": 1
+   }
   ]
  },
  "referrers": {
@@ -1446,6 +1501,18 @@
    }
   ],
   "2026-12-25": [
+   {
+    "count": 3,
+    "referrer": "github.com",
+    "uniques": 2
+   },
+   {
+    "count": 2,
+    "referrer": "tariqmk.github.io",
+    "uniques": 2
+   }
+  ],
+  "2026-12-26": [
    {
     "count": 3,
     "referrer": "github.com",
@@ -1665,6 +1732,15 @@
    "size_kb": 7786,
    "stars": 3,
    "watchers": 0
+  },
+  "2026-12-26": {
+   "forks": 0,
+   "language": "Python",
+   "open_issues": 0,
+   "pushed_at": "2026-12-21T15:16:00Z",
+   "size_kb": 7786,
+   "stars": 3,
+   "watchers": 0
   }
  },
  "views": {
@@ -1793,6 +1869,10 @@
    "uniques": 0
   },
   "2026-12-24": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-25": {
    "count": 0,
    "uniques": 0
   }

@@ -127,6 +127,10 @@
   "2026-12-24": {
    "count": 0,
    "uniques": 0
+  },
+  "2026-12-25": {
+   "count": 1,
+   "uniques": 1
   }
  },
  "downloads": {
@@ -216,6 +220,11 @@
    }
   },
   "2026-12-25": {
+   "v1.0.0": {
+    "Quran_Journal.zip": 70
+   }
+  },
+  "2026-12-26": {
    "v1.0.0": {
     "Quran_Journal.zip": 70
    }
@@ -1234,6 +1243,68 @@
     "title": "/compare/v1.0.0...main",
     "uniques": 1
    }
+  ],
+  "2026-12-26": [
+   {
+    "count": 29,
+    "path": "/TariqMK/Obsidian-Quran-Journal",
+    "title": "Overview",
+    "uniques": 20
+   },
+   {
+    "count": 17,
+    "path": "/TariqMK/Obsidian-Quran-Journal/tree/main/Markdown Files",
+    "title": "/tree/main/Markdown Files",
+    "uniques": 11
+   },
+   {
+    "count": 8,
+    "path": "/TariqMK/Obsidian-Quran-Journal/blob/main/Markdown Files/001 - Al-Faatiha.md",
+    "title": "/blob/main/Markdown Files/001 - Al-Faatiha.md",
+    "uniques": 7
+   },
+   {
+    "count": 6,
+    "path": "/TariqMK/Obsidian-Quran-Journal/tree/main",
+    "title": "/tree/main",
+    "uniques": 4
+   },
+   {
+    "count": 3,
+    "path": "/TariqMK/Obsidian-Quran-Journal/blob/main/Markdown Files/036 - Yaseen.md",
+    "title": "/blob/main/Markdown Files/036 - Yaseen.md",
+    "uniques": 2
+   },
+   {
+    "count": 3,
+    "path": "/TariqMK/Obsidian-Quran-Journal/blob/main/Markdown Files/002 - Al-Baqara.md",
+    "title": "/blob/main/Markdown Files/002 - Al-Baqara.md",
+    "uniques": 1
+   },
+   {
+    "count": 2,
+    "path": "/TariqMK/Obsidian-Quran-Journal/blob/main/README.md",
+    "title": "/blob/main/README.md",
+    "uniques": 2
+   },
+   {
+    "count": 2,
+    "path": "/TariqMK/Obsidian-Quran-Journal/releases/tag/v1.0.0",
+    "title": "/releases/tag/v1.0.0",
+    "uniques": 2
+   },
+   {
+    "count": 2,
+    "path": "/TariqMK/Obsidian-Quran-Journal/blob/main/Markdown Files/087 - Al-A'laa.md",
+    "title": "/blob/main/Markdown Files/087 - Al-A'laa.md",
+    "uniques": 1
+   },
+   {
+    "count": 2,
+    "path": "/TariqMK/Obsidian-Quran-Journal/compare/v1.0.0...main",
+    "title": "/compare/v1.0.0...main",
+    "uniques": 1
+   }
   ]
  },
  "referrers": {
@@ -1487,6 +1558,18 @@
     "referrer": "github.com",
     "uniques": 1
    }
+  ],
+  "2026-12-26": [
+   {
+    "count": 23,
+    "referrer": "Google",
+    "uniques": 17
+   },
+   {
+    "count": 1,
+    "referrer": "github.com",
+    "uniques": 1
+   }
   ]
  },
  "releases": {
@@ -1660,6 +1743,15 @@
    "size_kb": 1111,
    "stars": 6,
    "watchers": 0
+  },
+  "2026-12-26": {
+   "forks": 1,
+   "language": null,
+   "open_issues": 0,
+   "pushed_at": "2026-03-23T15:45:52Z",
+   "size_kb": 1111,
+   "stars": 6,
+   "watchers": 0
   }
  },
  "views": {
@@ -1788,6 +1880,10 @@
    "uniques": 1
   },
   "2026-12-24": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-25": {
    "count": 1,
    "uniques": 1
   }
