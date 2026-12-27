@@ -131,6 +131,10 @@
   "2026-12-25": {
    "count": 1,
    "uniques": 1
+  },
+  "2026-12-26": {
+   "count": 2,
+   "uniques": 2
   }
  },
  "downloads": {
@@ -481,6 +485,28 @@
     "Alterix-v1.1.2-macos-arm64.zip": 2,
     "Alterix-v1.1.2-windows-x64.exe": 2
    }
+  },
+  "2026-12-27": {
+   "v1.0.0": {
+    "Alterix-v1.0.0-linux-x64.AppImage": 1,
+    "Alterix-v1.0.0-macos-arm64.zip": 1,
+    "Alterix-v1.0.0-windows-x64.exe": 2
+   },
+   "v1.1.0": {
+    "Alterix-v1.1.0-linux-x64.AppImage": 1,
+    "Alterix-v1.1.0-macos-arm64.zip": 1,
+    "Alterix-v1.1.0-windows-x64.exe": 1
+   },
+   "v1.1.1": {
+    "Alterix-v1.1.1-linux-x64.AppImage": 1,
+    "Alterix-v1.1.1-macos-arm64.zip": 3,
+    "Alterix-v1.1.1-windows-x64.exe": 4
+   },
+   "v1.1.2": {
+    "Alterix-v1.1.2-linux-x64.AppImage": 2,
+    "Alterix-v1.1.2-macos-arm64.zip": 2,
+    "Alterix-v1.1.2-windows-x64.exe": 2
+   }
   }
  },
  "first_seen": "2026-12-08",
@@ -799,6 +825,20 @@
     "title": "/releases/tag/v1.1.2",
     "uniques": 1
    }
+  ],
+  "2026-12-27": [
+   {
+    "count": 2,
+    "path": "/TariqMK/Alterix",
+    "title": "Overview",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/Alterix/releases/tag/v1.1.2",
+    "title": "/releases/tag/v1.1.2",
+    "uniques": 1
+   }
   ]
  },
  "referrers": {
@@ -857,6 +897,13 @@
   "2026-12-24": [],
   "2026-12-25": [],
   "2026-12-26": [
+   {
+    "count": 1,
+    "referrer": "github.com",
+    "uniques": 1
+   }
+  ],
+  "2026-12-27": [
    {
     "count": 1,
     "referrer": "github.com",
@@ -1062,6 +1109,15 @@
    "size_kb": 10904,
    "stars": 0,
    "watchers": 0
+  },
+  "2026-12-27": {
+   "forks": 0,
+   "language": "Rust",
+   "open_issues": 0,
+   "pushed_at": "2026-12-21T15:12:10Z",
+   "size_kb": 10904,
+   "stars": 0,
+   "watchers": 0
   }
  },
  "views": {
@@ -1196,6 +1252,10 @@
   "2026-12-25": {
    "count": 2,
    "uniques": 1
+  },
+  "2026-12-26": {
+   "count": 0,
+   "uniques": 0
   }
  }
 }
