@@ -246,6 +246,11 @@
    "v1.0.0": {
     "Quran_Journal.zip": 70
    }
+  },
+  "2026-12-29": {
+   "v1.0.0": {
+    "Quran_Journal.zip": 70
+   }
   }
  },
  "first_seen": "2026-12-08",
@@ -1447,6 +1452,68 @@
     "title": "/blob/main/Markdown Files",
     "uniques": 1
    }
+  ],
+  "2026-12-29": [
+   {
+    "count": 23,
+    "path": "/TariqMK/Obsidian-Quran-Journal",
+    "title": "Overview",
+    "uniques": 19
+   },
+   {
+    "count": 16,
+    "path": "/TariqMK/Obsidian-Quran-Journal/tree/main/Markdown Files",
+    "title": "/tree/main/Markdown Files",
+    "uniques": 11
+   },
+   {
+    "count": 8,
+    "path": "/TariqMK/Obsidian-Quran-Journal/blob/main/Markdown Files/001 - Al-Faatiha.md",
+    "title": "/blob/main/Markdown Files/001 - Al-Faatiha.md",
+    "uniques": 7
+   },
+   {
+    "count": 6,
+    "path": "/TariqMK/Obsidian-Quran-Journal/tree/main",
+    "title": "/tree/main",
+    "uniques": 4
+   },
+   {
+    "count": 3,
+    "path": "/TariqMK/Obsidian-Quran-Journal/blob/main/Markdown Files/036 - Yaseen.md",
+    "title": "/blob/main/Markdown Files/036 - Yaseen.md",
+    "uniques": 2
+   },
+   {
+    "count": 2,
+    "path": "/TariqMK/Obsidian-Quran-Journal/blob/main/README.md",
+    "title": "/blob/main/README.md",
+    "uniques": 2
+   },
+   {
+    "count": 2,
+    "path": "/TariqMK/Obsidian-Quran-Journal/releases/tag/v1.0.0",
+    "title": "/releases/tag/v1.0.0",
+    "uniques": 2
+   },
+   {
+    "count": 2,
+    "path": "/TariqMK/Obsidian-Quran-Journal/blob/main/Markdown Files/087 - Al-A'laa.md",
+    "title": "/blob/main/Markdown Files/087 - Al-A'laa.md",
+    "uniques": 1
+   },
+   {
+    "count": 2,
+    "path": "/TariqMK/Obsidian-Quran-Journal/compare/v1.0.0...main",
+    "title": "/compare/v1.0.0...main",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/Obsidian-Quran-Journal/blob/main/Markdown Files",
+    "title": "/blob/main/Markdown Files",
+    "uniques": 1
+   }
   ]
  },
  "referrers": {
@@ -1736,6 +1803,18 @@
     "referrer": "github.com",
     "uniques": 1
    }
+  ],
+  "2026-12-29": [
+   {
+    "count": 18,
+    "referrer": "Google",
+    "uniques": 16
+   },
+   {
+    "count": 1,
+    "referrer": "github.com",
+    "uniques": 1
+   }
   ]
  },
  "releases": {
@@ -1929,6 +2008,15 @@
    "watchers": 0
   },
   "2026-12-28": {
+   "forks": 1,
+   "language": null,
+   "open_issues": 0,
+   "pushed_at": "2026-03-23T15:45:52Z",
+   "size_kb": 1111,
+   "stars": 6,
+   "watchers": 0
+  },
+  "2026-12-29": {
    "forks": 1,
    "language": null,
    "open_issues": 0,
