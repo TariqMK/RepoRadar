@@ -139,6 +139,10 @@
   "2026-12-27": {
    "count": 3,
    "uniques": 2
+  },
+  "2026-12-28": {
+   "count": 1,
+   "uniques": 1
   }
  },
  "downloads": {
@@ -1172,7 +1176,13 @@
     "count": 3,
     "path": "/TariqMK/Osprey-Launcher",
     "title": "Overview",
-    "uniques": 3
+    "uniques": 2
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/Osprey-Launcher/releases",
+    "title": "/releases",
+    "uniques": 1
    }
   ]
  },
@@ -1426,13 +1436,13 @@
   ],
   "2026-12-29": [
    {
-    "count": 2,
-    "referrer": "tariqmk.github.io",
-    "uniques": 2
+    "count": 1,
+    "referrer": "github.com",
+    "uniques": 1
    },
    {
     "count": 1,
-    "referrer": "github.com",
+    "referrer": "tariqmk.github.io",
     "uniques": 1
    }
   ]
@@ -1822,6 +1832,10 @@
   "2026-12-27": {
    "count": 0,
    "uniques": 0
+  },
+  "2026-12-28": {
+   "count": 3,
+   "uniques": 1
   }
  }
 }

@@ -139,6 +139,10 @@
   "2026-12-27": {
    "count": 6,
    "uniques": 6
+  },
+  "2026-12-28": {
+   "count": 1,
+   "uniques": 1
   }
  },
  "downloads": {
@@ -1218,7 +1222,7 @@
    "v2.0.6": {
     "MetaFix-v2.0.6-linux-x64.tar.gz": 3,
     "MetaFix-v2.0.6-macos-arm64.zip": 8,
-    "MetaFix-v2.0.6-windows-x64.zip": 33
+    "MetaFix-v2.0.6-windows-x64.zip": 34
    }
   }
  },
@@ -2543,28 +2547,28 @@
   ],
   "2026-12-29": [
    {
-    "count": 64,
+    "count": 67,
     "path": "/TariqMK/MetaFix",
     "title": "Overview",
-    "uniques": 38
+    "uniques": 40
    },
    {
-    "count": 22,
+    "count": 24,
     "path": "/TariqMK/MetaFix/releases/tag/v2.0.6",
     "title": "/releases/tag/v2.0.6",
-    "uniques": 14
+    "uniques": 15
    },
    {
-    "count": 12,
+    "count": 13,
     "path": "/TariqMK/MetaFix/releases",
     "title": "/releases",
-    "uniques": 8
+    "uniques": 9
    },
    {
-    "count": 10,
+    "count": 9,
     "path": "/TariqMK/MetaFix/releases/tag/v2.0.5",
     "title": "/releases/tag/v2.0.5",
-    "uniques": 9
+    "uniques": 8
    },
    {
     "count": 6,
@@ -3039,9 +3043,9 @@
   ],
   "2026-12-29": [
    {
-    "count": 17,
+    "count": 16,
     "referrer": "chatgpt.com",
-    "uniques": 13
+    "uniques": 12
    },
    {
     "count": 5,
@@ -3468,6 +3472,10 @@
   "2026-12-27": {
    "count": 21,
    "uniques": 7
+  },
+  "2026-12-28": {
+   "count": 7,
+   "uniques": 4
   }
  }
 }

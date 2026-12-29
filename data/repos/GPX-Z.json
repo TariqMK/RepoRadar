@@ -135,6 +135,10 @@
   "2026-12-27": {
    "count": 1,
    "uniques": 1
+  },
+  "2026-12-28": {
+   "count": 0,
+   "uniques": 0
   }
  },
  "downloads": {
@@ -1025,10 +1029,10 @@
   ],
   "2026-12-29": [
    {
-    "count": 5,
+    "count": 4,
     "path": "/TariqMK/GPX-Z",
     "title": "Overview",
-    "uniques": 4
+    "uniques": 3
    },
    {
     "count": 3,
@@ -1194,9 +1198,9 @@
   ],
   "2026-12-29": [
    {
-    "count": 3,
+    "count": 2,
     "referrer": "tariqmk.github.io",
-    "uniques": 3
+    "uniques": 2
    }
   ]
  },
@@ -1579,6 +1583,10 @@
    "uniques": 0
   },
   "2026-12-27": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-28": {
    "count": 0,
    "uniques": 0
   }

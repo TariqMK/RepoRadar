@@ -139,6 +139,10 @@
   "2026-12-27": {
    "count": 9,
    "uniques": 8
+  },
+  "2026-12-28": {
+   "count": 3,
+   "uniques": 3
   }
  },
  "downloads": {
@@ -2351,16 +2355,16 @@
   ],
   "2026-12-29": [
    {
-    "count": 10,
+    "count": 9,
     "path": "/TariqMK/PicPicker/releases/tag/v3.1.5",
     "title": "/releases/tag/v3.1.5",
-    "uniques": 7
+    "uniques": 6
    },
    {
-    "count": 7,
+    "count": 4,
     "path": "/TariqMK/PicPicker",
     "title": "Overview",
-    "uniques": 7
+    "uniques": 4
    },
    {
     "count": 1,
@@ -2645,14 +2649,9 @@
   ],
   "2026-12-29": [
    {
-    "count": 8,
+    "count": 6,
     "referrer": "tariqmk.github.io",
-    "uniques": 8
-   },
-   {
-    "count": 1,
-    "referrer": "github.com",
-    "uniques": 1
+    "uniques": 6
    }
   ]
  },
@@ -3081,6 +3080,10 @@
    "uniques": 0
   },
   "2026-12-27": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-28": {
    "count": 0,
    "uniques": 0
   }

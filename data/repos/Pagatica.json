@@ -111,6 +111,10 @@
   "2026-12-27": {
    "count": 20,
    "uniques": 10
+  },
+  "2026-12-28": {
+   "count": 51,
+   "uniques": 11
   }
  },
  "downloads": {
@@ -704,6 +708,16 @@
     "Pagatica-v2.3.2-linux-x64.tar.gz": 2,
     "Pagatica-v2.3.2-macos-arm64.zip": 2,
     "Pagatica-v2.3.2-windows-x64.exe": 2
+   },
+   "v2.3.3": {
+    "Pagatica-v2.3.3-linux-x64.tar.gz": 2,
+    "Pagatica-v2.3.3-macos-arm64.zip": 2,
+    "Pagatica-v2.3.3-windows-x64.exe": 3
+   },
+   "v2.3.4": {
+    "Pagatica-v2.3.4-linux-x64.tar.gz": 2,
+    "Pagatica-v2.3.4-macos-arm64.zip": 2,
+    "Pagatica-v2.3.4-windows-x64.exe": 2
    }
   }
  },
@@ -994,16 +1008,10 @@
     "uniques": 2
    },
    {
-    "count": 2,
-    "path": "/TariqMK/Pagatica/releases/tag/v1.0.1",
-    "title": "/releases/tag/v1.0.1",
-    "uniques": 2
-   },
-   {
-    "count": 2,
+    "count": 1,
     "path": "/TariqMK/Pagatica/releases/tag/v2.0.2",
     "title": "/releases/tag/v2.0.2",
-    "uniques": 2
+    "uniques": 1
    }
   ]
  },
@@ -1171,11 +1179,6 @@
     "count": 3,
     "referrer": "github.com",
     "uniques": 2
-   },
-   {
-    "count": 2,
-    "referrer": "tariqmk.github.io",
-    "uniques": 2
    }
   ]
  },
@@ -1257,6 +1260,18 @@
    "name": "Pagatica v2.3.2",
    "prerelease": false,
    "published_at": "2026-12-29T01:42:41Z"
+  },
+  "v2.3.3": {
+   "html_url": "https://github.com/TariqMK/Pagatica/releases/tag/v2.3.3",
+   "name": "Pagatica v2.3.3",
+   "prerelease": false,
+   "published_at": "2026-12-29T02:04:02Z"
+  },
+  "v2.3.4": {
+   "html_url": "https://github.com/TariqMK/Pagatica/releases/tag/v2.3.4",
+   "name": "Pagatica v2.3.4",
+   "prerelease": false,
+   "published_at": "2026-12-29T03:02:05Z"
   }
  },
  "schema": 1,
@@ -1400,8 +1415,8 @@
    "forks": 0,
    "language": "Python",
    "open_issues": 0,
-   "pushed_at": "2026-12-29T01:42:19Z",
-   "size_kb": 22926,
+   "pushed_at": "2026-12-29T03:01:39Z",
+   "size_kb": 29231,
    "stars": 0,
    "watchers": 0
   }
@@ -1516,6 +1531,10 @@
    "uniques": 0
   },
   "2026-12-27": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-28": {
    "count": 0,
    "uniques": 0
   }

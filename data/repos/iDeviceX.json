@@ -123,6 +123,10 @@
   "2026-12-27": {
    "count": 2,
    "uniques": 2
+  },
+  "2026-12-28": {
+   "count": 2,
+   "uniques": 2
   }
  },
  "downloads": {
@@ -1568,22 +1572,16 @@
   ],
   "2026-12-29": [
    {
-    "count": 5,
+    "count": 4,
     "path": "/TariqMK/iDeviceX",
     "title": "Overview",
-    "uniques": 5
+    "uniques": 4
    },
    {
-    "count": 2,
+    "count": 1,
     "path": "/TariqMK/iDeviceX/releases/tag/v1.4.2",
     "title": "/releases/tag/v1.4.2",
-    "uniques": 2
-   },
-   {
-    "count": 2,
-    "path": "/TariqMK/iDeviceX/releases/tag/v1.4.3",
-    "title": "/releases/tag/v1.4.3",
-    "uniques": 2
+    "uniques": 1
    }
   ]
  },
@@ -1771,9 +1769,9 @@
   ],
   "2026-12-29": [
    {
-    "count": 3,
+    "count": 2,
     "referrer": "github.com",
-    "uniques": 3
+    "uniques": 2
    }
   ]
  },
@@ -2150,6 +2148,10 @@
    "uniques": 2
   },
   "2026-12-27": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-28": {
    "count": 0,
    "uniques": 0
   }

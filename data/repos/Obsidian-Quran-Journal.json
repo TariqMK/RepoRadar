@@ -139,6 +139,10 @@
   "2026-12-27": {
    "count": 1,
    "uniques": 1
+  },
+  "2026-12-28": {
+   "count": 0,
+   "uniques": 0
   }
  },
  "downloads": {
@@ -1455,22 +1459,22 @@
   ],
   "2026-12-29": [
    {
-    "count": 23,
+    "count": 22,
     "path": "/TariqMK/Obsidian-Quran-Journal",
     "title": "Overview",
-    "uniques": 19
+    "uniques": 18
    },
    {
-    "count": 16,
+    "count": 15,
     "path": "/TariqMK/Obsidian-Quran-Journal/tree/main/Markdown Files",
     "title": "/tree/main/Markdown Files",
-    "uniques": 11
+    "uniques": 10
    },
    {
-    "count": 8,
+    "count": 7,
     "path": "/TariqMK/Obsidian-Quran-Journal/blob/main/Markdown Files/001 - Al-Faatiha.md",
     "title": "/blob/main/Markdown Files/001 - Al-Faatiha.md",
-    "uniques": 7
+    "uniques": 6
    },
    {
     "count": 6,
@@ -1482,12 +1486,6 @@
     "count": 3,
     "path": "/TariqMK/Obsidian-Quran-Journal/blob/main/Markdown Files/036 - Yaseen.md",
     "title": "/blob/main/Markdown Files/036 - Yaseen.md",
-    "uniques": 2
-   },
-   {
-    "count": 2,
-    "path": "/TariqMK/Obsidian-Quran-Journal/blob/main/README.md",
-    "title": "/blob/main/README.md",
     "uniques": 2
    },
    {
@@ -1512,6 +1510,12 @@
     "count": 1,
     "path": "/TariqMK/Obsidian-Quran-Journal/blob/main/Markdown Files",
     "title": "/blob/main/Markdown Files",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/Obsidian-Quran-Journal/blob/main/Markdown Files/005 - Al-Maaida.md",
+    "title": "/blob/main/Markdown Files/005 - Al-Maaida.md",
     "uniques": 1
    }
   ]
@@ -1806,9 +1810,9 @@
   ],
   "2026-12-29": [
    {
-    "count": 18,
+    "count": 17,
     "referrer": "Google",
-    "uniques": 16
+    "uniques": 15
    },
    {
     "count": 1,
@@ -2166,6 +2170,10 @@
   "2026-12-27": {
    "count": 1,
    "uniques": 1
+  },
+  "2026-12-28": {
+   "count": 0,
+   "uniques": 0
   }
  }
 }
