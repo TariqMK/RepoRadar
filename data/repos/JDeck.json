@@ -143,6 +143,10 @@
   "2026-12-28": {
    "count": 2,
    "uniques": 2
+  },
+  "2026-12-29": {
+   "count": 1,
+   "uniques": 1
   }
  },
  "downloads": {
@@ -539,6 +543,29 @@
     "JDeck-Server-v2.0.1-macos-arm64.zip": 2,
     "JDeck-Server-v2.0.1-windows-x64.exe": 1
    }
+  },
+  "2026-12-30": {
+   "v1.0.0": {
+    "JDeck-v1.0.0-linux-x64.tar.gz": 1,
+    "JDeck-v1.0.0-macos-arm64.zip": 1,
+    "JDeck-v1.0.0-windows-x64.exe": 2
+   },
+   "v2.0.0": {
+    "JDeck-Desktop-v2.0.0-linux-x64.tar.gz": 1,
+    "JDeck-Desktop-v2.0.0-macos-arm64.zip": 1,
+    "JDeck-Desktop-v2.0.0-windows-x64.exe": 5,
+    "JDeck-Server-v2.0.0-linux-x64.tar.gz": 1,
+    "JDeck-Server-v2.0.0-macos-arm64.zip": 1,
+    "JDeck-Server-v2.0.0-windows-x64.exe": 2
+   },
+   "v2.0.1": {
+    "JDeck-Desktop-v2.0.1-linux-x64.tar.gz": 1,
+    "JDeck-Desktop-v2.0.1-macos-arm64.zip": 2,
+    "JDeck-Desktop-v2.0.1-windows-x64.exe": 1,
+    "JDeck-Server-v2.0.1-linux-x64.tar.gz": 1,
+    "JDeck-Server-v2.0.1-macos-arm64.zip": 2,
+    "JDeck-Server-v2.0.1-windows-x64.exe": 1
+   }
   }
  },
  "first_seen": "2026-12-08",
@@ -752,6 +779,20 @@
     "title": "/pulls",
     "uniques": 1
    }
+  ],
+  "2026-12-30": [
+   {
+    "count": 3,
+    "path": "/TariqMK/JDeck",
+    "title": "Overview",
+    "uniques": 3
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/JDeck/pulls",
+    "title": "/pulls",
+    "uniques": 1
+   }
   ]
  },
  "referrers": {
@@ -901,6 +942,18 @@
    }
   ],
   "2026-12-29": [
+   {
+    "count": 1,
+    "referrer": "github.com",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "referrer": "yandex.ru",
+    "uniques": 1
+   }
+  ],
+  "2026-12-30": [
    {
     "count": 1,
     "referrer": "github.com",
@@ -1132,6 +1185,15 @@
    "size_kb": 1378,
    "stars": 0,
    "watchers": 0
+  },
+  "2026-12-30": {
+   "forks": 0,
+   "language": "Python",
+   "open_issues": 0,
+   "pushed_at": "2026-12-21T15:13:01Z",
+   "size_kb": 1378,
+   "stars": 0,
+   "watchers": 0
   }
  },
  "views": {
@@ -1278,6 +1340,10 @@
   "2026-12-28": {
    "count": 1,
    "uniques": 1
+  },
+  "2026-12-29": {
+   "count": 0,
+   "uniques": 0
   }
  }
 }

@@ -143,6 +143,10 @@
   "2026-12-28": {
    "count": 0,
    "uniques": 0
+  },
+  "2026-12-29": {
+   "count": 0,
+   "uniques": 0
   }
  },
  "downloads": {
@@ -252,6 +256,11 @@
    }
   },
   "2026-12-29": {
+   "v1.0.0": {
+    "Quran_Journal.zip": 70
+   }
+  },
+  "2026-12-30": {
    "v1.0.0": {
     "Quran_Journal.zip": 70
    }
@@ -1518,6 +1527,68 @@
     "title": "/blob/main/Markdown Files/005 - Al-Maaida.md",
     "uniques": 1
    }
+  ],
+  "2026-12-30": [
+   {
+    "count": 22,
+    "path": "/TariqMK/Obsidian-Quran-Journal",
+    "title": "Overview",
+    "uniques": 18
+   },
+   {
+    "count": 16,
+    "path": "/TariqMK/Obsidian-Quran-Journal/tree/main/Markdown Files",
+    "title": "/tree/main/Markdown Files",
+    "uniques": 11
+   },
+   {
+    "count": 7,
+    "path": "/TariqMK/Obsidian-Quran-Journal/blob/main/Markdown Files/001 - Al-Faatiha.md",
+    "title": "/blob/main/Markdown Files/001 - Al-Faatiha.md",
+    "uniques": 6
+   },
+   {
+    "count": 7,
+    "path": "/TariqMK/Obsidian-Quran-Journal/tree/main",
+    "title": "/tree/main",
+    "uniques": 5
+   },
+   {
+    "count": 3,
+    "path": "/TariqMK/Obsidian-Quran-Journal/blob/main/Markdown Files/036 - Yaseen.md",
+    "title": "/blob/main/Markdown Files/036 - Yaseen.md",
+    "uniques": 2
+   },
+   {
+    "count": 2,
+    "path": "/TariqMK/Obsidian-Quran-Journal/blob/main/Markdown Files/087 - Al-A'laa.md",
+    "title": "/blob/main/Markdown Files/087 - Al-A'laa.md",
+    "uniques": 1
+   },
+   {
+    "count": 2,
+    "path": "/TariqMK/Obsidian-Quran-Journal/compare/v1.0.0...main",
+    "title": "/compare/v1.0.0...main",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/Obsidian-Quran-Journal/blob/main/Markdown Files",
+    "title": "/blob/main/Markdown Files",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/Obsidian-Quran-Journal/blob/main/Markdown Files/005 - Al-Maaida.md",
+    "title": "/blob/main/Markdown Files/005 - Al-Maaida.md",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/Obsidian-Quran-Journal/blob/main/Markdown Files/024 - An-Noor.md",
+    "title": "/blob/main/Markdown Files/024 - An-Noor.md",
+    "uniques": 1
+   }
   ]
  },
  "referrers": {
@@ -1819,6 +1890,18 @@
     "referrer": "github.com",
     "uniques": 1
    }
+  ],
+  "2026-12-30": [
+   {
+    "count": 17,
+    "referrer": "Google",
+    "uniques": 15
+   },
+   {
+    "count": 1,
+    "referrer": "github.com",
+    "uniques": 1
+   }
   ]
  },
  "releases": {
@@ -2028,6 +2111,15 @@
    "size_kb": 1111,
    "stars": 6,
    "watchers": 0
+  },
+  "2026-12-30": {
+   "forks": 1,
+   "language": null,
+   "open_issues": 0,
+   "pushed_at": "2026-03-23T15:45:52Z",
+   "size_kb": 1111,
+   "stars": 6,
+   "watchers": 0
   }
  },
  "views": {
@@ -2174,6 +2266,10 @@
   "2026-12-28": {
    "count": 0,
    "uniques": 0
+  },
+  "2026-12-29": {
+   "count": 3,
+   "uniques": 1
   }
  }
 }
