@@ -119,6 +119,10 @@
   "2026-12-29": {
    "count": 149,
    "uniques": 34
+  },
+  "2026-12-30": {
+   "count": 27,
+   "uniques": 12
   }
  },
  "downloads": {
@@ -820,6 +824,98 @@
     "Pagatica-v2.4.2-macos-arm64.zip": 2,
     "Pagatica-v2.4.2-windows-x64.exe": 1
    }
+  },
+  "2026-12-31": {
+   "v1.0.0": {
+    "Pagatica-v1.0.0-linux-x64.tar.gz": 2,
+    "Pagatica-v1.0.0-macos-arm64.zip": 2,
+    "Pagatica-v1.0.0-windows-x64.exe": 2
+   },
+   "v1.0.1": {
+    "Pagatica-v1.0.1-linux-x64.tar.gz": 1,
+    "Pagatica-v1.0.1-macos-arm64.zip": 2,
+    "Pagatica-v1.0.1-windows-x64.exe": 2
+   },
+   "v1.0.2": {
+    "Pagatica-v1.0.2-linux-x64.tar.gz": 1,
+    "Pagatica-v1.0.2-macos-arm64.zip": 1,
+    "Pagatica-v1.0.2-windows-x64.exe": 1
+   },
+   "v2.0.0": {
+    "Pagatica-v2.0.0-linux-x64.tar.gz": 1,
+    "Pagatica-v2.0.0-macos-arm64.zip": 2,
+    "Pagatica-v2.0.0-windows-x64.exe": 3
+   },
+   "v2.0.1": {
+    "Pagatica-v2.0.1-linux-x64.tar.gz": 1,
+    "Pagatica-v2.0.1-macos-arm64.zip": 2,
+    "Pagatica-v2.0.1-windows-x64.exe": 2
+   },
+   "v2.0.2": {
+    "Pagatica-v2.0.2-linux-x64.tar.gz": 2,
+    "Pagatica-v2.0.2-macos-arm64.zip": 1,
+    "Pagatica-v2.0.2-windows-x64.exe": 3
+   },
+   "v2.0.3": {
+    "Pagatica-v2.0.3-linux-x64.tar.gz": 2,
+    "Pagatica-v2.0.3-macos-arm64.zip": 2,
+    "Pagatica-v2.0.3-windows-x64.exe": 2
+   },
+   "v2.1.0": {
+    "Pagatica-v2.1.0-linux-x64.tar.gz": 2,
+    "Pagatica-v2.1.0-macos-arm64.zip": 2,
+    "Pagatica-v2.1.0-windows-x64.exe": 3
+   },
+   "v2.1.1": {
+    "Pagatica-v2.1.1-linux-x64.tar.gz": 2,
+    "Pagatica-v2.1.1-macos-arm64.zip": 3,
+    "Pagatica-v2.1.1-windows-x64.exe": 5
+   },
+   "v2.2.0": {
+    "Pagatica-v2.2.0-linux-x64.tar.gz": 2,
+    "Pagatica-v2.2.0-macos-arm64.zip": 2,
+    "Pagatica-v2.2.0-windows-x64.exe": 3
+   },
+   "v2.3.0": {
+    "Pagatica-v2.3.0-linux-x64.tar.gz": 2,
+    "Pagatica-v2.3.0-macos-arm64.zip": 2,
+    "Pagatica-v2.3.0-windows-x64.exe": 3
+   },
+   "v2.3.1": {
+    "Pagatica-v2.3.1-linux-x64.tar.gz": 2,
+    "Pagatica-v2.3.1-macos-arm64.zip": 2,
+    "Pagatica-v2.3.1-windows-x64.exe": 2
+   },
+   "v2.3.2": {
+    "Pagatica-v2.3.2-linux-x64.tar.gz": 2,
+    "Pagatica-v2.3.2-macos-arm64.zip": 2,
+    "Pagatica-v2.3.2-windows-x64.exe": 2
+   },
+   "v2.3.3": {
+    "Pagatica-v2.3.3-linux-x64.tar.gz": 2,
+    "Pagatica-v2.3.3-macos-arm64.zip": 2,
+    "Pagatica-v2.3.3-windows-x64.exe": 3
+   },
+   "v2.3.4": {
+    "Pagatica-v2.3.4-linux-x64.tar.gz": 2,
+    "Pagatica-v2.3.4-macos-arm64.zip": 2,
+    "Pagatica-v2.3.4-windows-x64.exe": 2
+   },
+   "v2.4.0": {
+    "Pagatica-v2.4.0-linux-x64.tar.gz": 1,
+    "Pagatica-v2.4.0-macos-arm64.zip": 2,
+    "Pagatica-v2.4.0-windows-x64.exe": 1
+   },
+   "v2.4.1": {
+    "Pagatica-v2.4.1-linux-x64.tar.gz": 1,
+    "Pagatica-v2.4.1-macos-arm64.zip": 2,
+    "Pagatica-v2.4.1-windows-x64.exe": 1
+   },
+   "v2.4.2": {
+    "Pagatica-v2.4.2-linux-x64.tar.gz": 1,
+    "Pagatica-v2.4.2-macos-arm64.zip": 2,
+    "Pagatica-v2.4.2-windows-x64.exe": 1
+   }
   }
  },
  "first_seen": "2026-12-14",
@@ -1122,6 +1218,14 @@
     "title": "/releases/tag/v2.0.2",
     "uniques": 1
    }
+  ],
+  "2026-12-31": [
+   {
+    "count": 1,
+    "path": "/TariqMK/Pagatica/releases/tag/v2.0.2",
+    "title": "/releases/tag/v2.0.2",
+    "uniques": 1
+   }
   ]
  },
  "referrers": {
@@ -1290,7 +1394,8 @@
     "uniques": 2
    }
   ],
-  "2026-12-30": []
+  "2026-12-30": [],
+  "2026-12-31": []
  },
  "releases": {
   "v1.0.0": {
@@ -1556,6 +1661,15 @@
    "size_kb": 36088,
    "stars": 0,
    "watchers": 0
+  },
+  "2026-12-31": {
+   "forks": 0,
+   "language": "Python",
+   "open_issues": 0,
+   "pushed_at": "2026-12-30T00:22:59Z",
+   "size_kb": 36088,
+   "stars": 0,
+   "watchers": 0
   }
  },
  "views": {
@@ -1676,6 +1790,10 @@
    "uniques": 0
   },
   "2026-12-29": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-30": {
    "count": 0,
    "uniques": 0
   }
