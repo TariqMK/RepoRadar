@@ -1778,7 +1778,7 @@
    },
    "v1.8.2": {
     "Quotical-v1.8.2-linux-x64.tar.gz": 2,
-    "Quotical-v1.8.2-macos-arm64.zip": 2,
+    "Quotical-v1.8.2-macos-arm64.zip": 3,
     "Quotical-v1.8.2-windows-x64.exe": 4
    }
   }
@@ -2968,7 +2968,7 @@
    "open_issues": 0,
    "pushed_at": "2026-12-24T23:17:15Z",
    "size_kb": 84350,
-   "stars": 8,
+   "stars": 9,
    "watchers": 0
   }
  },
