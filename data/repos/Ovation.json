@@ -63,6 +63,16 @@
     "Ovation-v1.0.0-linux-x64.tar.gz": 1,
     "Ovation-v1.0.0-macos-arm64.zip": 2,
     "Ovation-v1.0.0-windows-x64.exe": 4
+   },
+   "v1.1.0": {
+    "Ovation-v1.1.0-linux-x64.tar.gz": 1,
+    "Ovation-v1.1.0-macos-arm64.zip": 2,
+    "Ovation-v1.1.0-windows-x64.exe": 2
+   },
+   "v1.1.1": {
+    "Ovation-v1.1.1-linux-x64.tar.gz": 1,
+    "Ovation-v1.1.1-macos-arm64.zip": 2,
+    "Ovation-v1.1.1-windows-x64.exe": 2
    }
   }
  },
@@ -95,6 +105,18 @@
    "name": "Ovation v1.0.0",
    "prerelease": false,
    "published_at": "2027-01-01T05:22:15Z"
+  },
+  "v1.1.0": {
+   "html_url": "https://github.com/TariqMK/Ovation/releases/tag/v1.1.0",
+   "name": "Ovation v1.1.0",
+   "prerelease": false,
+   "published_at": "2027-01-01T15:18:59Z"
+  },
+  "v1.1.1": {
+   "html_url": "https://github.com/TariqMK/Ovation/releases/tag/v1.1.1",
+   "name": "Ovation v1.1.1",
+   "prerelease": false,
+   "published_at": "2027-01-01T17:00:11Z"
   }
  },
  "schema": 1,
@@ -103,8 +125,8 @@
    "forks": 0,
    "language": "Python",
    "open_issues": 0,
-   "pushed_at": "2027-01-01T14:44:09Z",
-   "size_kb": 6851,
+   "pushed_at": "2027-01-01T16:59:49Z",
+   "size_kb": 29785,
    "stars": 0,
    "watchers": 0
   }
