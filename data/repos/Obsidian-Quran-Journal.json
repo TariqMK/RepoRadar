@@ -151,6 +151,10 @@
   "2026-12-30": {
    "count": 0,
    "uniques": 0
+  },
+  "2026-12-31": {
+   "count": 3,
+   "uniques": 3
   }
  },
  "downloads": {
@@ -270,6 +274,11 @@
    }
   },
   "2026-12-31": {
+   "v1.0.0": {
+    "Quran_Journal.zip": 70
+   }
+  },
+  "2027-01-01": {
    "v1.0.0": {
     "Quran_Journal.zip": 70
    }
@@ -1660,6 +1669,68 @@
     "title": "/blob/main/Markdown Files/023 - Al-Muminoon.md",
     "uniques": 1
    }
+  ],
+  "2027-01-01": [
+   {
+    "count": 27,
+    "path": "/TariqMK/Obsidian-Quran-Journal",
+    "title": "Overview",
+    "uniques": 20
+   },
+   {
+    "count": 16,
+    "path": "/TariqMK/Obsidian-Quran-Journal/tree/main/Markdown Files",
+    "title": "/tree/main/Markdown Files",
+    "uniques": 13
+   },
+   {
+    "count": 6,
+    "path": "/TariqMK/Obsidian-Quran-Journal/tree/main",
+    "title": "/tree/main",
+    "uniques": 6
+   },
+   {
+    "count": 6,
+    "path": "/TariqMK/Obsidian-Quran-Journal/blob/main/Markdown Files/001 - Al-Faatiha.md",
+    "title": "/blob/main/Markdown Files/001 - Al-Faatiha.md",
+    "uniques": 5
+   },
+   {
+    "count": 3,
+    "path": "/TariqMK/Obsidian-Quran-Journal/blob/main/Markdown Files/036 - Yaseen.md",
+    "title": "/blob/main/Markdown Files/036 - Yaseen.md",
+    "uniques": 2
+   },
+   {
+    "count": 2,
+    "path": "/TariqMK/Obsidian-Quran-Journal/blob/main/Markdown Files/087 - Al-A'laa.md",
+    "title": "/blob/main/Markdown Files/087 - Al-A'laa.md",
+    "uniques": 1
+   },
+   {
+    "count": 2,
+    "path": "/TariqMK/Obsidian-Quran-Journal/compare/v1.0.0...main",
+    "title": "/compare/v1.0.0...main",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/Obsidian-Quran-Journal/blob/main/Markdown Files",
+    "title": "/blob/main/Markdown Files",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/Obsidian-Quran-Journal/blob/main/Markdown Files/005 - Al-Maaida.md",
+    "title": "/blob/main/Markdown Files/005 - Al-Maaida.md",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/Obsidian-Quran-Journal/blob/main/Markdown Files/009 - At-Tawba.md",
+    "title": "/blob/main/Markdown Files/009 - At-Tawba.md",
+    "uniques": 1
+   }
   ]
  },
  "referrers": {
@@ -1985,6 +2056,18 @@
     "referrer": "github.com",
     "uniques": 1
    }
+  ],
+  "2027-01-01": [
+   {
+    "count": 23,
+    "referrer": "Google",
+    "uniques": 18
+   },
+   {
+    "count": 1,
+    "referrer": "github.com",
+    "uniques": 1
+   }
   ]
  },
  "releases": {
@@ -2212,6 +2295,15 @@
    "size_kb": 1111,
    "stars": 7,
    "watchers": 0
+  },
+  "2027-01-01": {
+   "forks": 1,
+   "language": null,
+   "open_issues": 0,
+   "pushed_at": "2026-03-23T15:45:52Z",
+   "size_kb": 1111,
+   "stars": 7,
+   "watchers": 0
   }
  },
  "views": {
@@ -2366,6 +2458,10 @@
   "2026-12-30": {
    "count": 5,
    "uniques": 1
+  },
+  "2026-12-31": {
+   "count": 11,
+   "uniques": 5
   }
  }
 }

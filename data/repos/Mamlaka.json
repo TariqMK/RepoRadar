@@ -1,0 +1,169 @@
+{
+ "clones": {
+  "2026-12-19": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-20": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-21": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-22": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-23": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-24": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-25": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-26": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-27": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-28": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-29": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-30": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-31": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2027-01-01": {
+   "count": 0,
+   "uniques": 0
+  }
+ },
+ "downloads": {
+  "2027-01-01": {
+   "v1.0.0": {
+    "Mamlaka-v1.0.0-linux-x64.tar.gz": 0,
+    "Mamlaka-v1.0.0-macos-arm64.zip": 0,
+    "Mamlaka-v1.0.0-windows-x64.exe": 0
+   }
+  }
+ },
+ "first_seen": "2027-01-01",
+ "id": 1520146899,
+ "meta": {
+  "archived": false,
+  "created_at": "2027-01-01T03:42:34Z",
+  "description": "Draw the borders of empires on a world map and export them as SVG or PNG.",
+  "fork": false,
+  "homepage": "https://tariqmk.github.io/Mamlaka/",
+  "html_url": "https://github.com/TariqMK/Mamlaka",
+  "topics": [
+   "cartography",
+   "historical-maps",
+   "map-maker"
+  ]
+ },
+ "name": "Mamlaka",
+ "paths": {
+  "2027-01-01": []
+ },
+ "referrers": {
+  "2027-01-01": []
+ },
+ "releases": {
+  "v1.0.0": {
+   "html_url": "https://github.com/TariqMK/Mamlaka/releases/tag/v1.0.0",
+   "name": "Mamlaka v1.0.0",
+   "prerelease": false,
+   "published_at": "2027-01-01T14:52:48Z"
+  }
+ },
+ "schema": 1,
+ "stats": {
+  "2027-01-01": {
+   "forks": 0,
+   "language": "JavaScript",
+   "open_issues": 0,
+   "pushed_at": "2027-01-01T14:52:29Z",
+   "size_kb": 0,
+   "stars": 0,
+   "watchers": 0
+  }
+ },
+ "views": {
+  "2026-12-19": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-20": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-21": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-22": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-23": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-24": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-25": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-26": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-27": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-28": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-29": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-30": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-31": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2027-01-01": {
+   "count": 0,
+   "uniques": 0
+  }
+ }
+}
