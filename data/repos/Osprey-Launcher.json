@@ -155,6 +155,10 @@
   "2026-12-31": {
    "count": 1,
    "uniques": 1
+  },
+  "2027-01-01": {
+   "count": 0,
+   "uniques": 0
   }
  },
  "downloads": {
@@ -1017,6 +1021,48 @@
     "Osprey-Launcher-v1.1.3-macos-arm64.zip": 5,
     "Osprey-Launcher-v1.1.3-windows-x64.exe": 3
    }
+  },
+  "2027-01-02": {
+   "v1.0.0": {
+    "Osprey-Launcher-v1.0.0-linux-x64.tar.gz": 1,
+    "Osprey-Launcher-v1.0.0-macos-arm64.zip": 1,
+    "Osprey-Launcher-v1.0.0-windows-x64.exe": 2
+   },
+   "v1.0.1": {
+    "Osprey-Launcher-v1.0.1-linux-x64.tar.gz": 2,
+    "Osprey-Launcher-v1.0.1-macos-arm64.zip": 3,
+    "Osprey-Launcher-v1.0.1-windows-x64.exe": 4
+   },
+   "v1.0.2": {
+    "Osprey-Launcher-v1.0.2-linux-x64.tar.gz": 4,
+    "Osprey-Launcher-v1.0.2-macos-arm64.zip": 4,
+    "Osprey-Launcher-v1.0.2-windows-x64.exe": 5
+   },
+   "v1.1.0": {
+    "Osprey-Launcher-v1.1.0-linux-x64.tar.gz": 8,
+    "Osprey-Launcher-v1.1.0-macos-arm64.zip": 13,
+    "Osprey-Launcher-v1.1.0-windows-x64.exe": 20
+   },
+   "v1.1.1": {
+    "Osprey-Launcher-v1.1.1-linux-x64.tar.gz": 4,
+    "Osprey-Launcher-v1.1.1-macos-arm64.zip": 4,
+    "Osprey-Launcher-v1.1.1-windows-x64.exe": 5
+   },
+   "v1.1.2": {
+    "Osprey-Launcher-v1.1.2-linux-x64.tar.gz": 4,
+    "Osprey-Launcher-v1.1.2-macos-arm64.zip": 11,
+    "Osprey-Launcher-v1.1.2-windows-x64.exe": 10
+   },
+   "v1.1.3": {
+    "Osprey-Launcher-v1.1.3-linux-x64.tar.gz": 2,
+    "Osprey-Launcher-v1.1.3-macos-arm64.zip": 5,
+    "Osprey-Launcher-v1.1.3-windows-x64.exe": 3
+   },
+   "v1.1.4": {
+    "Osprey-Launcher-v1.1.4-linux-x64.tar.gz": 1,
+    "Osprey-Launcher-v1.1.4-macos-arm64.zip": 1,
+    "Osprey-Launcher-v1.1.4-windows-x64.exe": 2
+   }
   }
  },
  "first_seen": "2026-12-08",
@@ -1397,6 +1443,56 @@
     "title": "/tree/main/assets/screenshots",
     "uniques": 1
    }
+  ],
+  "2027-01-02": [
+   {
+    "count": 6,
+    "path": "/TariqMK/Osprey-Launcher",
+    "title": "Overview",
+    "uniques": 3
+   },
+   {
+    "count": 3,
+    "path": "/TariqMK/Osprey-Launcher/releases",
+    "title": "/releases",
+    "uniques": 2
+   },
+   {
+    "count": 2,
+    "path": "/TariqMK/Osprey-Launcher/issues",
+    "title": "/issues",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/Osprey-Launcher/blob/main/assets/screenshots/main-dark.png",
+    "title": "/blob/main/assets/screenshots/main-dark.png",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/Osprey-Launcher/security",
+    "title": "/security",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/Osprey-Launcher/tree/main",
+    "title": "/tree/main",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/Osprey-Launcher/tree/main/assets",
+    "title": "/tree/main/assets",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/TariqMK/Osprey-Launcher/tree/main/assets/screenshots",
+    "title": "/tree/main/assets/screenshots",
+    "uniques": 1
+   }
   ]
  },
  "referrers": {
@@ -1694,6 +1790,18 @@
     "referrer": "github.com",
     "uniques": 1
    }
+  ],
+  "2027-01-02": [
+   {
+    "count": 3,
+    "referrer": "tariqmk.github.io",
+    "uniques": 2
+   },
+   {
+    "count": 1,
+    "referrer": "github.com",
+    "uniques": 1
+   }
   ]
  },
  "releases": {
@@ -1738,6 +1846,12 @@
    "name": "Osprey Launcher v1.1.3",
    "prerelease": false,
    "published_at": "2026-12-21T15:06:27Z"
+  },
+  "v1.1.4": {
+   "html_url": "https://github.com/TariqMK/Osprey-Launcher/releases/tag/v1.1.4",
+   "name": "Osprey Launcher v1.1.4",
+   "prerelease": false,
+   "published_at": "2027-01-02T04:49:49Z"
   }
  },
  "schema": 1,
@@ -1966,6 +2080,15 @@
    "size_kb": 3607,
    "stars": 4,
    "watchers": 0
+  },
+  "2027-01-02": {
+   "forks": 1,
+   "language": "Python",
+   "open_issues": 0,
+   "pushed_at": "2027-01-02T04:49:32Z",
+   "size_kb": 3890,
+   "stars": 4,
+   "watchers": 0
   }
  },
  "views": {
@@ -2124,6 +2247,10 @@
   "2026-12-31": {
    "count": 4,
    "uniques": 1
+  },
+  "2027-01-01": {
+   "count": 0,
+   "uniques": 0
   }
  }
 }

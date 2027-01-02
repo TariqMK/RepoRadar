@@ -53,8 +53,8 @@
    "uniques": 0
   },
   "2027-01-01": {
-   "count": 0,
-   "uniques": 0
+   "count": 135,
+   "uniques": 53
   }
  },
  "downloads": {
@@ -79,6 +79,38 @@
     "Mamlaka-v1.2.1-macos-arm64.zip": 3,
     "Mamlaka-v1.2.1-windows-x64.exe": 4
    }
+  },
+  "2027-01-02": {
+   "v1.0.0": {
+    "Mamlaka-v1.0.0-linux-x64.tar.gz": 3,
+    "Mamlaka-v1.0.0-macos-arm64.zip": 3,
+    "Mamlaka-v1.0.0-windows-x64.exe": 3
+   },
+   "v1.1.0": {
+    "Mamlaka-v1.1.0-linux-x64.tar.gz": 1,
+    "Mamlaka-v1.1.0-macos-arm64.zip": 2,
+    "Mamlaka-v1.1.0-windows-x64.exe": 4
+   },
+   "v1.2.0": {
+    "Mamlaka-v1.2.0-linux-x64.tar.gz": 2,
+    "Mamlaka-v1.2.0-macos-arm64.zip": 3,
+    "Mamlaka-v1.2.0-windows-x64.exe": 2
+   },
+   "v1.2.1": {
+    "Mamlaka-v1.2.1-linux-x64.tar.gz": 2,
+    "Mamlaka-v1.2.1-macos-arm64.zip": 3,
+    "Mamlaka-v1.2.1-windows-x64.exe": 4
+   },
+   "v1.3.0": {
+    "Mamlaka-v1.3.0-linux-x64.tar.gz": 1,
+    "Mamlaka-v1.3.0-macos-arm64.zip": 2,
+    "Mamlaka-v1.3.0-windows-x64.exe": 2
+   },
+   "v1.4.0": {
+    "Mamlaka-v1.4.0-linux-x64.tar.gz": 1,
+    "Mamlaka-v1.4.0-macos-arm64.zip": 2,
+    "Mamlaka-v1.4.0-windows-x64.exe": 2
+   }
   }
  },
  "first_seen": "2027-01-01",
@@ -98,10 +130,25 @@
  },
  "name": "Mamlaka",
  "paths": {
-  "2027-01-01": []
+  "2027-01-01": [],
+  "2027-01-02": [
+   {
+    "count": 2,
+    "path": "/TariqMK/Mamlaka/releases/tag/v1.1.0",
+    "title": "/releases/tag/v1.1.0",
+    "uniques": 2
+   }
+  ]
  },
  "referrers": {
-  "2027-01-01": []
+  "2027-01-01": [],
+  "2027-01-02": [
+   {
+    "count": 2,
+    "referrer": "tariqmk.github.io",
+    "uniques": 2
+   }
+  ]
  },
  "releases": {
   "v1.0.0": {
@@ -127,6 +174,18 @@
    "name": "Mamlaka v1.2.1",
    "prerelease": false,
    "published_at": "2027-01-01T16:58:58Z"
+  },
+  "v1.3.0": {
+   "html_url": "https://github.com/TariqMK/Mamlaka/releases/tag/v1.3.0",
+   "name": "Mamlaka v1.3.0",
+   "prerelease": false,
+   "published_at": "2027-01-02T01:58:11Z"
+  },
+  "v1.4.0": {
+   "html_url": "https://github.com/TariqMK/Mamlaka/releases/tag/v1.4.0",
+   "name": "Mamlaka v1.4.0",
+   "prerelease": false,
+   "published_at": "2027-01-02T05:06:18Z"
   }
  },
  "schema": 1,
@@ -137,6 +196,15 @@
    "open_issues": 0,
    "pushed_at": "2027-01-01T19:26:58Z",
    "size_kb": 17764,
+   "stars": 0,
+   "watchers": 0
+  },
+  "2027-01-02": {
+   "forks": 0,
+   "language": "JavaScript",
+   "open_issues": 0,
+   "pushed_at": "2027-01-02T05:15:14Z",
+   "size_kb": 28038,
    "stars": 0,
    "watchers": 0
   }
@@ -195,8 +263,8 @@
    "uniques": 0
   },
   "2027-01-01": {
-   "count": 0,
-   "uniques": 0
+   "count": 2,
+   "uniques": 2
   }
  }
 }
